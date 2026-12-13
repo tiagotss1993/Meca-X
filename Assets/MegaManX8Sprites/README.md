@@ -10,3 +10,12 @@
 4. Resultado, ao lado de cada sheet:  <nome>_Unity/<tag>.anim  e  <nome>_Unity/<nome>.controller.
 5. Jogador: Animator + SpriteRenderer no mesmo objeto; arraste o controller de x_sprites/x em "normalController"
    e o de x_leftarm em "shootingController" do PlayerAnimationBridge.
+
+## Beam de entrada / saída e vitória (Runtime/Player)
+PlayerEvents.cs, PlayerIntro.cs, PlayerFinish.cs + PlayerAnimationBridge atualizada (SetOverride / PlayOverride).
+- O sprite (SpriteRenderer + Animator + PlayerAnimationBridge) deve ficar num objeto FILHO do corpo físico.
+- PlayerIntro: arraste player, bridge, sprite, groundMask e os sons 17_MMX_X_Fade_In / MM_Equip. Começa quando o
+  READY termina (X8Hud.Intro.IntroFinished) ou por Begin(). skipIntro = true para testar sem beam.
+- PlayerFinish: sons 16_MMX_X_Upgrade_Complete / 18_MMX_X_Fade_Out. Dispare PlayerEvents.RaiseStageClear() (ou Begin()).
+  PlayerEvents.LevelEnded avisa quando carregar a próxima fase. BeamOut() serve para cutscenes.
+- Tags usadas: beam, beam_in, beam_armor (beam_equip no Godot), victory.

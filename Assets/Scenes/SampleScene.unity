@@ -17014,6 +17014,7 @@ GameObject:
   - component: {fileID: 1919807822}
   - component: {fileID: 1919807818}
   - component: {fileID: 1919807823}
+  - component: {fileID: 1919807824}
   - component: {fileID: 1919807820}
   - component: {fileID: 1919807819}
   m_Layer: 9
@@ -17223,6 +17224,39 @@ MonoBehaviour:
   playLandSound: 0
   randomizePitch: 1
   masterVolume: 1
+--- !u!114 &1919807824
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1919807817}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb90b25f8a994ad4f9a3ec940b17f89c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerIntro
+  player: {fileID: 1919807818}
+  bridge: {fileID: 2082183455}
+  sprite: {fileID: 2082183454}
+  hud: {fileID: 1454732012}
+  groundMask:
+    serializedVersion: 2
+    m_Bits: 64
+  pixelsPerUnit: 16
+  beamSpeed: 420
+  startHeight: 160
+  skipIntro: 0
+  hideUntilIntro: 1
+  beam: beam
+  beamIn: beam_in
+  beamEquip: beam_armor
+  beamInFallback: 0.26
+  beamEquipFallback: 2.159
+  fadeInClip: {fileID: 8300000, guid: 5ebddc43f7f982045be1262c2461cce3, type: 3}
+  equipClip: {fileID: 8300000, guid: c9b181f75fa431b4586a46e654dee3e9, type: 3}
+  fadeInVolume: 0.2
+  equipVolume: 0.355
 --- !u!1 &1936143252
 GameObject:
   m_ObjectHideFlags: 0
@@ -18401,8 +18435,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2082183454}
-  - component: {fileID: 2082183457}
   - component: {fileID: 2082183456}
+  - component: {fileID: 2082183457}
   - component: {fileID: 2082183455}
   m_Layer: 9
   m_Name: Visual

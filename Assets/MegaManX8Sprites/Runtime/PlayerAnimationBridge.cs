@@ -63,6 +63,7 @@ public class PlayerAnimationBridge : MonoBehaviour
 
     void OnStateChanged(PlayerController2D.State from, PlayerController2D.State to)
     {
+        if (Overridden) return;                            // intro/finish/cutscene estão no comando
         landing = false;
         switch (to)
         {
@@ -94,7 +95,7 @@ public class PlayerAnimationBridge : MonoBehaviour
 
     void LateUpdate()
     {
-        if (!player) return;
+        if (!player || Overridden) return;
         UpdateShootingLayer();
 
         var info = animator.GetCurrentAnimatorStateInfo(0);
@@ -141,6 +142,42 @@ public class PlayerAnimationBridge : MonoBehaviour
         animator.runtimeAnimatorController = wantShooting ? shootingController : normalController;
         animator.Play(hash, 0, time);
         animator.Update(0f);
+    }
+
+    // ================================================================== Controle externo (beam, victory, cutscenes)
+    /// <summary>Enquanto true, a ponte NÃO muda animações sozinha. Use PlayOverride para tocar a animação desejada.</summary>
+    public bool Overridden { get; private set; }
+
+    /// <summary>Liga/desliga o controle externo. Ao desligar volta ao idle/fall.</summary>
+    public void SetOverride(bool on)
+    {
+        Overridden = on;
+        animator.speed = 1f;
+        if (!on)
+        {
+            currentName = ""; landing = false;
+            Play(player && !player.IsGrounded ? fall : idle);
+        }
+    }
+
+    /// <summary>Toca uma tag uma vez (ou de trás para frente). Retorna a duração do clip em segundos (0 se desconhecida).</summary>
+    public float PlayOverride(string state, bool backwards = false)
+    {
+        Overridden = true;
+        int hash = Animator.StringToHash(state);
+        if (!animator.HasState(0, hash)) return 0f;
+        currentName = state;
+        animator.speed = backwards ? -1f : 1f;
+        animator.Play(hash, 0, backwards ? 1f : 0f);
+        return ClipLength(state);
+    }
+
+    public float ClipLength(string state)
+    {
+        var c = animator.runtimeAnimatorController;
+        if (c == null) return 0f;
+        foreach (var clip in c.animationClips) if (clip != null && clip.name == state) return clip.length;
+        return 0f;
     }
 
     void Play(string stateName)
