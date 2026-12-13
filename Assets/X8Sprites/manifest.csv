@@ -1,0 +1,7 @@
+json,frames,tags,anims_com_loop_info,anims_loop,tem_res
+src/Actors/Weapons/Projectiles/laser_shot.json,13,2,2,1,sim
+src/Actors/Weapons/Projectiles/medium_shot.json,8,1,1,1,sim
+src/Actors/Weapons/Projectiles/lemon.json,8,2,1,1,sim
+src/Actors/Weapons/Projectiles/laser_beam.json,13,2,2,1,sim
+src/Actors/Weapons/Projectiles/heavy_shot.json,8,1,1,1,sim
+src/Actors/Weapons/Projectiles/icarus_lemon.json,4,1,1,1,sim

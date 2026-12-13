@@ -1,0 +1,5540 @@
+fileFormatVersion: 2
+guid: 4885cde6e0e5c5c47af9c7c2fb6ff54c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 674437541955964878
+    second: arms_point_0
+  - first:
+      213: 4731919291378558804
+    second: arms_point_1
+  - first:
+      213: 3841250861650166270
+    second: arms_point_2
+  - first:
+      213: 6213950924888224065
+    second: arms_point_3
+  - first:
+      213: -6672966059610073520
+    second: arms_point_4
+  - first:
+      213: 8033057740582576664
+    second: arms_point_5
+  - first:
+      213: 3335243617543045137
+    second: arms_point_6
+  - first:
+      213: 3680025129703726222
+    second: arms_point_7
+  - first:
+      213: 4930436706789352099
+    second: arms_point_8
+  - first:
+      213: -858074658977498177
+    second: arms_point_9
+  - first:
+      213: 9052794374879045672
+    second: arms_point_10
+  - first:
+      213: -7861223882522669781
+    second: arms_point_11
+  - first:
+      213: -2120938310373439036
+    second: arms_point_12
+  - first:
+      213: 8833046931037978056
+    second: arms_point_13
+  - first:
+      213: 6596460316673936895
+    second: arms_point_14
+  - first:
+      213: -516207686914464075
+    second: arms_point_15
+  - first:
+      213: -1654317218484749642
+    second: arms_point_16
+  - first:
+      213: 2634873916028954900
+    second: arms_point_17
+  - first:
+      213: 5864885189761665764
+    second: arms_point_18
+  - first:
+      213: 5858719677231169941
+    second: arms_point_19
+  - first:
+      213: -7186806912220530811
+    second: arms_point_20
+  - first:
+      213: 8485168428480349784
+    second: arms_point_21
+  - first:
+      213: -2278303117130764234
+    second: arms_point_22
+  - first:
+      213: -4033780034133766674
+    second: arms_point_23
+  - first:
+      213: 2013669219368207651
+    second: arms_point_24
+  - first:
+      213: 6795690434847566459
+    second: arms_point_25
+  - first:
+      213: 7949541854736577954
+    second: arms_point_26
+  - first:
+      213: 9008136254298153323
+    second: arms_point_27
+  - first:
+      213: 7109112698388271269
+    second: arms_point_28
+  - first:
+      213: 6009557035677594514
+    second: arms_point_29
+  - first:
+      213: -8049131138477649394
+    second: arms_point_30
+  - first:
+      213: 5586384140857056253
+    second: arms_point_31
+  - first:
+      213: -4771258227008888
+    second: arms_point_32
+  - first:
+      213: 8010538182579483914
+    second: arms_point_33
+  - first:
+      213: -1930055730038683103
+    second: arms_point_34
+  - first:
+      213: 3010387032501837918
+    second: arms_point_35
+  - first:
+      213: -6502008819694376875
+    second: arms_point_36
+  - first:
+      213: 5811191304941756959
+    second: arms_point_37
+  - first:
+      213: 6848868515741739843
+    second: arms_point_38
+  - first:
+      213: 1143546606775170726
+    second: arms_point_39
+  - first:
+      213: -2678361936947811522
+    second: arms_point_40
+  - first:
+      213: 5544752740276363896
+    second: arms_point_41
+  - first:
+      213: 5711430660828888649
+    second: arms_point_42
+  - first:
+      213: -3550553056128292286
+    second: arms_point_43
+  - first:
+      213: 2802144106195551260
+    second: arms_point_44
+  - first:
+      213: -7586494724354087395
+    second: arms_point_45
+  - first:
+      213: 6217480950589619674
+    second: arms_point_46
+  - first:
+      213: 2840650985947353308
+    second: arms_point_47
+  - first:
+      213: 601255508242610218
+    second: arms_point_48
+  - first:
+      213: -7408496222765261621
+    second: arms_point_49
+  - first:
+      213: 8530568139593791147
+    second: arms_point_50
+  - first:
+      213: 1723148854955289753
+    second: arms_point_51
+  - first:
+      213: -1156580855731765408
+    second: arms_point_52
+  - first:
+      213: 605331946388108716
+    second: arms_point_53
+  - first:
+      213: 3186759555118699776
+    second: arms_point_54
+  - first:
+      213: -3037638465769992604
+    second: arms_point_55
+  - first:
+      213: -3669565954693900137
+    second: arms_point_56
+  - first:
+      213: -283429954202705462
+    second: arms_point_57
+  - first:
+      213: 4518050005485879176
+    second: arms_point_58
+  - first:
+      213: 2736005685934610641
+    second: arms_point_59
+  - first:
+      213: 7772963918818755561
+    second: arms_point_60
+  - first:
+      213: -8343648453005328660
+    second: arms_point_61
+  - first:
+      213: -3560819196026675131
+    second: arms_point_62
+  - first:
+      213: -1021954190671516499
+    second: arms_point_63
+  - first:
+      213: 2164791756664420826
+    second: arms_point_64
+  - first:
+      213: -8772770457792906158
+    second: arms_point_65
+  - first:
+      213: -3926184585737999342
+    second: arms_point_66
+  - first:
+      213: -4395055860634035364
+    second: arms_point_67
+  - first:
+      213: -7611116058652422044
+    second: arms_point_68
+  - first:
+      213: -3011259420728103752
+    second: arms_point_69
+  - first:
+      213: 5244060124899619433
+    second: arms_point_70
+  - first:
+      213: -4762253770092089504
+    second: arms_point_71
+  - first:
+      213: 4303323148331318106
+    second: arms_point_72
+  - first:
+      213: 1907933197810420446
+    second: arms_point_73
+  - first:
+      213: -4014406311814783944
+    second: arms_point_74
+  - first:
+      213: -5110838832119842666
+    second: arms_point_75
+  - first:
+      213: -3483710570176590308
+    second: arms_point_76
+  - first:
+      213: -1560254208959148016
+    second: arms_point_77
+  - first:
+      213: 965678037481971418
+    second: arms_point_78
+  - first:
+      213: -2598030855752691546
+    second: arms_point_79
+  - first:
+      213: 9056105438606027549
+    second: arms_point_80
+  - first:
+      213: -1226760332766575921
+    second: arms_point_81
+  - first:
+      213: -902681050268053506
+    second: arms_point_82
+  - first:
+      213: -2269589022780947439
+    second: arms_point_83
+  - first:
+      213: 1023387336603804323
+    second: arms_point_84
+  - first:
+      213: 5133114371651686906
+    second: arms_point_85
+  - first:
+      213: 3981505472747111684
+    second: arms_point_86
+  - first:
+      213: 7661903178766425684
+    second: arms_point_87
+  - first:
+      213: 4231804904797924884
+    second: arms_point_88
+  - first:
+      213: 2597757294546160177
+    second: arms_point_89
+  - first:
+      213: 1292789574648851537
+    second: arms_point_90
+  - first:
+      213: 1175572504392054770
+    second: arms_point_91
+  - first:
+      213: 3604534467436131011
+    second: arms_point_92
+  - first:
+      213: -6942133377746142746
+    second: arms_point_93
+  - first:
+      213: 5208770838541338508
+    second: arms_point_94
+  - first:
+      213: -8986291517380612914
+    second: arms_point_95
+  - first:
+      213: -4811401232254114821
+    second: arms_point_96
+  - first:
+      213: 5603016677550600751
+    second: arms_point_97
+  - first:
+      213: -1106215021064944435
+    second: arms_point_98
+  - first:
+      213: 333258483800874065
+    second: arms_point_99
+  - first:
+      213: -595534375291259067
+    second: arms_point_100
+  - first:
+      213: 3604592346405577839
+    second: arms_point_101
+  - first:
+      213: 115651766989270223
+    second: arms_point_102
+  - first:
+      213: 6668025787707502770
+    second: arms_point_103
+  - first:
+      213: -1108763805045398631
+    second: arms_point_104
+  - first:
+      213: 5422979758095205078
+    second: arms_point_105
+  - first:
+      213: -6913828270868243919
+    second: arms_point_106
+  - first:
+      213: 7159881045489114859
+    second: arms_point_107
+  - first:
+      213: 3770141991472370754
+    second: arms_point_108
+  - first:
+      213: -538823841841582748
+    second: arms_point_109
+  - first:
+      213: -6565491988722606303
+    second: arms_point_110
+  - first:
+      213: -8353634392757360734
+    second: arms_point_111
+  - first:
+      213: 2232953222819128406
+    second: arms_point_112
+  - first:
+      213: -1040807948013821464
+    second: arms_point_113
+  - first:
+      213: -1629077218651915363
+    second: arms_point_114
+  - first:
+      213: 5098203506078147694
+    second: arms_point_115
+  - first:
+      213: -8092446806150754229
+    second: arms_point_116
+  - first:
+      213: 5600982511848664874
+    second: arms_point_117
+  - first:
+      213: -8767567758379241307
+    second: arms_point_118
+  - first:
+      213: 89479761464483048
+    second: arms_point_119
+  - first:
+      213: 542181105508063326
+    second: arms_point_120
+  - first:
+      213: -3176043443238377502
+    second: arms_point_121
+  - first:
+      213: -3177338843617850077
+    second: arms_point_122
+  - first:
+      213: 5474578319677965944
+    second: arms_point_123
+  - first:
+      213: -8587058681353055703
+    second: arms_point_124
+  - first:
+      213: 193226013040218678
+    second: arms_point_125
+  - first:
+      213: -1267187818429321264
+    second: arms_point_126
+  - first:
+      213: 3075139796103773491
+    second: arms_point_127
+  - first:
+      213: 6472781497326456026
+    second: arms_point_128
+  - first:
+      213: 8136929102300399384
+    second: arms_point_129
+  - first:
+      213: 8480142960137226365
+    second: arms_point_130
+  - first:
+      213: 9135881733439471557
+    second: arms_point_131
+  - first:
+      213: 3724187786514355468
+    second: arms_point_132
+  - first:
+      213: 8703240655051623733
+    second: arms_point_133
+  - first:
+      213: 2339309822946578967
+    second: arms_point_134
+  - first:
+      213: -3426419955005479600
+    second: arms_point_135
+  - first:
+      213: 7872662318922184450
+    second: arms_point_136
+  - first:
+      213: -7388710721227118489
+    second: arms_point_137
+  - first:
+      213: 6175010480833619649
+    second: arms_point_138
+  - first:
+      213: 7530002057604835366
+    second: arms_point_139
+  - first:
+      213: 1322721098848418856
+    second: arms_point_140
+  - first:
+      213: -485045626645321637
+    second: arms_point_141
+  - first:
+      213: -1761726434392103377
+    second: arms_point_142
+  - first:
+      213: -3506009239159411622
+    second: arms_point_143
+  - first:
+      213: -6113590174754916909
+    second: arms_point_144
+  - first:
+      213: 5811881152497523968
+    second: arms_point_145
+  - first:
+      213: -3548354633986410820
+    second: arms_point_146
+  - first:
+      213: 9207345446025677717
+    second: arms_point_147
+  - first:
+      213: -6904164199518369472
+    second: arms_point_148
+  - first:
+      213: -4283273391902573657
+    second: arms_point_149
+  - first:
+      213: -4941069788401535941
+    second: arms_point_150
+  - first:
+      213: 4462626726770478466
+    second: arms_point_151
+  - first:
+      213: -5710908482609910612
+    second: arms_point_152
+  - first:
+      213: 5956970591772749697
+    second: arms_point_153
+  - first:
+      213: 2086298665044577015
+    second: arms_point_154
+  - first:
+      213: -6786192405242169832
+    second: arms_point_155
+  - first:
+      213: 2806971255068318616
+    second: arms_point_156
+  - first:
+      213: 5692671897604733273
+    second: arms_point_157
+  - first:
+      213: -1357138182056927038
+    second: arms_point_158
+  - first:
+      213: -3742977963031199105
+    second: arms_point_159
+  - first:
+      213: 966104110172047417
+    second: arms_point_160
+  - first:
+      213: 8406017174574997298
+    second: arms_point_161
+  - first:
+      213: 9024536120193020569
+    second: arms_point_162
+  - first:
+      213: -2029096493451851337
+    second: arms_point_163
+  - first:
+      213: -7775617636098872178
+    second: arms_point_164
+  - first:
+      213: -5947894044577716928
+    second: arms_point_165
+  - first:
+      213: 7227312656276141628
+    second: arms_point_166
+  - first:
+      213: -5646767608187660823
+    second: arms_point_167
+  - first:
+      213: -6818866003963073529
+    second: arms_point_168
+  - first:
+      213: 520071794036518184
+    second: arms_point_169
+  - first:
+      213: 5772948148228263524
+    second: arms_point_170
+  - first:
+      213: -2323674441802356330
+    second: arms_point_171
+  - first:
+      213: 5023253598420969786
+    second: arms_point_172
+  - first:
+      213: -4066498969889971395
+    second: arms_point_173
+  - first:
+      213: 5740743917955257859
+    second: arms_point_174
+  - first:
+      213: 4523124766503795987
+    second: arms_point_175
+  - first:
+      213: -6662430195906645800
+    second: arms_point_176
+  - first:
+      213: -3971445693582810560
+    second: arms_point_177
+  - first:
+      213: 6242716497919461595
+    second: arms_point_178
+  - first:
+      213: 4985111110975208114
+    second: arms_point_179
+  - first:
+      213: -1142470331211566604
+    second: arms_point_180
+  - first:
+      213: 1878934066570142544
+    second: arms_point_181
+  - first:
+      213: 1924956937354322652
+    second: arms_point_182
+  - first:
+      213: -6520794539157116270
+    second: arms_point_183
+  - first:
+      213: 7841876799666945826
+    second: arms_point_184
+  - first:
+      213: 7664662977911009107
+    second: arms_point_185
+  - first:
+      213: -2243441388736679021
+    second: arms_point_186
+  - first:
+      213: 2112764989195780744
+    second: arms_point_187
+  - first:
+      213: -1978730804819099520
+    second: arms_point_188
+  - first:
+      213: -7820754870145976114
+    second: arms_point_189
+  - first:
+      213: -4420609312022599697
+    second: arms_point_190
+  - first:
+      213: 6706736803036976554
+    second: arms_point_191
+  - first:
+      213: 6615051069020085262
+    second: arms_point_192
+  - first:
+      213: 6963172037966601275
+    second: arms_point_193
+  - first:
+      213: 3861223343578070318
+    second: arms_point_194
+  - first:
+      213: 8525510208779768979
+    second: arms_point_195
+  - first:
+      213: 4025874130223869556
+    second: arms_point_196
+  - first:
+      213: -2801797410336642038
+    second: arms_point_197
+  - first:
+      213: 2968462778168694191
+    second: arms_point_198
+  - first:
+      213: 7568124324880926902
+    second: arms_point_199
+  - first:
+      213: 5168074732813864834
+    second: arms_point_200
+  - first:
+      213: -3330705602493475099
+    second: arms_point_201
+  - first:
+      213: -3917912410007204596
+    second: arms_point_202
+  - first:
+      213: 8960292605200503716
+    second: arms_point_203
+  - first:
+      213: -4120964813373670320
+    second: arms_point_204
+  - first:
+      213: 8010232742937388073
+    second: arms_point_205
+  - first:
+      213: 6994343576391366337
+    second: arms_point_206
+  - first:
+      213: 3691819518954664432
+    second: arms_point_207
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: arms_point_0
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 522
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf097ffe551c5900800000000000000
+      internalID: 674437541955964878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_1
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 526
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457ef6456872ba140800000000000000
+      internalID: 4731919291378558804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_2
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 526
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef142dd8e4dde4530800000000000000
+      internalID: 3841250861650166270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_3
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 523
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1413ca971736c3650800000000000000
+      internalID: 6213950924888224065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_4
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 527
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05614b249bcd463a0800000000000000
+      internalID: -6672966059610073520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_5
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 527
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81260af34772b7f60800000000000000
+      internalID: 8033057740582576664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_6
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 524
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110ca07366a294e20800000000000000
+      internalID: 3335243617543045137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_7
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 528
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c508c9b53121330800000000000000
+      internalID: 3680025129703726222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_8
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 528
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a2e9bfef0e6c6440800000000000000
+      internalID: 4930436706789352099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_9
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 529
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbbb1e8d4a18714f0800000000000000
+      internalID: -858074658977498177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_10
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 528
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828e15b258cf1ad70800000000000000
+      internalID: 9052794374879045672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_11
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 523
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d4b66878257e290800000000000000
+      internalID: -7861223882522669781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_12
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 528
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c98cab08d9e092e0800000000000000
+      internalID: -2120938310373439036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_13
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 525
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd7fd06269459a70800000000000000
+      internalID: 8833046931037978056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_14
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 525
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd8f4e55b55b8b50800000000000000
+      internalID: 6596460316673936895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_15
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 523
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6232ff7df06d8f0800000000000000
+      internalID: -516207686914464075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_16
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 524
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba7766314faa09e0800000000000000
+      internalID: -1654317218484749642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_17
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 522
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41929d0ddd3f09420800000000000000
+      internalID: 2634873916028954900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_18
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 523
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea8130b102446150800000000000000
+      internalID: 5864885189761665764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_19
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 523
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59184ff618a5e4150800000000000000
+      internalID: 5858719677231169941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_20
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 524
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587f5cfc035534c90800000000000000
+      internalID: -7186806912220530811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_21
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 467
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8564ee6babf51c570800000000000000
+      internalID: 8485168428480349784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_22
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 468
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63071ccc267d160e0800000000000000
+      internalID: -2278303117130764234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_23
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 467
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eedc46b4e622508c0800000000000000
+      internalID: -4033780034133766674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_24
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 468
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32584937c7df1fb10800000000000000
+      internalID: 2013669219368207651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_25
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 467
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7aeb9402742f4e50800000000000000
+      internalID: 6795690434847566459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_26
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 468
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a57caac232725e60800000000000000
+      internalID: 7949541854736577954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_27
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 467
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6162c53234530d70800000000000000
+      internalID: 9008136254298153323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_28
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 468
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0d6af5554a8a260800000000000000
+      internalID: 7109112698388271269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_29
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 467
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2933301b84c366350800000000000000
+      internalID: 6009557035677594514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_30
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 468
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02118c20edbb4090800000000000000
+      internalID: -8049131138477649394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_31
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 467
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb19a637c2d68d40800000000000000
+      internalID: 5586384140857056253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_32
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 468
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a5f30e09c0feff0800000000000000
+      internalID: -4771258227008888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_33
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 467
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a057a5019062b2f60800000000000000
+      internalID: 8010538182579483914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_34
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 468
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a46561a801735e0800000000000000
+      internalID: -1930055730038683103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_35
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 467
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50e6bc6e0b07c920800000000000000
+      internalID: 3010387032501837918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_36
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 468
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558e8a77d6934c5a0800000000000000
+      internalID: -6502008819694376875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_37
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 467
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1264ece3bf75a050800000000000000
+      internalID: 5811191304941756959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_38
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 468
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ba422d0a11c0f50800000000000000
+      internalID: 6848868515741739843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_39
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 467
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a6ffe08491bedf00800000000000000
+      internalID: 1143546606775170726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_40
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 468
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b6c48420c84dad0800000000000000
+      internalID: -2678361936947811522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_41
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 410
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872eb8b6d3be2fc40800000000000000
+      internalID: 5544752740276363896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_42
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 430
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94efaf1fce3134f40800000000000000
+      internalID: 5711430660828888649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_43
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 421
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24aab4d9ec6e9bec0800000000000000
+      internalID: -3550553056128292286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_44
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 412
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c148d3bd73733e620800000000000000
+      internalID: 2802144106195551260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_45
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 412
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16ef704e3b57b690800000000000000
+      internalID: -7586494724354087395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_46
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 416
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: addf6a1abfde84650800000000000000
+      internalID: 6217480950589619674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_47
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 410
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0514475050c6720800000000000000
+      internalID: 2840650985947353308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_48
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 415
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a283c0cf2b6185800800000000000000
+      internalID: 601255508242610218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_49
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 410
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bccd042ffebbf2990800000000000000
+      internalID: -7408496222765261621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_50
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 409
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6b0cca68aa26670800000000000000
+      internalID: 8530568139593791147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_51
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 418
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c2bb201cad9e710800000000000000
+      internalID: 1723148854955289753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_52
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 412
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f371ce6dff2ffe0800000000000000
+      internalID: -1156580855731765408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_53
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 416
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5b8a3b232966800800000000000000
+      internalID: 605331946388108716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_54
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 412
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0059e636ee4a93c20800000000000000
+      internalID: 3186759555118699776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_55
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 416
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e87b3d8e328d5d0800000000000000
+      internalID: -3037638465769992604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_56
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 416
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7985a96d435131dc0800000000000000
+      internalID: -3669565954693900137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_57
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 411
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac1ea0555fd011cf0800000000000000
+      internalID: -283429954202705462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_58
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 416
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88fff66da8653be30800000000000000
+      internalID: 4518050005485879176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_59
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 415
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d8d495ecae38f520800000000000000
+      internalID: 2736005685934610641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_60
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 411
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3ce11508d1fdb60800000000000000
+      internalID: 7772963918818755561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_61
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 415
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee31e340f7653c80800000000000000
+      internalID: -8343648453005328660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_62
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 411
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5402077aecd659ec0800000000000000
+      internalID: -3560819196026675131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_63
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 415
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac6d40041a41d1f0800000000000000
+      internalID: -1021954190671516499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_64
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 402
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad93da412a2ea0e10800000000000000
+      internalID: 2164791756664420826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_65
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 355
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c763fafbbd04680800000000000000
+      internalID: -8772770457792906158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_66
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 359
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ce87ccbe36389c0800000000000000
+      internalID: -3926184585737999342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_67
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 355
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5bd8e21bff9103c0800000000000000
+      internalID: -4395055860634035364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_68
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 360
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46050c32542ef5690800000000000000
+      internalID: -7611116058652422044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_69
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 358
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bce3fcd28bd536d0800000000000000
+      internalID: -3011259420728103752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_70
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 361
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962be6d36e4a6c840800000000000000
+      internalID: 5244060124899619433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_71
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 362
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f65677d6319edb0800000000000000
+      internalID: -4762253770092089504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_72
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 360
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5bf00a7a9978bb30800000000000000
+      internalID: 4303323148331318106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_73
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 362
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda4aae72275a7a10800000000000000
+      internalID: 1907933197810420446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_74
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 359
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c91388ab6f948c0800000000000000
+      internalID: -4014406311814783944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_75
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 362
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698793b1927a219b0800000000000000
+      internalID: -5110838832119842666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_76
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 359
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1ec954a1bf57afc0800000000000000
+      internalID: -3483710570176590308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_77
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 361
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0109ea3401dd85ae0800000000000000
+      internalID: -1560254208959148016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_78
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 359
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade52870f07c66d00800000000000000
+      internalID: 965678037481971418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_79
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 358
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a05b5f93b0f1fbd0800000000000000
+      internalID: -2598030855752691546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_80
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 360
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b68944aefbdad70800000000000000
+      internalID: 9056105438606027549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_81
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 362
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc288ec1afba9fee0800000000000000
+      internalID: -1226760332766575921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_82
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 356
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: effcb4d0e580973f0800000000000000
+      internalID: -902681050268053506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_83
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 361
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114040ffeccc080e0800000000000000
+      internalID: -2269589022780947439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_84
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 361
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a227e94c5dc33e00800000000000000
+      internalID: 1023387336603804323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_85
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 359
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af150c9135c7c3740800000000000000
+      internalID: 5133114371651686906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_86
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 306
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4058d5ee126214730800000000000000
+      internalID: 3981505472747111684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_87
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 311
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e1fc9b85c845a60800000000000000
+      internalID: 7661903178766425684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_88
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 304
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e6c3dc3246aba30800000000000000
+      internalID: 4231804904797924884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_89
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 312
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a8a12fe761d0420800000000000000
+      internalID: 2597757294546160177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_90
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 306
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ce546c449e0f110800000000000000
+      internalID: 1292789574648851537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_91
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 304
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f7310cd6f8705010800000000000000
+      internalID: 1175572504392054770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_92
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 312
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c2be202001e50230800000000000000
+      internalID: 3604534467436131011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_93
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 306
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e9fe04597698af90800000000000000
+      internalID: -6942133377746142746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_94
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 304
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c878babfa75494840800000000000000
+      internalID: 5208770838541338508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_95
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 311
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc2c62f9774a4380800000000000000
+      internalID: -8986291517380612914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_96
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 306
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3ed9732187a3db0800000000000000
+      internalID: -4811401232254114821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_97
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 304
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f223eff6bf9e1cd40800000000000000
+      internalID: 5603016677550600751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_98
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 310
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc40930ac4fe5a0f0800000000000000
+      internalID: -1106215021064944435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_99
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 306
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15c165943d8ff9400800000000000000
+      internalID: 333258483800874065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_100
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 305
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547fa3514ac3cb7f0800000000000000
+      internalID: -595534375291259067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_101
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 309
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f64a89f14a5160230800000000000000
+      internalID: 3604592346405577839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_102
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 306
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fccaa095ba0ea9100800000000000000
+      internalID: 115651766989270223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_103
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 305
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0337d0026998c50800000000000000
+      internalID: 6668025787707502770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_104
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 306
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993657c9131ec90f0800000000000000
+      internalID: -1108763805045398631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_105
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 305
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d206699b5b424b40800000000000000
+      internalID: 5422979758095205078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_106
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 305
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a58d491d52d00a0800000000000000
+      internalID: -6913828270868243919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_107
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 303
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee5e6e40e10d5360800000000000000
+      internalID: 7159881045489114859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_108
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 306
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2449e7a8a2c325430800000000000000
+      internalID: 3770141991472370754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_109
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 306
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d65861296b588f0800000000000000
+      internalID: -538823841841582748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_110
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 302
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f148c52dfa2e4a0800000000000000
+      internalID: -6565491988722606303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_111
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 299
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7263c77cde11c80800000000000000
+      internalID: -8353634392757360734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_112
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 301
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654a23e102b0dfe10800000000000000
+      internalID: 2232953222819128406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_113
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 297
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1ab3b8fae4e81f0800000000000000
+      internalID: -1040807948013821464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_114
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 253
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b329e96ea5469e0800000000000000
+      internalID: -1629077218651915363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_115
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 262
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64607cc31570c640800000000000000
+      internalID: 5098203506078147694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_116
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 255
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b40d3a3618ad1bf80800000000000000
+      internalID: -8092446806150754229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_117
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 253
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f2ae35befaabd40800000000000000
+      internalID: 5600982511848664874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_118
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 253
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a033a98397535680800000000000000
+      internalID: -8767567758379241307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_119
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 250
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec5da47e55ed3100800000000000000
+      internalID: 89479761464483048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_120
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 249
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e589cb5c7d6368700800000000000000
+      internalID: 542181105508063326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_121
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 245
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e76196d05d6ce3d0800000000000000
+      internalID: -3176043443238377502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_122
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 246
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d8b1fe723d7e3d0800000000000000
+      internalID: -3177338843617850077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_123
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 245
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876c577e9fb99fb40800000000000000
+      internalID: 5474578319677965944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_124
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 245
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 922548020a3a4d880800000000000000
+      internalID: -8587058681353055703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_125
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 245
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63290acf80a7ea200800000000000000
+      internalID: 193226013040218678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_126
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 252
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df61da946b0a6ee0800000000000000
+      internalID: -1267187818429321264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_127
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 251
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33dbe6d0a571daa20800000000000000
+      internalID: 3075139796103773491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_128
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 249
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc4dd04a70f3d950800000000000000
+      internalID: 6472781497326456026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_129
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 247
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817472148ed2ce070800000000000000
+      internalID: 8136929102300399384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_130
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 249
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d78428fa7158fa570800000000000000
+      internalID: 8480142960137226365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_131
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 249
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cfb3a7580c29ce70800000000000000
+      internalID: 9135881733439471557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_132
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 249
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05590c6f09fea330800000000000000
+      internalID: 3724187786514355468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_133
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 194
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d0717934f18c870800000000000000
+      internalID: 8703240655051623733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_134
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 193
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7121058c3e5e67020800000000000000
+      internalID: 2339309822946578967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_135
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 200
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 055a6927439e270d0800000000000000
+      internalID: -3426419955005479600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_136
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 194
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207b5fbfaa0514d60800000000000000
+      internalID: 7872662318922184450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_137
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 192
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76823210fb6067990800000000000000
+      internalID: -7388710721227118489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_138
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 200
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6e662d05b02b550800000000000000
+      internalID: 6175010480833619649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_139
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 194
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6282f79c9f0ff7860800000000000000
+      internalID: 7530002057604835366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_140
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 192
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c36c1d4df3b5210800000000000000
+      internalID: 1322721098848418856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_141
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 195
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58e2fb8295c449f0800000000000000
+      internalID: -485045626645321637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_142
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 195
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f26a4a654271d87e0800000000000000
+      internalID: -1761726434392103377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_143
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 192
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c6aa03c27285fc0800000000000000
+      internalID: -3506009239159411622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_144
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 194
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d53a63902a282ba0800000000000000
+      internalID: -6113590174754916909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_145
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 194
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d17639d13f7a050800000000000000
+      internalID: 5811881152497523968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_146
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 195
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6f028a246b1cec0800000000000000
+      internalID: -3548354633986410820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_147
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 193
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59bcbaa86ef07cf70800000000000000
+      internalID: 9207345446025677717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_148
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 194
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0490db88d3b7f20a0800000000000000
+      internalID: -6904164199518369472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_149
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 192
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7abb3c73b81ce84c0800000000000000
+      internalID: -4283273391902573657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_150
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 194
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3479e3d43bcd6bb0800000000000000
+      internalID: -4941069788401535941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_151
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 197
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d815e2d5f6eed30800000000000000
+      internalID: 4462626726770478466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_152
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 197
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac65452ef6ceb0b0800000000000000
+      internalID: -5710908482609910612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_153
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 188
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f201c11396ba250800000000000000
+      internalID: 5956970591772749697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_154
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 189
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa8a59059504fc10800000000000000
+      internalID: 2086298665044577015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_155
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 190
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 816361456f992d1a0800000000000000
+      internalID: -6786192405242169832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_156
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 189
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b54190c7d54f620800000000000000
+      internalID: 2806971255068318616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_157
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 191
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95934970eee600f40800000000000000
+      internalID: 5692671897604733273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_158
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 191
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0a06b830a7a2de0800000000000000
+      internalID: -1357138182056927038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_159
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 140
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f72096faf554e0cc0800000000000000
+      internalID: -3742977963031199105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_160
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 141
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93889dec19a486d00800000000000000
+      internalID: 966104110172047417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_161
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 141
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f1062551c28a470800000000000000
+      internalID: 8406017174574997298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_162
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 140
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99279ca89c79d3d70800000000000000
+      internalID: 9024536120193020569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_163
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 139
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9cfc46d7337d3e0800000000000000
+      internalID: -2029096493451851337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_164
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 141
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c601bf4f4771490800000000000000
+      internalID: -7775617636098872178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_165
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 143
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045a84731e5d47da0800000000000000
+      internalID: -5947894044577716928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_166
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 137
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c363606a1929c4460800000000000000
+      internalID: 7227312656276141628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_167
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 144
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e5dac837c6a2a1b0800000000000000
+      internalID: -5646767608187660823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_168
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 138
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c2bce4f758e51a0800000000000000
+      internalID: -6818866003963073529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_169
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 146
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d2f3d8a8aa73700800000000000000
+      internalID: 520071794036518184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_170
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 142
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e05e121c1ad1050800000000000000
+      internalID: 5772948148228263524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_171
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 142
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69967b21866a0cfd0800000000000000
+      internalID: -2323674441802356330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_172
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 134
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39a59e888e26b540800000000000000
+      internalID: 5023253598420969786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_173
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 135
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d33673c6bb4e097c0800000000000000
+      internalID: -4066498969889971395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_174
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 135
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30615387d283baf40800000000000000
+      internalID: 5740743917955257859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_175
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 135
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31dfa36b20e55ce30800000000000000
+      internalID: 4523124766503795987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_176
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 134
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0f520390b4a83a0800000000000000
+      internalID: -6662430195906645800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_177
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 135
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042ed3dee2792e8c0800000000000000
+      internalID: -3971445693582810560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_178
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 86
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd8c5fb549592a650800000000000000
+      internalID: 6242716497919461595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_179
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 86
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bab787a42cae2540800000000000000
+      internalID: 4985111110975208114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_180
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 86
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f136bd69412520f0800000000000000
+      internalID: -1142470331211566604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_181
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 86
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0532b4a1490531a10800000000000000
+      internalID: 1878934066570142544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_182
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 82
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2adeab222d6ba10800000000000000
+      internalID: 1924956937354322652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_183
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 25
+        width: 20
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29aab305aeb7185a0800000000000000
+      internalID: -6520794539157116270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_184
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 84
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f7688b661f3dc60800000000000000
+      internalID: 7841876799666945826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_185
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 84
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f29798e5a5e5a60800000000000000
+      internalID: 7664662977911009107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_186
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 79
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393f0f571f1bdd0e0800000000000000
+      internalID: -2243441388736679021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_187
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 85
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88285e2509c025d10800000000000000
+      internalID: 2112764989195780744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_188
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 79
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08082a811d22a84e0800000000000000
+      internalID: -1978730804819099520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_189
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 79
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8fa89b1e8177390800000000000000
+      internalID: -7820754870145976114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_190
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 86
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe7eb1a8047d6a2c0800000000000000
+      internalID: -4420609312022599697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_191
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 79
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa5de0ba69d131d50800000000000000
+      internalID: 6706736803036976554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_192
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 85
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c920436e16dcb50800000000000000
+      internalID: 6615051069020085262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_193
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 23
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c9ee8731822a060800000000000000
+      internalID: 6963172037966601275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_194
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 29
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2dba606c22d59530800000000000000
+      internalID: 3861223343578070318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_195
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 27
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 394d8436d52b05670800000000000000
+      internalID: 8525510208779768979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_196
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 23
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ead620137ced730800000000000000
+      internalID: 4025874130223869556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_197
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 29
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c664099140e19d0800000000000000
+      internalID: -2801797410336642038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_198
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 28
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5d6bd4b29123920800000000000000
+      internalID: 2968462778168694191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_199
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 23
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b84580d9f0670960800000000000000
+      internalID: 7568124324880926902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_200
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 29
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28fca0e7690b8b740800000000000000
+      internalID: 5168074732813864834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_201
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 23
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e619ffb6e4f6c1d0800000000000000
+      internalID: -3330705602493475099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_202
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 24
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d0d6ccb67c0a9c0800000000000000
+      internalID: -3917912410007204596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_203
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 25
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3198896aa595c70800000000000000
+      internalID: 8960292605200503716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_204
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 28
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c7af606546fc6c0800000000000000
+      internalID: -4120964813373670320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_205
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 24
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9246cfa5d301a2f60800000000000000
+      internalID: 8010232742937388073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_206
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 29
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6b7d3dc66e01160800000000000000
+      internalID: 6994343576391366337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arms_point_207
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 23
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f1752ada4afb3330800000000000000
+      internalID: 3691819518954664432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      arms_point_0: 674437541955964878
+      arms_point_1: 4731919291378558804
+      arms_point_10: 9052794374879045672
+      arms_point_100: -595534375291259067
+      arms_point_101: 3604592346405577839
+      arms_point_102: 115651766989270223
+      arms_point_103: 6668025787707502770
+      arms_point_104: -1108763805045398631
+      arms_point_105: 5422979758095205078
+      arms_point_106: -6913828270868243919
+      arms_point_107: 7159881045489114859
+      arms_point_108: 3770141991472370754
+      arms_point_109: -538823841841582748
+      arms_point_11: -7861223882522669781
+      arms_point_110: -6565491988722606303
+      arms_point_111: -8353634392757360734
+      arms_point_112: 2232953222819128406
+      arms_point_113: -1040807948013821464
+      arms_point_114: -1629077218651915363
+      arms_point_115: 5098203506078147694
+      arms_point_116: -8092446806150754229
+      arms_point_117: 5600982511848664874
+      arms_point_118: -8767567758379241307
+      arms_point_119: 89479761464483048
+      arms_point_12: -2120938310373439036
+      arms_point_120: 542181105508063326
+      arms_point_121: -3176043443238377502
+      arms_point_122: -3177338843617850077
+      arms_point_123: 5474578319677965944
+      arms_point_124: -8587058681353055703
+      arms_point_125: 193226013040218678
+      arms_point_126: -1267187818429321264
+      arms_point_127: 3075139796103773491
+      arms_point_128: 6472781497326456026
+      arms_point_129: 8136929102300399384
+      arms_point_13: 8833046931037978056
+      arms_point_130: 8480142960137226365
+      arms_point_131: 9135881733439471557
+      arms_point_132: 3724187786514355468
+      arms_point_133: 8703240655051623733
+      arms_point_134: 2339309822946578967
+      arms_point_135: -3426419955005479600
+      arms_point_136: 7872662318922184450
+      arms_point_137: -7388710721227118489
+      arms_point_138: 6175010480833619649
+      arms_point_139: 7530002057604835366
+      arms_point_14: 6596460316673936895
+      arms_point_140: 1322721098848418856
+      arms_point_141: -485045626645321637
+      arms_point_142: -1761726434392103377
+      arms_point_143: -3506009239159411622
+      arms_point_144: -6113590174754916909
+      arms_point_145: 5811881152497523968
+      arms_point_146: -3548354633986410820
+      arms_point_147: 9207345446025677717
+      arms_point_148: -6904164199518369472
+      arms_point_149: -4283273391902573657
+      arms_point_15: -516207686914464075
+      arms_point_150: -4941069788401535941
+      arms_point_151: 4462626726770478466
+      arms_point_152: -5710908482609910612
+      arms_point_153: 5956970591772749697
+      arms_point_154: 2086298665044577015
+      arms_point_155: -6786192405242169832
+      arms_point_156: 2806971255068318616
+      arms_point_157: 5692671897604733273
+      arms_point_158: -1357138182056927038
+      arms_point_159: -3742977963031199105
+      arms_point_16: -1654317218484749642
+      arms_point_160: 966104110172047417
+      arms_point_161: 8406017174574997298
+      arms_point_162: 9024536120193020569
+      arms_point_163: -2029096493451851337
+      arms_point_164: -7775617636098872178
+      arms_point_165: -5947894044577716928
+      arms_point_166: 7227312656276141628
+      arms_point_167: -5646767608187660823
+      arms_point_168: -6818866003963073529
+      arms_point_169: 520071794036518184
+      arms_point_17: 2634873916028954900
+      arms_point_170: 5772948148228263524
+      arms_point_171: -2323674441802356330
+      arms_point_172: 5023253598420969786
+      arms_point_173: -4066498969889971395
+      arms_point_174: 5740743917955257859
+      arms_point_175: 4523124766503795987
+      arms_point_176: -6662430195906645800
+      arms_point_177: -3971445693582810560
+      arms_point_178: 6242716497919461595
+      arms_point_179: 4985111110975208114
+      arms_point_18: 5864885189761665764
+      arms_point_180: -1142470331211566604
+      arms_point_181: 1878934066570142544
+      arms_point_182: 1924956937354322652
+      arms_point_183: -6520794539157116270
+      arms_point_184: 7841876799666945826
+      arms_point_185: 7664662977911009107
+      arms_point_186: -2243441388736679021
+      arms_point_187: 2112764989195780744
+      arms_point_188: -1978730804819099520
+      arms_point_189: -7820754870145976114
+      arms_point_19: 5858719677231169941
+      arms_point_190: -4420609312022599697
+      arms_point_191: 6706736803036976554
+      arms_point_192: 6615051069020085262
+      arms_point_193: 6963172037966601275
+      arms_point_194: 3861223343578070318
+      arms_point_195: 8525510208779768979
+      arms_point_196: 4025874130223869556
+      arms_point_197: -2801797410336642038
+      arms_point_198: 2968462778168694191
+      arms_point_199: 7568124324880926902
+      arms_point_2: 3841250861650166270
+      arms_point_20: -7186806912220530811
+      arms_point_200: 5168074732813864834
+      arms_point_201: -3330705602493475099
+      arms_point_202: -3917912410007204596
+      arms_point_203: 8960292605200503716
+      arms_point_204: -4120964813373670320
+      arms_point_205: 8010232742937388073
+      arms_point_206: 6994343576391366337
+      arms_point_207: 3691819518954664432
+      arms_point_21: 8485168428480349784
+      arms_point_22: -2278303117130764234
+      arms_point_23: -4033780034133766674
+      arms_point_24: 2013669219368207651
+      arms_point_25: 6795690434847566459
+      arms_point_26: 7949541854736577954
+      arms_point_27: 9008136254298153323
+      arms_point_28: 7109112698388271269
+      arms_point_29: 6009557035677594514
+      arms_point_3: 6213950924888224065
+      arms_point_30: -8049131138477649394
+      arms_point_31: 5586384140857056253
+      arms_point_32: -4771258227008888
+      arms_point_33: 8010538182579483914
+      arms_point_34: -1930055730038683103
+      arms_point_35: 3010387032501837918
+      arms_point_36: -6502008819694376875
+      arms_point_37: 5811191304941756959
+      arms_point_38: 6848868515741739843
+      arms_point_39: 1143546606775170726
+      arms_point_4: -6672966059610073520
+      arms_point_40: -2678361936947811522
+      arms_point_41: 5544752740276363896
+      arms_point_42: 5711430660828888649
+      arms_point_43: -3550553056128292286
+      arms_point_44: 2802144106195551260
+      arms_point_45: -7586494724354087395
+      arms_point_46: 6217480950589619674
+      arms_point_47: 2840650985947353308
+      arms_point_48: 601255508242610218
+      arms_point_49: -7408496222765261621
+      arms_point_5: 8033057740582576664
+      arms_point_50: 8530568139593791147
+      arms_point_51: 1723148854955289753
+      arms_point_52: -1156580855731765408
+      arms_point_53: 605331946388108716
+      arms_point_54: 3186759555118699776
+      arms_point_55: -3037638465769992604
+      arms_point_56: -3669565954693900137
+      arms_point_57: -283429954202705462
+      arms_point_58: 4518050005485879176
+      arms_point_59: 2736005685934610641
+      arms_point_6: 3335243617543045137
+      arms_point_60: 7772963918818755561
+      arms_point_61: -8343648453005328660
+      arms_point_62: -3560819196026675131
+      arms_point_63: -1021954190671516499
+      arms_point_64: 2164791756664420826
+      arms_point_65: -8772770457792906158
+      arms_point_66: -3926184585737999342
+      arms_point_67: -4395055860634035364
+      arms_point_68: -7611116058652422044
+      arms_point_69: -3011259420728103752
+      arms_point_7: 3680025129703726222
+      arms_point_70: 5244060124899619433
+      arms_point_71: -4762253770092089504
+      arms_point_72: 4303323148331318106
+      arms_point_73: 1907933197810420446
+      arms_point_74: -4014406311814783944
+      arms_point_75: -5110838832119842666
+      arms_point_76: -3483710570176590308
+      arms_point_77: -1560254208959148016
+      arms_point_78: 965678037481971418
+      arms_point_79: -2598030855752691546
+      arms_point_8: 4930436706789352099
+      arms_point_80: 9056105438606027549
+      arms_point_81: -1226760332766575921
+      arms_point_82: -902681050268053506
+      arms_point_83: -2269589022780947439
+      arms_point_84: 1023387336603804323
+      arms_point_85: 5133114371651686906
+      arms_point_86: 3981505472747111684
+      arms_point_87: 7661903178766425684
+      arms_point_88: 4231804904797924884
+      arms_point_89: 2597757294546160177
+      arms_point_9: -858074658977498177
+      arms_point_90: 1292789574648851537
+      arms_point_91: 1175572504392054770
+      arms_point_92: 3604534467436131011
+      arms_point_93: -6942133377746142746
+      arms_point_94: 5208770838541338508
+      arms_point_95: -8986291517380612914
+      arms_point_96: -4811401232254114821
+      arms_point_97: 5603016677550600751
+      arms_point_98: -1106215021064944435
+      arms_point_99: 333258483800874065
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

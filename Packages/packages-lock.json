@@ -1,5 +1,12 @@
 {
   "dependencies": {
+    "com.nekuzaky.gittools": {
+      "version": "https://github.com/Nekuzaky/git-unity.git?path=/Packages/com.nekuzaky.gittools",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "00d14e9682d1b1a1b86e7d865123ecde0249e253"
+    },
     "com.unity.2d.animation": {
       "version": "16.0.1",
       "depth": 0,
@@ -191,15 +198,6 @@
       "source": "registry",
       "dependencies": {
         "com.unity.test-framework": "1.1.33"
-      },
-      "url": "https://packages.unity.com"
-    },
-    "com.unity.inputsystem": {
-      "version": "1.20.1",
-      "depth": 0,
-      "source": "registry",
-      "dependencies": {
-        "com.unity.modules.uielements": "1.0.0"
       },
       "url": "https://packages.unity.com"
     },
