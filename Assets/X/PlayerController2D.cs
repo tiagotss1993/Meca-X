@@ -185,6 +185,11 @@ public class PlayerController2D : MonoBehaviour, IDamageable
     /// <summary>Troque aqui para usar o novo Input System.</summary>
     void ReadInput()
     {
+        if (InputLocked)                                   // cutscene_deactivate: ignora tudo
+        {
+            moveX = 0; moveY = 0; jumpHeld = dashHeld = fireHeld = false; fireDown = false;
+            return;
+        }
         float ax = Input.GetAxisRaw(horizontalAxis);
         moveX = ax > 0.3f ? 1 : ax < -0.3f ? -1 : 0;
         moveY = Input.GetAxisRaw(verticalAxis);
@@ -201,6 +206,14 @@ public class PlayerController2D : MonoBehaviour, IDamageable
     {
         float dt = Time.fixedDeltaTime;
         stateTime += dt;
+
+        if (ForcedMovement)                                // porta/cutscene move o jogador por fora (force_movement)
+        {
+            vel = Vector2.zero;
+            SenseGround(dt);
+            ApplyVelocity();
+            return;
+        }
 
         SenseGround(dt);
         SenseCeiling();
@@ -915,6 +928,38 @@ public class PlayerController2D : MonoBehaviour, IDamageable
 
     // ================================================================== Dano
     public bool IsInvulnerable => Time.time < invulnerableUntil;
+
+    // ================================================================== API de cutscene / portas
+    // (Character.cutscene_deactivate, force_movement, move_x, set_x, disable_collision ... do Godot)
+    public bool InputLocked { get; private set; }
+    public bool ForcedMovement { get; private set; }
+    public bool IsRiding { get; set; }                     // preencha se você tiver ride armor / moto
+
+    /// <summary>stop_listening_to_inputs / cutscene_deactivate: o jogador para de reagir ao input.</summary>
+    public void CutsceneDeactivate() { InputLocked = true; }
+    /// <summary>start_listening_to_inputs.</summary>
+    public void StartListeningToInputs() { InputLocked = false; }
+    /// <summary>force_movement: pára a física/estados; só MoveX/MoveY/SetX/SetY movem o jogador.</summary>
+    public void ForceMovement()
+    {
+        ForcedMovement = true; vel = Vector2.zero; chargeTime = 0f;
+        if (Current != State.Walk) ChangeState(IsGrounded ? State.Walk : State.Fall);
+    }
+    /// <summary>stop_forced_movement.</summary>
+    public void StopForcedMovement()
+    {
+        ForcedMovement = false; vel = Vector2.zero;
+        ChangeState(IsGrounded ? State.Idle : State.Fall);
+    }
+    public void MoveX(float pixels) => SetPosition(rb.position + new Vector2(U(pixels), 0f));
+    public void MoveY(float pixels) => SetPosition(rb.position + new Vector2(0f, U(pixels)));
+    public void SetX(float worldX) => SetPosition(new Vector2(worldX, rb.position.y));
+    public void SetY(float worldY) => SetPosition(new Vector2(rb.position.x, worldY));
+    void SetPosition(Vector2 p) { rb.position = p; transform.position = p; }
+    public void DisableCollision() { col.enabled = false; }
+    public void EnableCollision() { col.enabled = true; }
+    public void SetVerticalSpeed(float pixelsPerSecond) { vel.y = pixelsPerSecond; }
+    public void SetFacing(int dir) { if (dir != 0) Facing = dir > 0 ? 1 : -1; }
 
     public void TakeDamage(float amount, Vector2 sourcePosition)
     {

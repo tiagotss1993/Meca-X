@@ -91,7 +91,11 @@ def read_godot_animations(res_path):
 
 
 # grade (hframes x vframes): dash 3x2, smoke 3x3, charge_1/2 4x4, lemon_hit/charge_hit 2x2
-EFFECT_TEXTURES = ['dash', 'smoke', 'charge_1', 'charge_2', 'lemon_hit', 'charge_hit', 'old_lemon_hit']
+EFFECT_TEXTURES = ['dash', 'smoke', 'charge_1', 'charge_2', 'lemon_hit', 'charge_hit', 'old_lemon_hit', 'small_smoke', 'explosion', 'remains']
+
+
+PLAYER_SOUNDS = ['JUMP', 'DASH', 'SLIDE', 'DAMAGE', 'LAND', 'CHARGE_MAX', 'MMX - Charge', 'MEDIUM_SHOT',
+                 'CHARGED_SHOT', '01 - MMX - X Regular Shot', '11 - MMX - X Die', 'HIT', '56 - MMX - Enemy Death']
 
 
 # ---------------------------------------------------------------- principal
@@ -106,6 +110,7 @@ def main():
     ap.add_argument('--out', required=True)
     ap.add_argument('--only', default='', help='subpasta (relativa ao repo) para converter')
     ap.add_argument('--effects', action='store_true', help='copia também as texturas de efeitos (dash, fumaça, carga, impacto)')
+    ap.add_argument('--audio', action='store_true', help='copia os sons do jogador (pasta Audio)')
     args = ap.parse_args()
 
     root = os.path.abspath(os.path.join(args.repo, args.only))
@@ -169,6 +174,16 @@ def main():
                 shutil.copy2(src, os.path.join(edir, n + '.png'))
             else:
                 print('  efeito ausente:', n)
+
+    if args.audio:
+        adir = os.path.join(args.out, 'Audio')
+        os.makedirs(adir, exist_ok=True)
+        for n in PLAYER_SOUNDS:
+            src = os.path.join(repo, 'src', 'Sounds', n + '.wav')
+            if os.path.exists(src):
+                shutil.copy2(src, os.path.join(adir, n.replace(' - ', '_').replace(' ', '_') + '.wav'))
+            else:
+                print('  som ausente:', n)
 
     os.makedirs(args.out, exist_ok=True)
     with open(os.path.join(args.out, 'manifest.csv'), 'w', newline='', encoding='utf-8') as fh:
