@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 256c41eba871fe04c80f216644c5389d, type: 3}
+  m_Name: XDrive
+  m_EditorClassIdentifier: Assembly-CSharp::X8WeaponData
+  weaponName: XDrive
+  collectible: full_hermes
+  iconTexture: {fileID: 2800000, guid: 38faaca5b67a7bb468079ba8e2a429b7, type: 3}
+  icon: {fileID: 0}
+  fadedIconTexture: {fileID: 0}
+  regularShot: {fileID: 0}
+  chargedShot: {fileID: 0}
+  regularAmmoCost: 1
+  chargedAmmoCost: 4
+  cooldown: 0.1
+  sound: {fileID: 0}
+  chargedSound: {fileID: 0}
+  colors:
+  - {r: 0.4706, g: 0.8471, b: 0.9412, a: 1}
+  - {r: 0, g: 0.502, b: 0.9725, a: 1}
+  - {r: 0.0941, g: 0.3451, b: 0.6902, a: 1}
+  - {r: 0.4706, g: 0.8471, b: 0.9412, a: 1}
+  - {r: 0.3137, g: 0.6275, b: 0.9412, a: 1}
+  - {r: 0.0941, g: 0.3451, b: 0.6902, a: 1}

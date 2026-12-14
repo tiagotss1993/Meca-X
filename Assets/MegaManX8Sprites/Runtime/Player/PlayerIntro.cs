@@ -28,6 +28,10 @@ public class PlayerIntro : MonoBehaviour
     public bool skipIntro = false;                    // debug: pula direto para o jogo
     public bool hideUntilIntro = true;
 
+    [Header("Gatilho")]
+    public bool waitForReady = true;                  // true: espera o READY (X8Hud). false: não depende do HUD
+    public bool beginOnStart = false;                 // true: faz o beam assim que a cena começa (sem READY)
+
     [Header("Animações (tags)")]
     public string beam = "beam";
     public string beamIn = "beam_in";
@@ -71,6 +75,8 @@ public class PlayerIntro : MonoBehaviour
         player.CutsceneDeactivate();
         player.ForceMovement();
         bridge.SetOverride(true);                      // segura as animações até o READY terminar
+        if (beginOnStart) { Begin(); return; }            // sem READY
+        if (!waitForReady) return;                        // espera você chamar Begin()
         if (hud == null) hud = FindObjectOfType<X8Hud>();
         if (hud != null && hud.Intro != null) hud.Intro.IntroFinished += Begin;
     }

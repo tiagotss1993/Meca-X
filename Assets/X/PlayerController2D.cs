@@ -76,6 +76,7 @@ public class PlayerController2D : MonoBehaviour, IDamageable
     public Transform shotPoint;
     public Projectile[] shotPrefabs;        // [0]=lemon, [1]=médio, [2]=carregado, [3]=super (opcional)
     public int maxShotsAlive = 3;
+    [HideInInspector] public IShotOverride shotOverride;   // definido pelo WeaponSwitcher
     public float armPointDuration = 0.3f;
     public float minimumChargeTime = 0.5f;
     public float level3Charge = 1.75f;
@@ -889,7 +890,27 @@ public class PlayerController2D : MonoBehaviour, IDamageable
     {
         if (shootTimer > 0f) shootTimer -= dt;
 
-        if (Current == State.Damage || shotPrefabs == null || shotPrefabs.Length == 0)
+        if (Current == State.Damage)
+        {
+            chargeTime = 0f;
+            return;
+        }
+
+        // arma de chefe selecionada (WeaponSwitcher): o controller só acumula a carga
+        if (shotOverride != null && shotOverride.OverrideActive)
+        {
+            if (fireDown) shotOverride.OnFireDown();
+            if (fireHeld) chargeTime += dt;
+            else if (chargeTime > 0f)
+            {
+                int lvl = GetChargeLevel();
+                chargeTime = 0f;
+                if (lvl > 0) shotOverride.OnFireRelease(lvl);
+            }
+            return;
+        }
+
+        if (shotPrefabs == null || shotPrefabs.Length == 0)
         {
             chargeTime = 0f;
             return;
@@ -907,6 +928,16 @@ public class PlayerController2D : MonoBehaviour, IDamageable
             chargeTime = 0f;
             if (level > 0) Fire(Mathf.Min(level, shotPrefabs.Length - 1));
         }
+    }
+
+    /// <summary>Posição de onde o tiro sai (shotPoint ou à frente do player).</summary>
+    public Vector3 ShotOrigin => shotPoint ? shotPoint.position : transform.position + new Vector3(0.5f * Facing, 0f, 0f);
+
+    /// <summary>Chamado pelo WeaponSwitcher depois de atirar: pose de braço + evento ShotFired.</summary>
+    public void NotifyShot(Projectile p, int level)
+    {
+        shootTimer = armPointDuration;
+        ShotFired?.Invoke(p, level);
     }
 
     void Fire(int level)

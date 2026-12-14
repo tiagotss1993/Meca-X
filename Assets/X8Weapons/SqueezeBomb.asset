@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 256c41eba871fe04c80f216644c5389d, type: 3}
+  m_Name: SqueezeBomb
+  m_EditorClassIdentifier: Assembly-CSharp::X8WeaponData
+  weaponName: SqueezeBomb
+  collectible: antonion_weapon
+  iconTexture: {fileID: 2800000, guid: 36f23f1a36b02ba408a630c5a58294f3, type: 3}
+  icon: {fileID: 0}
+  fadedIconTexture: {fileID: 0}
+  regularShot: {fileID: 0}
+  chargedShot: {fileID: 0}
+  regularAmmoCost: 1
+  chargedAmmoCost: 4
+  cooldown: 1
+  sound: {fileID: 8300000, guid: 7ed74b8f8ae2005418d269b35516c9ea, type: 3}
+  chargedSound: {fileID: 8300000, guid: 0997c0a4abf577a43bebad9674ca8a83, type: 3}
+  colors:
+  - {r: 0.8353, g: 0.5725, b: 0.9451, a: 1}
+  - {r: 0.6118, g: 0.3255, b: 0.8039, a: 1}
+  - {r: 0.2667, g: 0.2275, b: 0.5098, a: 1}
+  - {r: 0.9961, g: 0.7451, b: 0.7647, a: 1}
+  - {r: 0.9255, g: 0.4392, b: 0.5216, a: 1}
+  - {r: 0.5333, g: 0.2667, b: 0.3333, a: 1}

@@ -19,3 +19,9 @@ PlayerEvents.cs, PlayerIntro.cs, PlayerFinish.cs + PlayerAnimationBridge atualiz
 - PlayerFinish: sons 16_MMX_X_Upgrade_Complete / 18_MMX_X_Fade_Out. Dispare PlayerEvents.RaiseStageClear() (ou Begin()).
   PlayerEvents.LevelEnded avisa quando carregar a próxima fase. BeamOut() serve para cutscenes.
 - Tags usadas: beam, beam_in, beam_armor (beam_equip no Godot), victory.
+
+## Corações (Runtime/Collectibles)
+X8Collectibles.cs (save em PlayerPrefs, EquipHearts, ApplyHeartsToPlayer, helpers de debug) + HeartPickup.cs.
+- PlayerController2D novo: maxHealth padrão 16 (era 32), Heal(), AddMaxHealth(), eventos Healed/AtMaxHealth.
+- Ao nascer na fase chame X8Collectibles.ApplyHeartsToPlayer(player) (equivale a GameManager.add_collectibles_to_player).
+- Coloque um HeartPickup por coração, com collectibleName único (life_up_panda, ...), heart.png e os 2 sons.

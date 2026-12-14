@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 256c41eba871fe04c80f216644c5389d, type: 3}
+  m_Name: DarkArrow
+  m_EditorClassIdentifier: Assembly-CSharp::X8WeaponData
+  weaponName: DarkArrow
+  collectible: mantis_weapon
+  iconTexture: {fileID: 2800000, guid: 20cc271935508744a87139c00ecda27a, type: 3}
+  icon: {fileID: 0}
+  fadedIconTexture: {fileID: 0}
+  regularShot: {fileID: 0}
+  chargedShot: {fileID: 0}
+  regularAmmoCost: 0.333
+  chargedAmmoCost: 3
+  cooldown: 0.1
+  sound: {fileID: 8300000, guid: 7ed74b8f8ae2005418d269b35516c9ea, type: 3}
+  chargedSound: {fileID: 8300000, guid: 0997c0a4abf577a43bebad9674ca8a83, type: 3}
+  colors:
+  - {r: 0.4431, g: 0.4431, b: 0.4431, a: 1}
+  - {r: 0.2392, g: 0.2549, b: 0.3608, a: 1}
+  - {r: 0.1843, g: 0.1804, b: 0.2824, a: 1}
+  - {r: 0.7137, g: 0.5569, b: 0.7804, a: 1}
+  - {r: 0.4863, g: 0.3647, b: 0.5647, a: 1}
+  - {r: 0.2353, g: 0.1961, b: 0.2863, a: 1}
