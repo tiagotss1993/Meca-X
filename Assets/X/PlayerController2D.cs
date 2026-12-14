@@ -82,7 +82,7 @@ public class PlayerController2D : MonoBehaviour, IDamageable
     public float level4Charge = 2.75f;
 
     [Header("Dano")]
-    public float maxHealth = 32f;
+    public float maxHealth = 16f;                // Player.tscn: max_health = 16 (cada coração +2, 8 corações = 32)
     public float damageDuration = 0.6f;
     public float invulnerabilityTime = 1.5f;
     public float knockbackHorizontal = 90f;
@@ -115,6 +115,8 @@ public class PlayerController2D : MonoBehaviour, IDamageable
     public event Action<Projectile, int> ShotFired;    // (projétil, nível de carga)
     public event Action<float> Damaged;
     public event Action Died;
+    public event Action AtMaxHealth;                   // at_max_hp
+    public event Action<float> Healed;                 // (quantidade pedida)
 
     // ------------------------------------------------------------------ Internos
     Rigidbody2D rb;
@@ -960,6 +962,17 @@ public class PlayerController2D : MonoBehaviour, IDamageable
     public void EnableCollision() { col.enabled = true; }
     public void SetVerticalSpeed(float pixelsPerSecond) { vel.y = pixelsPerSecond; }
     public void SetFacing(int dir) { if (dir != 0) Facing = dir > 0 ? 1 : -1; }
+
+    /// <summary>recover_health do Godot: só soma se a vida está abaixo do máximo (pode passar do máximo por até 'value').</summary>
+    public void Heal(float value)
+    {
+        if (CurrentHealth <= 0f) return;
+        if (CurrentHealth < maxHealth) { CurrentHealth += value; Healed?.Invoke(value); }
+        if (CurrentHealth >= maxHealth) AtMaxHealth?.Invoke();
+    }
+
+    /// <summary>max_health += value (coração = 2). A barra do HUD cresce sozinha (X8Hud usa maxHealth).</summary>
+    public void AddMaxHealth(float value) { maxHealth += value; }
 
     public void TakeDamage(float amount, Vector2 sourcePosition)
     {

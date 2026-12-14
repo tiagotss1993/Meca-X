@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: a76273b80f0e9fd40b710b56b059e043
+guid: cb8baec69cb99df4ab6976553666aecd
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 9193494540222353146
-    second: backwall_0
+      213: -988820569800626010
+    second: selectable_lifeup_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -46,12 +46,12 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 16
+  spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: backwall_0
+      name: selectable_lifeup_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 63
-        width: 1252
-        height: 606
+        y: 0
+        width: 16
+        height: 15
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: afe427a339ad59f70800000000000000
-      internalID: 9193494540222353146
+      spriteID: 6a03f664ee00742f0800000000000000
+      internalID: -988820569800626010
       vertices: []
       indices: 
       edges: []
@@ -140,7 +140,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      backwall_0: 9193494540222353146
+      selectable_lifeup_0: -988820569800626010
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
