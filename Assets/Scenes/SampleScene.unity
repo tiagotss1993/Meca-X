@@ -7279,13 +7279,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 947570685}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d0c6f7db2313cbe439a2ba3f89ff73ff, type: 3}
+  m_Script: {fileID: 11500000, guid: cfc73f632a74b1b41bff930d53e9414d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HeartPickup
   collectibleName: life_up_panda
   sheet: {fileID: 2800000, guid: e8a495a453fe02e459c7dd81bd918c8d, type: 3}
-  collectClip: {fileID: 0}
-  healClip: {fileID: 8300000, guid: 30c5e2351d80828459c5e72bc555bfab, type: 3}
+  collectClip: {fileID: 8300000, guid: 30c5e2351d80828459c5e72bc555bfab, type: 3}
+  healClip: {fileID: 8300000, guid: 434bbea6640ead3449783dfe72271606, type: 3}
   volume: 0.59
   fps: 18
   pixelsPerUnit: 16
