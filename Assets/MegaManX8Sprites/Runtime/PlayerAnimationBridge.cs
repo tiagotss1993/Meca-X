@@ -34,11 +34,21 @@ public class PlayerAnimationBridge : MonoBehaviour
     public string damage = "damage";
     public string land = "recover";
 
+    public string dashJump = "dashjump";
+    public string airJump = "airjump";
+    public string dashWallJump = "dashwalljump";
+    public string climbEnd = "stairs_end";
+    public string death = "death";
+
+
     Animator animator;
     Rigidbody2D rb;
     string currentName = "";
     bool usingShootingLayer;
     bool landing;
+
+    bool climbEnding;
+    string afterClimbState;
 
     void Awake()
     {
@@ -64,6 +74,27 @@ public class PlayerAnimationBridge : MonoBehaviour
     void OnStateChanged(PlayerController2D.State from, PlayerController2D.State to)
     {
         if (Overridden) return;                            // intro/finish/cutscene estão no comando
+
+        if (from == PlayerController2D.State.Climb && to != PlayerController2D.State.Climb)
+        {
+            afterClimbState =
+                to == PlayerController2D.State.Idle ? idle : fall;
+
+            int hash = Animator.StringToHash(climbEnd);
+
+            if (animator.HasState(0, hash))
+            {
+                climbEnding = true;
+                Play(climbEnd);
+                return;
+            }
+
+            climbEnding = false;
+            Play(afterClimbState);
+            return;
+        }
+
+
         landing = false;
         switch (to)
         {
@@ -74,14 +105,35 @@ public class PlayerAnimationBridge : MonoBehaviour
             case PlayerController2D.State.Walk:
                 Play(from == PlayerController2D.State.Idle ? walkStart : walk);
                 break;
-            case PlayerController2D.State.Jump: Play(jump); break;
+            case PlayerController2D.State.Jump: 
+                Play(jump); 
+                break;
             case PlayerController2D.State.Fall: Play(fall); break;
             case PlayerController2D.State.Dash: Play(dash); break;
-            case PlayerController2D.State.AirDash: Play(airDash); break;
+            case PlayerController2D.State.AirDash: 
+                Play(dash/*airDash*/); 
+                break;
             case PlayerController2D.State.WallSlide: Play(wallSlide); break;
             case PlayerController2D.State.WallJump: Play(wallJump); break;
             case PlayerController2D.State.Climb: Play(climbStart); break;
             case PlayerController2D.State.Damage: Play(damage); break;
+
+
+            case PlayerController2D.State.DashJump:
+                Play(dashJump);
+                break;
+
+            case PlayerController2D.State.AirJump:
+                Play(jump/*airJump*/);
+                break;
+
+            case PlayerController2D.State.DashWallJump:
+                Play(dashWallJump);
+                break;
+
+            case PlayerController2D.State.Dead:
+                Play(death);
+                break;
         }
     }
 
@@ -100,6 +152,17 @@ public class PlayerAnimationBridge : MonoBehaviour
 
         var info = animator.GetCurrentAnimatorStateInfo(0);
         bool finished = !animator.IsInTransition(0) && info.normalizedTime >= 1f;
+
+        if (climbEnding)
+        {
+            if (finished)
+            {
+                climbEnding = false;
+                Play(afterClimbState);
+            }
+
+            return;
+        }
 
         switch (player.Current)
         {

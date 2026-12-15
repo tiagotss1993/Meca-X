@@ -22,7 +22,8 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody2D), typeof(BoxCollider2D))]
 public class PlayerController2D : MonoBehaviour, IDamageable
 {
-    public enum State { Idle, Walk, Jump, Fall, Dash, AirDash, WallSlide, WallJump, Climb, Damage }
+    //public enum State { Idle, Walk, Jump, Fall, Dash, AirDash, WallSlide, WallJump, Climb, Damage }
+    public enum State { Idle, Walk, Jump, DashJump, AirJump, Fall, Dash, AirDash, WallSlide, WallJump, DashWallJump, Climb, Damage, Dead }
 
     // ------------------------------------------------------------------ Configuração
     [Header("Escala")]
@@ -235,6 +236,23 @@ public class PlayerController2D : MonoBehaviour, IDamageable
             case State.WallJump: TickWallJump(dt); break;
             case State.Climb: TickClimb(); break;
             case State.Damage: TickDamage(dt); break;
+
+                //new
+            case State.DashJump:
+                TickJump(dt);
+                break;
+
+            case State.AirJump:
+                TickJump(dt);
+                break;
+
+            case State.DashWallJump:
+                TickWallJump(dt);
+                break;
+
+            case State.Dead:
+                vel = Vector2.zero;
+                break;
         }
 
         TickShooting(dt);
@@ -485,23 +503,54 @@ public class PlayerController2D : MonoBehaviour, IDamageable
 
     // ================================================================== Jump
     /// <summary>Pulo normal / dash jump. fromGround=true respeita coyote time e dash jump.</summary>
+    //bool StartJump(bool fromGround)
+    //{
+    //    if (fromGround)
+    //    {
+    //        if (jumpedSinceGround) return false;
+    //        if (!(IsGrounded || timeSinceGrounded < coyoteTime)) return false;
+    //    }
+    //    bool dashJump = dashHeld && Time.time - lastDashPress < dashDuration;
+    //    jumpHSpeed = dashJump ? dashSpeed : walkSpeed;
+
+    //    ConsumeJump();
+    //    jumpedSinceGround = true;
+    //    ResetAscent(jumpSpeed);
+    //    vel.y = 0f;
+    //    leftGround = false;
+    //    ChangeState(dashJump ? State.DashJump : State.Jump);
+    //    Jumped?.Invoke();
+    //    return true;
+    //}
+
     bool StartJump(bool fromGround)
     {
         if (fromGround)
         {
             if (jumpedSinceGround) return false;
-            if (!(IsGrounded || timeSinceGrounded < coyoteTime)) return false;
+
+            if (!(IsGrounded || timeSinceGrounded < coyoteTime))
+                return false;
         }
-        bool dashJump = dashHeld && Time.time - lastDashPress < dashDuration;
+
+        // Só é DashJump se o jogador estiver realmente em Dash.
+        bool dashJump = !IsGrounded && Current == State.AirDash;
+
         jumpHSpeed = dashJump ? dashSpeed : walkSpeed;
 
         ConsumeJump();
+
         jumpedSinceGround = true;
+
         ResetAscent(jumpSpeed);
+
         vel.y = 0f;
         leftGround = false;
-        ChangeState(State.Jump);
+
+        ChangeState(dashJump ? State.DashJump : State.Jump);
+
         Jumped?.Invoke();
+
         return true;
     }
 
@@ -603,7 +652,7 @@ public class PlayerController2D : MonoBehaviour, IDamageable
             ResetAscent(airJumpSpeed);
             vel.y = 0f;
             leftGround = true;
-            ChangeState(State.Jump);
+            ChangeState(State.AirJump);
             stateTime = 0f;
             Jumped?.Invoke();
             return true;
@@ -714,9 +763,30 @@ public class PlayerController2D : MonoBehaviour, IDamageable
         jumpedSinceGround = true;
         leftGround = true;
 
-        if (Current == State.WallJump) stateTime = 0f; else ChangeState(State.WallJump);
+        State nextState = dashWallJump ? State.DashWallJump : State.WallJump;
+
+        if (Current != nextState)
+            ChangeState(nextState);
+
         stateTime = 0f;
+
         Jumped?.Invoke();
+    }
+
+    void ChangeStatePreservingTime(State next)
+    {
+        if (next == Current) return;
+
+        State previous = Current;
+        float previousTime = stateTime;
+
+        ExitState(previous, next);
+        Current = next;
+        EnterState(next, previous);
+
+        stateTime = previousTime;
+
+        StateChanged?.Invoke(previous, next);
     }
 
     void TickWallJump(float dt)
@@ -728,6 +798,8 @@ public class PlayerController2D : MonoBehaviour, IDamageable
         {
             dashWallJump = true;
             jumpHSpeed = dashSpeed;
+
+            ChangeStatePreservingTime(State.DashWallJump);
         }
 
         // encadear outro walljump
@@ -1015,9 +1087,18 @@ public class PlayerController2D : MonoBehaviour, IDamageable
         invulnerableUntil = Time.time + invulnerabilityTime;
         damageDir = transform.position.x - sourcePosition.x >= 0f ? 1 : -1;
         Facing = -damageDir;
+
         Damaged?.Invoke(amount);
 
+        if (CurrentHealth <= 0f)
+        {
+            ChangeState(State.Dead);
+            Died?.Invoke();
+            return;
+        }
+
         ChangeState(State.Damage);
+
         if (CurrentHealth <= 0f) Died?.Invoke();
     }
 
