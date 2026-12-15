@@ -72,18 +72,10 @@ public class WeaponSwitcher : MonoBehaviour, IShotOverride
         if (pauseAware && GamePause.IsPaused) return;
         if (!inputEnabled) return;
 
-        bool    l = Pressed(leftKey, leftButton), 
-                r = Pressed(rightKey, rightButton), 
-                reset = Pressed(resetKey, resetButton);
-
-        if (reset || (l && r)) 
-        {
-            SetBuster(); return; 
-        }          // Godot: os dois botões = Buster
-        if (l) 
-            ChangeLeft();
-        else if (r) 
-            ChangeRight();
+        bool l = Pressed(leftKey, leftButton), r = Pressed(rightKey, rightButton), reset = Pressed(resetKey, resetButton);
+        if (reset || (l && r)) { SetBuster(); return; }          // Godot: os dois botões = Buster
+        if (l) ChangeLeft();
+        else if (r) ChangeRight();
     }
 
     static bool Pressed(KeyCode k, string button)
@@ -99,18 +91,12 @@ public class WeaponSwitcher : MonoBehaviour, IShotOverride
     {
         BossWeapon cur = Current;
         list.Clear();
-        foreach (var w in bossWeapons) 
-            if (w.active && w.data != null) 
-                list.Add(w);
+        foreach (var w in bossWeapons) if (w.active && w.data != null) list.Add(w);
         index = cur != null && list.Contains(cur) ? list.IndexOf(cur) + 1 : 0;
     }
 
-    public void ChangeLeft() { 
-        index = (index - 1 + Count) % Count; ApplyCurrent(); 
-    }
-    public void ChangeRight() { 
-        index = (index + 1) % Count; ApplyCurrent(); 
-    }
+    public void ChangeLeft() { index = (index - 1 + Count) % Count; ApplyCurrent(); }
+    public void ChangeRight() { index = (index + 1) % Count; ApplyCurrent(); }
     public void SetBuster() { index = 0; ApplyCurrent(); }
 
     /// <summary>select_weapon: seleciona direto por nome (short_name) ou collectible.</summary>

@@ -15896,6 +15896,7 @@ GameObject:
   - component: {fileID: 1919807819}
   - component: {fileID: 1919807826}
   - component: {fileID: 1919807825}
+  - component: {fileID: 1919807827}
   m_Layer: 9
   m_Name: X
   m_TagString: Untagged
@@ -15938,6 +15939,7 @@ MonoBehaviour:
   jumpBuffer: 0.1
   maxAirJumps: 0
   airJumpSpeed: 190
+  airJumpFullSpeedProportion: 0.3
   dashDuration: 0.55
   airDashDuration: 0.475
   maxAirDashes: 1
@@ -15948,6 +15950,8 @@ MonoBehaviour:
   wallSlideSpeed: 90
   wallJumpStartDelay: 0.128
   wallJumpMoveAwayDuration: 0.08
+  dashWallJumpMoveAwayDuration: 0.134
+  wallJumpMinUpwardsTime: 0.235
   wallJumpMoveAwaySpeed: 75
   wallSlideBlockTime: 0.15
   climbSpeed: 90
@@ -15962,11 +15966,15 @@ MonoBehaviour:
   minimumChargeTime: 0.5
   level3Charge: 1.75
   level4Charge: 2.75
+  chargeTimeReduction: 0
+  upgradedCannon: 0
   maxHealth: 32
   damageDuration: 0.6
   invulnerabilityTime: 1.5
   knockbackHorizontal: 90
   knockbackVertical: 320
+  damageReduction: 0
+  preventKnockbacks: 0
   horizontalAxis: Horizontal
   verticalAxis: Vertical
   jumpButton: Jump
@@ -15974,6 +15982,8 @@ MonoBehaviour:
   fireButton: Fire1
   visual: {fileID: 2082183454}
   BonusVelocity: {x: 0, y: 0}
+  deathProtection: 1
+  lastChanceMinHealth: 3
 --- !u!61 &1919807819
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -16242,6 +16252,31 @@ MonoBehaviour:
   controller: {fileID: 1919807818}
   chargeVisualLevel: 1
   blinkWhenInvulnerable: 1
+  superChargeColor: {r: 0.282353, g: 0.533333, b: 0.698039, a: 1}
+--- !u!114 &1919807827
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1919807817}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c72d4063c3b5fde43889cb6e8ddf757d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerDeath
+  player: {fileID: 1919807818}
+  cam: {fileID: 519420031}
+  spritesToHide: []
+  deathClip: {fileID: 0}
+  volume: 0.316
+  explosionPrefab: {fileID: 0}
+  pauseDuration: 0.5
+  lightStart: 1.5
+  finishTime: 5
+  lightColor: {r: 1, g: 1, b: 1, a: 1}
+  lightSortingOrder: 100
+  cameraMargin: 0.5
 --- !u!1 &1921233950
 GameObject:
   m_ObjectHideFlags: 0

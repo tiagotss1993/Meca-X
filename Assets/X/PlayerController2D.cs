@@ -22,8 +22,7 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody2D), typeof(BoxCollider2D))]
 public class PlayerController2D : MonoBehaviour, IDamageable
 {
-    //public enum State { Idle, Walk, Jump, Fall, Dash, AirDash, WallSlide, WallJump, Climb, Damage }
-    public enum State { Idle, Walk, Jump, DashJump, AirJump, Fall, Dash, AirDash, WallSlide, WallJump, DashWallJump, Climb, Damage, Dead }
+    public enum State { Idle, Walk, Jump, Fall, Dash, AirDash, WallSlide, WallJump, Climb, Damage }
 
     // ------------------------------------------------------------------ Configuração
     [Header("Escala")]
@@ -52,10 +51,12 @@ public class PlayerController2D : MonoBehaviour, IDamageable
     public float jumpBuffer = 0.1f;
     public int maxAirJumps = 0;
     public float airJumpSpeed = 190f;
+    [Range(0f, 1f)] public float airJumpFullSpeedProportion = 0.3f;   // Player.tscn AirJump.fullspeed_proportion
 
     [Header("Dash")]
     public float dashDuration = 0.55f;
     public float airDashDuration = 0.475f;
+    public float dashInvulnerability = 0f;        // Dash.invulnerability_duration (pernas Hermes = 0.475)
     public int maxAirDashes = 1;
     public float dashBuffer = 0.1f;
     public Collider2D normalHurtbox;        // opcional: hurtbox em pé
@@ -64,8 +65,10 @@ public class PlayerController2D : MonoBehaviour, IDamageable
     [Header("Parede")]
     public float wallSlideStartDelay = 0.16f;
     public float wallSlideSpeed = 90f;
-    public float wallJumpStartDelay = 0.128f;
-    public float wallJumpMoveAwayDuration = 0.08f;
+    public float wallJumpStartDelay = 0.116f;            // Player.tscn WallJump.start_delay
+    public float wallJumpMoveAwayDuration = 0.15f;       // WallJump.move_away_duration
+    public float dashWallJumpMoveAwayDuration = 0.134f;  // DashWallJump.move_away_duration
+    public float wallJumpMinUpwardsTime = 0.235f;        // minimum_upwards_time (WallJump/DashWallJump)
     public float wallJumpMoveAwaySpeed = 75f;
     public float wallSlideBlockTime = 0.15f;
 
@@ -79,16 +82,20 @@ public class PlayerController2D : MonoBehaviour, IDamageable
     public int maxShotsAlive = 3;
     [HideInInspector] public IShotOverride shotOverride;   // definido pelo WeaponSwitcher
     public float armPointDuration = 0.3f;
-    public float minimumChargeTime = 0.5f;
-    public float level3Charge = 1.75f;
-    public float level4Charge = 2.75f;
+    public float minimumChargeTime = 0.75f;      // Player.tscn (Charge.gd default 0.5)
+    public float level3Charge = 2.0f;            // Player.tscn (default 1.75)
+    public float level4Charge = 3.0f;            // Player.tscn (default 2.75)
+    [Range(0f, 1f)] public float chargeTimeReduction = 0f;   // Icarus head = 0
+    public bool upgradedCannon = false;          // Shot.upgraded: nível 3 (super) só com braço Hermes/Icarus
 
     [Header("Dano")]
     public float maxHealth = 16f;                // Player.tscn: max_health = 16 (cada coração +2, 8 corações = 32)
     public float damageDuration = 0.6f;
-    public float invulnerabilityTime = 1.5f;
-    public float knockbackHorizontal = 90f;
-    public float knockbackVertical = 320f;
+    public float invulnerabilityTime = 1.75f;    // Player.tscn Damage
+    public float knockbackHorizontal = 45f;      // Player.tscn Damage.horizontal_velocity
+    public float knockbackVertical = 190f;       // Player.tscn Damage.jump_velocity
+    [Range(0f, 100f)] public float damageReduction = 0f;   // Icarus body = 50 (%)
+    public bool preventKnockbacks = false;       // Icarus body: sem knockback, só uma pausa de 0.15 s
 
     [Header("Input (Input Manager legado)")]
     public string horizontalAxis = "Horizontal";
@@ -104,8 +111,11 @@ public class PlayerController2D : MonoBehaviour, IDamageable
     public State Current { get; private set; } = State.Fall;
     public int Facing { get; private set; } = 1;
     public bool IsGrounded { get; private set; }
+    /// <summary>Velocidade vertical em px/s com y PARA CIMA (Godot: get_vertical_speed é y para baixo).</summary>
+    public float VerticalSpeed => vel.y;
+    public float HorizontalSpeed => vel.x;
     public bool IsShooting => shootTimer > 0f;
-    public bool IsCharging => chargeTime >= minimumChargeTime;
+    public bool IsCharging => chargeTime >= minimumChargeTime * (1f - chargeTimeReduction);
     public int ChargeLevel => GetChargeLevel();
     public bool DashFalling => dashFall;
     public float CurrentHealth { get; private set; }
@@ -114,6 +124,7 @@ public class PlayerController2D : MonoBehaviour, IDamageable
     public event Action<State, State> StateChanged;   // (antigo, novo)
     public event Action Landed;
     public event Action Jumped;
+    public event Action AirJumped;                     // pulo extra no ar (reinicia a animação "jump")
     public event Action<Projectile, int> ShotFired;    // (projétil, nível de carga)
     public event Action<float> Damaged;
     public event Action Died;
@@ -147,6 +158,8 @@ public class PlayerController2D : MonoBehaviour, IDamageable
     float fullSpeedTime, slowdownTime;
     bool stoppedAscent;
     float ascentVerticalSpeed;
+    float ascentFullSpeedProportion = 0.19f;
+    int prevMoveX;
     bool leftGround;
     bool startedFromIdle;
     bool airDashLetGo;
@@ -194,6 +207,7 @@ public class PlayerController2D : MonoBehaviour, IDamageable
             moveX = 0; moveY = 0; jumpHeld = dashHeld = fireHeld = false; fireDown = false;
             return;
         }
+        prevMoveX = moveX;
         float ax = Input.GetAxisRaw(horizontalAxis);
         moveX = ax > 0.3f ? 1 : ax < -0.3f ? -1 : 0;
         moveY = Input.GetAxisRaw(verticalAxis);
@@ -236,23 +250,6 @@ public class PlayerController2D : MonoBehaviour, IDamageable
             case State.WallJump: TickWallJump(dt); break;
             case State.Climb: TickClimb(); break;
             case State.Damage: TickDamage(dt); break;
-
-                //new
-            case State.DashJump:
-                TickJump(dt);
-                break;
-
-            case State.AirJump:
-                TickJump(dt);
-                break;
-
-            case State.DashWallJump:
-                TickWallJump(dt);
-                break;
-
-            case State.Dead:
-                vel = Vector2.zero;
-                break;
         }
 
         TickShooting(dt);
@@ -393,11 +390,13 @@ public class PlayerController2D : MonoBehaviour, IDamageable
             case State.Dash:
                 if (moveX != 0) Facing = moveX;
                 SetHurtbox(true);
+                if (dashInvulnerability > 0f) invulnerableUntil = Mathf.Max(invulnerableUntil, Time.time + dashInvulnerability);
                 vel.y = 0f;
                 dashPressedAt = -10f;
                 break;
             case State.AirDash:
                 airDashCount--;
+                airJumpCount--;                          // sinal "airdash" -> ExtraDashJump.reduce_air_jumps
                 if (moveX != 0) Facing = moveX;
                 airDashInitialDir = Facing;
                 airDashLetGo = false;
@@ -503,60 +502,53 @@ public class PlayerController2D : MonoBehaviour, IDamageable
 
     // ================================================================== Jump
     /// <summary>Pulo normal / dash jump. fromGround=true respeita coyote time e dash jump.</summary>
-    //bool StartJump(bool fromGround)
-    //{
-    //    if (fromGround)
-    //    {
-    //        if (jumpedSinceGround) return false;
-    //        if (!(IsGrounded || timeSinceGrounded < coyoteTime)) return false;
-    //    }
-    //    bool dashJump = dashHeld && Time.time - lastDashPress < dashDuration;
-    //    jumpHSpeed = dashJump ? dashSpeed : walkSpeed;
-
-    //    ConsumeJump();
-    //    jumpedSinceGround = true;
-    //    ResetAscent(jumpSpeed);
-    //    vel.y = 0f;
-    //    leftGround = false;
-    //    ChangeState(dashJump ? State.DashJump : State.Jump);
-    //    Jumped?.Invoke();
-    //    return true;
-    //}
-
     bool StartJump(bool fromGround)
     {
         if (fromGround)
         {
             if (jumpedSinceGround) return false;
-
-            if (!(IsGrounded || timeSinceGrounded < coyoteTime))
-                return false;
+            if (!(IsGrounded || timeSinceGrounded < coyoteTime)) return false;
         }
-
-        // Só é DashJump se o jogador estiver realmente em Dash.
-        bool dashJump = !IsGrounded && Current == State.AirDash;
-
+        bool dashJump = dashHeld && Time.time - lastDashPress < dashDuration;
         jumpHSpeed = dashJump ? dashSpeed : walkSpeed;
+        if (dashJump) airDashCount--;                // DashJump._Setup -> dashjump_signal -> AirDash.reduce_airdash_count
 
         ConsumeJump();
-
         jumpedSinceGround = true;
-
         ResetAscent(jumpSpeed);
-
         vel.y = 0f;
         leftGround = false;
-
-        ChangeState(dashJump ? State.DashJump : State.Jump);
-
+        ChangeState(State.Jump);
         Jumped?.Invoke();
-
         return true;
     }
 
-    void ResetAscent(float speed)
+    /// <summary>
+    /// ExtraDashJump.gd: pulo extra no ar. Animação "jump" (reiniciada). Com dash apertado: 210 px/s e conta como dash jump
+    /// (sinal "dashjump" gasta 1 air dash); sem dash: 90 px/s. Dashfall só se saiu a 210.
+    /// </summary>
+    bool TryAirJump()
+    {
+        if (airJumpCount <= 0) return false;
+        airJumpCount--;
+        ConsumeJump();
+        bool dashing = dashHeld;
+        jumpHSpeed = dashing ? dashSpeed : walkSpeed;
+        if (dashing) airDashCount--;                 // character.dashjump_signal() -> AirDash.reduce_airdash_count
+        ResetAscent(airJumpSpeed, airJumpFullSpeedProportion);
+        vel.y = 0f;
+        leftGround = true;
+        ChangeState(State.Jump);
+        stateTime = 0f;
+        Jumped?.Invoke();
+        AirJumped?.Invoke();
+        return true;
+    }
+
+    void ResetAscent(float speed, float fullSpeedProp = -1f)
     {
         ascentVerticalSpeed = speed;
+        ascentFullSpeedProportion = fullSpeedProp >= 0f ? fullSpeedProp : fullSpeedProportion;
         fullSpeedTime = 0f;
         slowdownTime = 0f;
         stoppedAscent = false;
@@ -574,7 +566,7 @@ public class PlayerController2D : MonoBehaviour, IDamageable
         if (stoppedAscent) return;
         float sv = SlowdownValue();
         if (sv == 0f) return;
-        if (fullSpeedTime / maxJumpTime < fullSpeedProportion)
+        if (fullSpeedTime / maxJumpTime < ascentFullSpeedProportion)
         {
             vel.y = ascentVerticalSpeed;
             fullSpeedTime += dt;
@@ -642,21 +634,9 @@ public class PlayerController2D : MonoBehaviour, IDamageable
         if (!inJump && JumpBuffered && timeSinceGrounded < coyoteTime && !jumpedSinceGround)
             return StartJump(true);
 
-        // air jump
-        if (JumpBuffered && airJumpCount > 0 && reach == 0 && timeSinceGrounded > coyoteTime
-            && (!inJump || (vel.y <= 0f)))
-        {
-            airJumpCount--;
-            ConsumeJump();
-            jumpHSpeed = dashHeld ? dashSpeed : walkSpeed;
-            ResetAscent(airJumpSpeed);
-            vel.y = 0f;
-            leftGround = true;
-            ChangeState(State.AirJump);
-            stateTime = 0f;
-            Jumped?.Invoke();
+        // air jump (ExtraDashJump.gd)
+        if (JumpBuffered && reach == 0 && timeSinceGrounded > coyoteTime && (!inJump || vel.y <= 0f) && TryAirJump())
             return true;
-        }
 
         // air dash
         if (DashBuffered && airDashCount > 0 && !IsGrounded && !FacingWallWith(moveX != 0 ? moveX : Facing))
@@ -712,19 +692,8 @@ public class PlayerController2D : MonoBehaviour, IDamageable
             return;
         }
 
-        // pulo durante o air dash (precisa de air jump)
-        if (JumpBuffered && airJumpCount > 0)
-        {
-            airJumpCount--;
-            ConsumeJump();
-            jumpHSpeed = dashSpeed;
-            ResetAscent(airJumpSpeed);
-            vel.y = 0f;
-            leftGround = true;
-            ChangeState(State.Jump);
-            Jumped?.Invoke();
-            return;
-        }
+        // pulo durante o air dash (precisa de air jump; ExtraDashJump)
+        if (JumpBuffered && TryAirJump()) return;
 
         vel.x = Facing * dashSpeed;
         vel.y = 0f;
@@ -759,34 +728,14 @@ public class PlayerController2D : MonoBehaviour, IDamageable
 
         airDashCount = maxAirDashes;
         airJumpCount = maxAirJumps;
+        if (dashWallJump) airDashCount--;            // DashWallJump._Setup -> dashjump_signal
         dashFall = false;
         jumpedSinceGround = true;
         leftGround = true;
 
-        State nextState = dashWallJump ? State.DashWallJump : State.WallJump;
-
-        if (Current != nextState)
-            ChangeState(nextState);
-
+        if (Current == State.WallJump) stateTime = 0f; else ChangeState(State.WallJump);
         stateTime = 0f;
-
         Jumped?.Invoke();
-    }
-
-    void ChangeStatePreservingTime(State next)
-    {
-        if (next == Current) return;
-
-        State previous = Current;
-        float previousTime = stateTime;
-
-        ExitState(previous, next);
-        Current = next;
-        EnterState(next, previous);
-
-        stateTime = previousTime;
-
-        StateChanged?.Invoke(previous, next);
     }
 
     void TickWallJump(float dt)
@@ -798,8 +747,7 @@ public class PlayerController2D : MonoBehaviour, IDamageable
         {
             dashWallJump = true;
             jumpHSpeed = dashSpeed;
-
-            ChangeStatePreservingTime(State.DashWallJump);
+            airDashCount--;
         }
 
         // encadear outro walljump
@@ -809,11 +757,12 @@ public class PlayerController2D : MonoBehaviour, IDamageable
         if (!delayDone) { vel = Vector2.zero; return; }   // fica "grudado" no delay
 
         if (ceilingHit && vel.y > 0f) { vel.y = 0f; stoppedAscent = true; }
-        if (stateTime > wallJumpMoveAwayDuration + wallJumpStartDelay) ReleaseJumpCutsAscent();
+        if (stateTime > wallJumpMinUpwardsTime) ReleaseJumpCutsAscent();   // Jump.no_input_after_minimum_time
         Ascend(dt);
         ApplyGravity(dt);
 
-        if (stateTime < wallJumpStartDelay + wallJumpMoveAwayDuration && !ceilingHit)
+        float moveAwayDur = dashWallJump ? dashWallJumpMoveAwayDuration : wallJumpMoveAwayDuration;
+        if (stateTime < wallJumpStartDelay + moveAwayDur && !ceilingHit)
         {
             float away = dashWallJump ? dashSpeed : wallJumpMoveAwaySpeed;
             vel.x = away * wallJumpDir;
@@ -837,10 +786,10 @@ public class PlayerController2D : MonoBehaviour, IDamageable
     bool AirActionsLimited()
     {
         if (TryClimb()) return true;
+        // ExtraDashJump: durante o (Dash)WallJump o pulo extra só vale depois de 0.25 s e encerra o walljump
+        if (JumpBuffered && WallInReach() == 0 && TryAirJump()) return true;
         if (DashBuffered && airDashCount > 0 && !IsGrounded && !FacingWallWith(moveX != 0 ? moveX : Facing))
-        { 
-            ChangeState(State.AirDash); return true; 
-        }
+        { ChangeState(State.AirDash); return true; }
         return false;
     }
 
@@ -952,12 +901,13 @@ public class PlayerController2D : MonoBehaviour, IDamageable
     }
 
     // ================================================================== Tiro / Carga
-    int GetChargeLevel()
+    int GetChargeLevel()                              // Charge.get_charge_level
     {
-        if (chargeTime < minimumChargeTime) return 0;
-        if (chargeTime < level3Charge) return 1;
-        if (chargeTime < level4Charge) return 2;
-        return 3;
+        float k = 1f - chargeTimeReduction;
+        if (chargeTime < minimumChargeTime * k) return 0;
+        if (chargeTime < level3Charge * k) return 1;
+        if (chargeTime < level4Charge * k) return 2;
+        return upgradedCannon ? 3 : 2;
     }
 
     void TickShooting(float dt)
@@ -1073,33 +1023,69 @@ public class PlayerController2D : MonoBehaviour, IDamageable
     {
         if (CurrentHealth <= 0f) return;
         if (CurrentHealth < maxHealth) { CurrentHealth += value; Healed?.Invoke(value); }
-        if (CurrentHealth >= maxHealth) AtMaxHealth?.Invoke();
+        if (CurrentHealth >= maxHealth) { deathProtection = 1; AtMaxHealth?.Invoke(); }   // at_max_hp -> set_death_protection
+    }
+
+    // Damage.gd "last chance": se o golpe mataria com vida > 3, sobra 1 de vida (uma vez, até encher a vida ou usar um Sub Tank cheio)
+    [Header("Last chance (Damage.gd)")]
+    public int deathProtection = 1;
+    public float lastChanceMinHealth = 3f;
+    public void SetDeathProtection(int value = 1) { deathProtection = value; }
+
+    /// <summary>Muda os limites de pulos/dashes no ar (pernas Hermes: 0 pulos, 1 dash; Icarus: 2 e 2). airDashNow = contador atual de dashes (Godot Hermes: 2).</summary>
+    public void SetAirLimits(int airJumps, int airDashes, int airDashNow = -1)
+    {
+        maxAirJumps = airJumps; maxAirDashes = airDashes;
+        airJumpCount = airJumps;
+        airDashCount = airDashNow >= 0 ? airDashNow : airDashes;
     }
 
     /// <summary>max_health += value (coração = 2). A barra do HUD cresce sozinha (X8Hud usa maxHealth).</summary>
     public void AddMaxHealth(float value) { maxHealth += value; }
 
+    /// <summary>Damage.on_damage + reduce_health + _Setup do Godot.</summary>
     public void TakeDamage(float amount, Vector2 sourcePosition)
     {
-        if (IsInvulnerable || CurrentHealth <= 0f) return;
+        if (IsInvulnerable || CurrentHealth <= 0f || InputLocked || Current == State.Damage && !preventKnockbacks) return;   // should_be_damaged
 
-        CurrentHealth = Mathf.Max(0f, CurrentHealth - amount);
-        invulnerableUntil = Time.time + invulnerabilityTime;
-        damageDir = transform.position.x - sourcePosition.x >= 0f ? 1 : -1;
-        Facing = -damageDir;
-
-        Damaged?.Invoke(amount);
-
-        if (CurrentHealth <= 0f)
+        float actual = Mathf.Round(amount * (1f - damageReduction / 100f));
+        float reduced = actual;          // valor do sinal reduced_health (o LifeSteal usa)
+        if (CurrentHealth > lastChanceMinHealth && deathProtection > 0 && CurrentHealth - actual <= 0f)
         {
-            ChangeState(State.Dead);
-            Died?.Invoke();
+            reduced = CurrentHealth - 1f;
+            CurrentHealth = 1f;          // activate_last_chance
+            deathProtection = 0;
+        }
+        else CurrentHealth = Mathf.Max(0f, CurrentHealth - actual);
+
+        invulnerableUntil = Time.time + invulnerabilityTime;
+        damageDir = transform.position.x - sourcePosition.x > 0f ? 1 : -1;   // define_knockback_direction
+        Damaged?.Invoke(reduced);
+
+        if (CurrentHealth <= 0f) { Died?.Invoke(); return; }
+
+        if (preventKnockbacks)           // corpo Icarus: sem knockback, só uma pausa curta (GameManager.pause("IcarusBody"))
+        {
+            StartCoroutine(IcarusHitPause());
             return;
         }
-
+        Facing = -damageDir;
         ChangeState(State.Damage);
+    }
 
-        if (CurrentHealth <= 0f) Died?.Invoke();
+    System.Collections.IEnumerator IcarusHitPause()
+    {
+        GamePause.Pause("IcarusBody");
+        yield return new WaitForSecondsRealtime(0.15f);
+        GamePause.Unpause("IcarusBody");
+    }
+
+    /// <summary>Mata o jogador (buraco, espinho instantâneo...): zero_health.</summary>
+    public void Kill()
+    {
+        if (CurrentHealth <= 0f) return;
+        CurrentHealth = 0f;
+        Died?.Invoke();
     }
 
     void TickDamage(float dt)
@@ -1107,8 +1093,9 @@ public class PlayerController2D : MonoBehaviour, IDamageable
         ApplyGravity(dt);
         vel.x = damageDir * knockbackHorizontal;
 
-        // bater na parede encerra o knockback
-        bool hitWall = CollidingWall() == damageDir;
+        // Damage._EndCondition: tempo esgotado, ou encostou na parede E apertou a direção da parede (just pressed)
+        int wall = CollidingWall();
+        bool hitWall = wall != 0 && moveX == wall && prevMoveX != moveX;
         if (stateTime > damageDuration || hitWall)
         {
             vel.x = 0f;

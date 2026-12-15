@@ -24,6 +24,7 @@ public class X8PaletteRecolor : MonoBehaviour
     public PlayerController2D controller;
     public int chargeVisualLevel = 1;                    // nível mínimo para pulsar
     public bool blinkWhenInvulnerable = true;
+    public Color superChargeColor = new Color(0.282353f, 0.533333f, 0.698039f, 1f);   // Charge.super_color (nível 3)
 
     Material bodyMat, armorMat;
     Color[] current = new Color[6];
@@ -56,10 +57,11 @@ public class X8PaletteRecolor : MonoBehaviour
 
     void Awake()
     {
-        if (!shader) shader = Shader.Find("X8/PaletteSwap");
+        if (!shader) shader = Shader.Find("X8/PaletteSwapURP") ?? Shader.Find("X8/PaletteSwap");
         if (!controller) controller = GetComponent<PlayerController2D>();
         if (!shader) { Debug.LogError("X8PaletteRecolor: shader X8/PaletteSwap não encontrado."); enabled = false; return; }
 
+        if (!body) { body = GetComponentInChildren<SpriteRenderer>(); Debug.LogWarning("X8PaletteRecolor: 'body' vazio, usando " + (body ? body.name : "NENHUM SpriteRenderer")); }
         if (body) { bodyMat = new Material(shader) { name = "X8_Body_Palette" }; ApplySources(bodyMat, bodySource); body.sharedMaterial = bodyMat; }
         if (armor != null && armor.Length > 0)
         {
@@ -69,6 +71,10 @@ public class X8PaletteRecolor : MonoBehaviour
         }
         ResetPalette();
     }
+
+    void OnEnable() { if (controller) controller.Damaged += OnDamaged; }
+    void OnDisable() { if (controller) controller.Damaged -= OnDamaged; }
+    void OnDamaged(float _) { Flash(0.05f); }          // character.flash() ao levar dano
 
     void OnDestroy()
     {
@@ -85,7 +91,18 @@ public class X8PaletteRecolor : MonoBehaviour
     {
         if (!autoDriveFromController || !controller) return;
         SetCharge(controller.ChargeLevel >= chargeVisualLevel);
-        if (blinkWhenInvulnerable) SetBlink(controller.IsInvulnerable);
+        bool sup = controller.ChargeLevel >= 3;
+        if (sup != superColorOn) { superColorOn = sup; ApplyChargeColor(); }
+        // Damage._Interrupt: o piscar só começa DEPOIS do knockback (remove_invulnerability_shader no Setup)
+        if (blinkWhenInvulnerable) SetBlink(controller.IsInvulnerable && controller.Current != PlayerController2D.State.Damage);
+    }
+
+    [ContextMenu("Testar: pintar de vermelho")]
+    void DebugTest()
+    {
+        var c = new Color[6]; for (int i = 0; i < 6; i++) c[i] = Color.Lerp(Color.red, Color.black, i * 0.12f);
+        SetPalette(c, true);
+        Debug.Log("body=" + (body ? body.name : "null") + " mat=" + (body ? body.sharedMaterial.name : "-") + " shader=" + (body ? body.sharedMaterial.shader.name : "-"));
     }
 
     // ------------------------------------------------------------------ API
@@ -116,8 +133,15 @@ public class X8PaletteRecolor : MonoBehaviour
     /// <summary>Volta para as cores originais do X (Buster).</summary>
     public void ResetPalette() => SetPalette(bodySource, false);
 
-    public void SetChargeColor(Color c)
+    Color baseChargeColor = new Color(0f, 0.25098f, 0.941176f, 1f);   // Charge.color (MainColor2 do X)
+    bool superColorOn;
+
+    /// <summary>Cor do pulso de carga (a da arma atual). No nível 3 usa superChargeColor automaticamente.</summary>
+    public void SetChargeColor(Color c) { baseChargeColor = c; ApplyChargeColor(); }
+
+    void ApplyChargeColor()
     {
+        Color c = superColorOn ? superChargeColor : baseChargeColor;
         if (bodyMat) bodyMat.SetColor(ChargeColorId, c);
         if (armorMat) armorMat.SetColor(ChargeColorId, c);
     }
