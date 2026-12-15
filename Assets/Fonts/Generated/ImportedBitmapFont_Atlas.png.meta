@@ -1,0 +1,2706 @@
+fileFormatVersion: 2
+guid: b845578a8d856e242a2a7ef86a2ddf09
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1245034908832310227
+    second: ImportedBitmapFont_Atlas_0
+  - first:
+      213: 5649262089902457341
+    second: ImportedBitmapFont_Atlas_1
+  - first:
+      213: -7760926002291588520
+    second: ImportedBitmapFont_Atlas_2
+  - first:
+      213: 4336822918508550780
+    second: ImportedBitmapFont_Atlas_3
+  - first:
+      213: 770799854976766039
+    second: ImportedBitmapFont_Atlas_4
+  - first:
+      213: -2177102881145447858
+    second: ImportedBitmapFont_Atlas_5
+  - first:
+      213: -2794419025355745043
+    second: ImportedBitmapFont_Atlas_6
+  - first:
+      213: -3606801490174006517
+    second: ImportedBitmapFont_Atlas_7
+  - first:
+      213: 5312572878916519158
+    second: ImportedBitmapFont_Atlas_8
+  - first:
+      213: -8768528687125140337
+    second: ImportedBitmapFont_Atlas_9
+  - first:
+      213: -9210989162942650719
+    second: ImportedBitmapFont_Atlas_10
+  - first:
+      213: 271145506365856417
+    second: ImportedBitmapFont_Atlas_11
+  - first:
+      213: 7233291967775314453
+    second: ImportedBitmapFont_Atlas_12
+  - first:
+      213: 5954744794153744935
+    second: ImportedBitmapFont_Atlas_13
+  - first:
+      213: 2128893130248729287
+    second: ImportedBitmapFont_Atlas_14
+  - first:
+      213: -6432897754768253345
+    second: ImportedBitmapFont_Atlas_15
+  - first:
+      213: 5815964911220739319
+    second: ImportedBitmapFont_Atlas_16
+  - first:
+      213: 4919475128304009789
+    second: ImportedBitmapFont_Atlas_17
+  - first:
+      213: 6809967284128654415
+    second: ImportedBitmapFont_Atlas_18
+  - first:
+      213: 2488292623333827028
+    second: ImportedBitmapFont_Atlas_19
+  - first:
+      213: 1711379823133429139
+    second: ImportedBitmapFont_Atlas_20
+  - first:
+      213: 4110236732370801561
+    second: ImportedBitmapFont_Atlas_21
+  - first:
+      213: 9166183114402595742
+    second: ImportedBitmapFont_Atlas_22
+  - first:
+      213: 7986818898444862193
+    second: ImportedBitmapFont_Atlas_23
+  - first:
+      213: 8149904386014756531
+    second: ImportedBitmapFont_Atlas_24
+  - first:
+      213: 4897178104453410364
+    second: ImportedBitmapFont_Atlas_25
+  - first:
+      213: -8474152322766660125
+    second: ImportedBitmapFont_Atlas_26
+  - first:
+      213: -109662719038357297
+    second: ImportedBitmapFont_Atlas_27
+  - first:
+      213: -1132029146029395165
+    second: ImportedBitmapFont_Atlas_28
+  - first:
+      213: 8476296919426265687
+    second: ImportedBitmapFont_Atlas_29
+  - first:
+      213: 2537002507238587268
+    second: ImportedBitmapFont_Atlas_30
+  - first:
+      213: 7858584512154161933
+    second: ImportedBitmapFont_Atlas_31
+  - first:
+      213: -4688591827120847392
+    second: ImportedBitmapFont_Atlas_32
+  - first:
+      213: -5898050299828954507
+    second: ImportedBitmapFont_Atlas_33
+  - first:
+      213: -9138286229522336806
+    second: ImportedBitmapFont_Atlas_34
+  - first:
+      213: -4974849792899275799
+    second: ImportedBitmapFont_Atlas_35
+  - first:
+      213: -2990382964936441766
+    second: ImportedBitmapFont_Atlas_36
+  - first:
+      213: 5500944203851375215
+    second: ImportedBitmapFont_Atlas_37
+  - first:
+      213: 7544795428075861221
+    second: ImportedBitmapFont_Atlas_38
+  - first:
+      213: 3052095520567303587
+    second: ImportedBitmapFont_Atlas_39
+  - first:
+      213: 431225286425811019
+    second: ImportedBitmapFont_Atlas_40
+  - first:
+      213: -1926420805479284850
+    second: ImportedBitmapFont_Atlas_41
+  - first:
+      213: -2210849059669465697
+    second: ImportedBitmapFont_Atlas_42
+  - first:
+      213: -8897678300144972648
+    second: ImportedBitmapFont_Atlas_43
+  - first:
+      213: -1733024747195373120
+    second: ImportedBitmapFont_Atlas_44
+  - first:
+      213: -3766841620444187217
+    second: ImportedBitmapFont_Atlas_45
+  - first:
+      213: 2295537397144172737
+    second: ImportedBitmapFont_Atlas_46
+  - first:
+      213: 1805545417720598363
+    second: ImportedBitmapFont_Atlas_47
+  - first:
+      213: -6363118604035780321
+    second: ImportedBitmapFont_Atlas_48
+  - first:
+      213: 3065815614591164260
+    second: ImportedBitmapFont_Atlas_49
+  - first:
+      213: -2843808461546439824
+    second: ImportedBitmapFont_Atlas_50
+  - first:
+      213: -3132783392701429850
+    second: ImportedBitmapFont_Atlas_51
+  - first:
+      213: 3068795312991747609
+    second: ImportedBitmapFont_Atlas_52
+  - first:
+      213: 3649623189843687184
+    second: ImportedBitmapFont_Atlas_53
+  - first:
+      213: 4898450600596729100
+    second: ImportedBitmapFont_Atlas_54
+  - first:
+      213: -4317462425643697222
+    second: ImportedBitmapFont_Atlas_55
+  - first:
+      213: -17707836701821502
+    second: ImportedBitmapFont_Atlas_56
+  - first:
+      213: 4311285873798721662
+    second: ImportedBitmapFont_Atlas_57
+  - first:
+      213: 2798407415821988804
+    second: ImportedBitmapFont_Atlas_58
+  - first:
+      213: -4942166609659236522
+    second: ImportedBitmapFont_Atlas_59
+  - first:
+      213: -5330316238646264036
+    second: ImportedBitmapFont_Atlas_60
+  - first:
+      213: 1383519971876598142
+    second: ImportedBitmapFont_Atlas_61
+  - first:
+      213: -4310440896168945736
+    second: ImportedBitmapFont_Atlas_62
+  - first:
+      213: -5365415775612334599
+    second: ImportedBitmapFont_Atlas_63
+  - first:
+      213: -1309693083632330553
+    second: ImportedBitmapFont_Atlas_64
+  - first:
+      213: -9078242411897673808
+    second: ImportedBitmapFont_Atlas_65
+  - first:
+      213: 4961378720291069053
+    second: ImportedBitmapFont_Atlas_66
+  - first:
+      213: -6402326107158971998
+    second: ImportedBitmapFont_Atlas_67
+  - first:
+      213: 3532422296979519406
+    second: ImportedBitmapFont_Atlas_68
+  - first:
+      213: -7672627572023146541
+    second: ImportedBitmapFont_Atlas_69
+  - first:
+      213: -6113710353691371085
+    second: ImportedBitmapFont_Atlas_70
+  - first:
+      213: -7337426880864023975
+    second: ImportedBitmapFont_Atlas_71
+  - first:
+      213: -5949403083561871213
+    second: ImportedBitmapFont_Atlas_72
+  - first:
+      213: 3584552131961257569
+    second: ImportedBitmapFont_Atlas_73
+  - first:
+      213: 2932708587506969220
+    second: ImportedBitmapFont_Atlas_74
+  - first:
+      213: -226733484382365365
+    second: ImportedBitmapFont_Atlas_75
+  - first:
+      213: 5377729403269098223
+    second: ImportedBitmapFont_Atlas_76
+  - first:
+      213: 539275024097943535
+    second: ImportedBitmapFont_Atlas_77
+  - first:
+      213: 7455188896969140433
+    second: ImportedBitmapFont_Atlas_78
+  - first:
+      213: 5762562193059474602
+    second: ImportedBitmapFont_Atlas_79
+  - first:
+      213: -274589574656018176
+    second: ImportedBitmapFont_Atlas_80
+  - first:
+      213: -5023080164264714174
+    second: ImportedBitmapFont_Atlas_81
+  - first:
+      213: 4221837102911341576
+    second: ImportedBitmapFont_Atlas_82
+  - first:
+      213: 3719399123788105020
+    second: ImportedBitmapFont_Atlas_83
+  - first:
+      213: -4482364942289362926
+    second: ImportedBitmapFont_Atlas_84
+  - first:
+      213: 6572589608702682791
+    second: ImportedBitmapFont_Atlas_85
+  - first:
+      213: 5955947608982255235
+    second: ImportedBitmapFont_Atlas_86
+  - first:
+      213: 5340869363569837116
+    second: ImportedBitmapFont_Atlas_87
+  - first:
+      213: -2348499740915407
+    second: ImportedBitmapFont_Atlas_88
+  - first:
+      213: 3360705957666940177
+    second: ImportedBitmapFont_Atlas_89
+  - first:
+      213: -4333811337578210781
+    second: ImportedBitmapFont_Atlas_90
+  - first:
+      213: 6963702545120236689
+    second: ImportedBitmapFont_Atlas_91
+  - first:
+      213: -253747064873853290
+    second: ImportedBitmapFont_Atlas_92
+  - first:
+      213: -4053719374408726495
+    second: ImportedBitmapFont_Atlas_93
+  - first:
+      213: -3457141700389964748
+    second: ImportedBitmapFont_Atlas_94
+  - first:
+      213: -5585320025694885145
+    second: ImportedBitmapFont_Atlas_95
+  - first:
+      213: 2523280302767834414
+    second: ImportedBitmapFont_Atlas_96
+  - first:
+      213: 6818406600292547255
+    second: ImportedBitmapFont_Atlas_97
+  - first:
+      213: 3263847499424775298
+    second: ImportedBitmapFont_Atlas_98
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 241
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d329e137a0474110800000000000000
+      internalID: 1245034908832310227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_1
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 243
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df187bf80f5366e40800000000000000
+      internalID: 5649262089902457341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_2
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 241
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85241598be6ab4490800000000000000
+      internalID: -7760926002291588520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_3
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 241
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a9977877d7f2c30800000000000000
+      internalID: 4336822918508550780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_4
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 241
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75010dc526e62ba00800000000000000
+      internalID: 770799854976766039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_5
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 241
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a98d1e67069c1e0800000000000000
+      internalID: -2177102881145447858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_6
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 241
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8d310b3ba3839d0800000000000000
+      internalID: -2794419025355745043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_7
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 241
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b24d2872112fdc0800000000000000
+      internalID: -3606801490174006517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_8
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 243
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4813bd2ec0ab940800000000000000
+      internalID: 5312572878916519158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_9
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 241
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c6511ed9def4680800000000000000
+      internalID: -8768528687125140337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_10
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 243
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6a4d0882efb2080800000000000000
+      internalID: -9210989162942650719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_11
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 241
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa5165c66d43c300800000000000000
+      internalID: 271145506365856417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_12
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 241
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5121fe798b0d16460800000000000000
+      internalID: 7233291967775314453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_13
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 241
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72af3a737d083a250800000000000000
+      internalID: 5954744794153744935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_14
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 243
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2be39c5095b8d10800000000000000
+      internalID: 2128893130248729287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_15
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 241
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e51a23391c9b6a0800000000000000
+      internalID: -6432897754768253345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_16
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 243
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fcc27fb54576b050800000000000000
+      internalID: 5815964911220739319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_17
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 241
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d320eef809c754440800000000000000
+      internalID: 4919475128304009789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_18
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 243
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4425860a2dd18e50800000000000000
+      internalID: 6809967284128654415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_19
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 241
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d1a90715f0388220800000000000000
+      internalID: 2488292623333827028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_20
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 243
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d83a1c1ea00c710800000000000000
+      internalID: 1711379823133429139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_21
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 241
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99359b7f78e7a0930800000000000000
+      internalID: 4110236732370801561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_22
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 241
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9386206af2d43f70800000000000000
+      internalID: 9166183114402595742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_23
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 241
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2ce2fd871e6de60800000000000000
+      internalID: 7986818898444862193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_24
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 241
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bebec9ebd64a1170800000000000000
+      internalID: 8149904386014756531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_25
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 241
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e24c52a8546f340800000000000000
+      internalID: 4897178104453410364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_26
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 241
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed11f44c53c56a80800000000000000
+      internalID: -8474152322766660125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_27
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 241
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc08d9a86566a7ef0800000000000000
+      internalID: -109662719038357297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_28
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 243
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323778b4d793a40f0800000000000000
+      internalID: -1132029146029395165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_29
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 241
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752f32d832bd1a570800000000000000
+      internalID: 8476296919426265687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_30
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 241
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b3b36b65e353320800000000000000
+      internalID: 2537002507238587268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 225
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d03d55c2afc4f0d60800000000000000
+      internalID: 7858584512154161933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_32
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 225
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e589af0396ceeeb0800000000000000
+      internalID: -4688591827120847392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_33
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 227
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a1f43608ae52ea0800000000000000
+      internalID: -5898050299828954507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_34
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad33a7947194e2180800000000000000
+      internalID: -9138286229522336806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_35
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e32053a878c5fab0800000000000000
+      internalID: -4974849792899275799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_36
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a50859089860086d0800000000000000
+      internalID: -2990382964936441766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_37
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f622ecfab97475c40800000000000000
+      internalID: 5500944203851375215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_38
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4f371c77f74b860800000000000000
+      internalID: 7544795428075861221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_39
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad99fb84b83b5a20800000000000000
+      internalID: 3052095520567303587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_40
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48939ffc150cf500800000000000000
+      internalID: 431225286425811019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_41
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f3c79eb7af345e0800000000000000
+      internalID: -1926420805479284850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_42
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f95256a6e7c7151e0800000000000000
+      internalID: -2210849059669465697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_43
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c482a5ab8158480800000000000000
+      internalID: -8897678300144972648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_44
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c96574ac2f03f7e0800000000000000
+      internalID: -1733024747195373120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_45
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa57448f08d79bbc0800000000000000
+      internalID: -3766841620444187217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_46
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c83765b9136bdf10800000000000000
+      internalID: 2295537397144172737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_47
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f0211cdf59e0910800000000000000
+      internalID: 1805545417720598363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_48
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1194c6c759a1b7a0800000000000000
+      internalID: -6363118604035780321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_49
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f5d8ede07fb8a20800000000000000
+      internalID: 3065815614591164260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_50
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b36487543c888d0800000000000000
+      internalID: -2843808461546439824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_51
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7c9cf3a1e1684d0800000000000000
+      internalID: -3132783392701429850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_52
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91eb147f31d869a20800000000000000
+      internalID: 3068795312991747609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_53
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01739a264f016a230800000000000000
+      internalID: 3649623189843687184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_54
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ded5e3edacaf340800000000000000
+      internalID: 4898450600596729100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_55
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb396c7cca4514c0800000000000000
+      internalID: -4317462425643697222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_56
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 209
+        width: 11
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5b5abf0d611cff0800000000000000
+      internalID: -17707836701821502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_57
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 221
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70bee8f8a3c4db30800000000000000
+      internalID: 4311285873798721662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_58
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c373e4d7b0f5d620800000000000000
+      internalID: 2798407415821988804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_59
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 227
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65fe67a37a5e96bb0800000000000000
+      internalID: -4942166609659236522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_60
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 227
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f3ef64f99e606b0800000000000000
+      internalID: -5330316238646264036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_61
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 209
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71fc5f8510433310800000000000000
+      internalID: 1383519971876598142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_62
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b79886b7dc3e24c0800000000000000
+      internalID: -4310440896168945736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_63
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd895e77c63a85b0800000000000000
+      internalID: -5365415775612334599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_64
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 209
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c81f49541903dde0800000000000000
+      internalID: -1309693083632330553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_65
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 225
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b724fdff9a930280800000000000000
+      internalID: -9078242411897673808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_66
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 225
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c912bd8ab5ad440800000000000000
+      internalID: 4961378720291069053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_67
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 207
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a97496935e5627a0800000000000000
+      internalID: -6402326107158971998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_68
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 209
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea732201d5fa50130800000000000000
+      internalID: 3532422296979519406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_69
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 209
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d741b3efd9558590800000000000000
+      internalID: -7672627572023146541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_70
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 211
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b9199c33dcb72ba0800000000000000
+      internalID: -6113710353691371085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_71
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 211
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a82b090293c2a90800000000000000
+      internalID: -7337426880864023975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_72
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 211
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3985ea2ba697f6da0800000000000000
+      internalID: -5949403083561871213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_73
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 211
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e7b681c23eeb130800000000000000
+      internalID: 3584552131961257569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_74
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 211
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a27141ce213b820800000000000000
+      internalID: 2932708587506969220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_75
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 211
+        width: 19
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49d3b4e81b7adcf0800000000000000
+      internalID: -226733484382365365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_76
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 211
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea270c566881aa40800000000000000
+      internalID: 5377729403269098223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_77
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 211
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef1997f6c3eb7700800000000000000
+      internalID: 539275024097943535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_78
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 210
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d828417dc6267760800000000000000
+      internalID: 7455188896969140433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_79
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 210
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aace76188cbb8ff40800000000000000
+      internalID: 5762562193059474602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_80
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 211
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0093a979c36703cf0800000000000000
+      internalID: -274589574656018176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_81
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 211
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240e0ba343f6a4ab0800000000000000
+      internalID: -5023080164264714174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_82
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 211
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80448921a7af69a30800000000000000
+      internalID: 4221837102911341576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_83
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 211
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c350a4ffbc5fd9330800000000000000
+      internalID: 3719399123788105020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_84
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 211
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210ad2565d07bc1c0800000000000000
+      internalID: -4482364942289362926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_85
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 210
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a6a5211d67863b50800000000000000
+      internalID: 6572589608702682791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_86
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 211
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386793e5bc6c7a250800000000000000
+      internalID: 5955947608982255235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_87
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 211
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34c85793649e1a40800000000000000
+      internalID: 5340869363569837116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_88
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 211
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139003b4d08a7fff0800000000000000
+      internalID: -2348499740915407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_89
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 211
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115e6414340a3ae20800000000000000
+      internalID: 3360705957666940177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_90
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 211
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a171ccc853bd3c0800000000000000
+      internalID: -4333811337578210781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_91
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 211
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194106bc19a04a060800000000000000
+      internalID: 6963702545120236689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_92
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 211
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e556f83628a7cf0800000000000000
+      internalID: -253747064873853290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_93
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 211
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 128cf3dd4bb4eb7c0800000000000000
+      internalID: -4053719374408726495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_94
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 209
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 434f012b0f3c500d0800000000000000
+      internalID: -3457141700389964748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_95
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 211
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eaa4976705fc72b0800000000000000
+      internalID: -5585320025694885145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_96
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 210
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e258733011e740320800000000000000
+      internalID: 2523280302767834414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_97
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 209
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7babd907da8df9e50800000000000000
+      internalID: 6818406600292547255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImportedBitmapFont_Atlas_98
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 209
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28cb24412048b4d20800000000000000
+      internalID: 3263847499424775298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ImportedBitmapFont_Atlas_0: 1245034908832310227
+      ImportedBitmapFont_Atlas_1: 5649262089902457341
+      ImportedBitmapFont_Atlas_10: -9210989162942650719
+      ImportedBitmapFont_Atlas_11: 271145506365856417
+      ImportedBitmapFont_Atlas_12: 7233291967775314453
+      ImportedBitmapFont_Atlas_13: 5954744794153744935
+      ImportedBitmapFont_Atlas_14: 2128893130248729287
+      ImportedBitmapFont_Atlas_15: -6432897754768253345
+      ImportedBitmapFont_Atlas_16: 5815964911220739319
+      ImportedBitmapFont_Atlas_17: 4919475128304009789
+      ImportedBitmapFont_Atlas_18: 6809967284128654415
+      ImportedBitmapFont_Atlas_19: 2488292623333827028
+      ImportedBitmapFont_Atlas_2: -7760926002291588520
+      ImportedBitmapFont_Atlas_20: 1711379823133429139
+      ImportedBitmapFont_Atlas_21: 4110236732370801561
+      ImportedBitmapFont_Atlas_22: 9166183114402595742
+      ImportedBitmapFont_Atlas_23: 7986818898444862193
+      ImportedBitmapFont_Atlas_24: 8149904386014756531
+      ImportedBitmapFont_Atlas_25: 4897178104453410364
+      ImportedBitmapFont_Atlas_26: -8474152322766660125
+      ImportedBitmapFont_Atlas_27: -109662719038357297
+      ImportedBitmapFont_Atlas_28: -1132029146029395165
+      ImportedBitmapFont_Atlas_29: 8476296919426265687
+      ImportedBitmapFont_Atlas_3: 4336822918508550780
+      ImportedBitmapFont_Atlas_30: 2537002507238587268
+      ImportedBitmapFont_Atlas_31: 7858584512154161933
+      ImportedBitmapFont_Atlas_32: -4688591827120847392
+      ImportedBitmapFont_Atlas_33: -5898050299828954507
+      ImportedBitmapFont_Atlas_34: -9138286229522336806
+      ImportedBitmapFont_Atlas_35: -4974849792899275799
+      ImportedBitmapFont_Atlas_36: -2990382964936441766
+      ImportedBitmapFont_Atlas_37: 5500944203851375215
+      ImportedBitmapFont_Atlas_38: 7544795428075861221
+      ImportedBitmapFont_Atlas_39: 3052095520567303587
+      ImportedBitmapFont_Atlas_4: 770799854976766039
+      ImportedBitmapFont_Atlas_40: 431225286425811019
+      ImportedBitmapFont_Atlas_41: -1926420805479284850
+      ImportedBitmapFont_Atlas_42: -2210849059669465697
+      ImportedBitmapFont_Atlas_43: -8897678300144972648
+      ImportedBitmapFont_Atlas_44: -1733024747195373120
+      ImportedBitmapFont_Atlas_45: -3766841620444187217
+      ImportedBitmapFont_Atlas_46: 2295537397144172737
+      ImportedBitmapFont_Atlas_47: 1805545417720598363
+      ImportedBitmapFont_Atlas_48: -6363118604035780321
+      ImportedBitmapFont_Atlas_49: 3065815614591164260
+      ImportedBitmapFont_Atlas_5: -2177102881145447858
+      ImportedBitmapFont_Atlas_50: -2843808461546439824
+      ImportedBitmapFont_Atlas_51: -3132783392701429850
+      ImportedBitmapFont_Atlas_52: 3068795312991747609
+      ImportedBitmapFont_Atlas_53: 3649623189843687184
+      ImportedBitmapFont_Atlas_54: 4898450600596729100
+      ImportedBitmapFont_Atlas_55: -4317462425643697222
+      ImportedBitmapFont_Atlas_56: -17707836701821502
+      ImportedBitmapFont_Atlas_57: 4311285873798721662
+      ImportedBitmapFont_Atlas_58: 2798407415821988804
+      ImportedBitmapFont_Atlas_59: -4942166609659236522
+      ImportedBitmapFont_Atlas_6: -2794419025355745043
+      ImportedBitmapFont_Atlas_60: -5330316238646264036
+      ImportedBitmapFont_Atlas_61: 1383519971876598142
+      ImportedBitmapFont_Atlas_62: -4310440896168945736
+      ImportedBitmapFont_Atlas_63: -5365415775612334599
+      ImportedBitmapFont_Atlas_64: -1309693083632330553
+      ImportedBitmapFont_Atlas_65: -9078242411897673808
+      ImportedBitmapFont_Atlas_66: 4961378720291069053
+      ImportedBitmapFont_Atlas_67: -6402326107158971998
+      ImportedBitmapFont_Atlas_68: 3532422296979519406
+      ImportedBitmapFont_Atlas_69: -7672627572023146541
+      ImportedBitmapFont_Atlas_7: -3606801490174006517
+      ImportedBitmapFont_Atlas_70: -6113710353691371085
+      ImportedBitmapFont_Atlas_71: -7337426880864023975
+      ImportedBitmapFont_Atlas_72: -5949403083561871213
+      ImportedBitmapFont_Atlas_73: 3584552131961257569
+      ImportedBitmapFont_Atlas_74: 2932708587506969220
+      ImportedBitmapFont_Atlas_75: -226733484382365365
+      ImportedBitmapFont_Atlas_76: 5377729403269098223
+      ImportedBitmapFont_Atlas_77: 539275024097943535
+      ImportedBitmapFont_Atlas_78: 7455188896969140433
+      ImportedBitmapFont_Atlas_79: 5762562193059474602
+      ImportedBitmapFont_Atlas_8: 5312572878916519158
+      ImportedBitmapFont_Atlas_80: -274589574656018176
+      ImportedBitmapFont_Atlas_81: -5023080164264714174
+      ImportedBitmapFont_Atlas_82: 4221837102911341576
+      ImportedBitmapFont_Atlas_83: 3719399123788105020
+      ImportedBitmapFont_Atlas_84: -4482364942289362926
+      ImportedBitmapFont_Atlas_85: 6572589608702682791
+      ImportedBitmapFont_Atlas_86: 5955947608982255235
+      ImportedBitmapFont_Atlas_87: 5340869363569837116
+      ImportedBitmapFont_Atlas_88: -2348499740915407
+      ImportedBitmapFont_Atlas_89: 3360705957666940177
+      ImportedBitmapFont_Atlas_9: -8768528687125140337
+      ImportedBitmapFont_Atlas_90: -4333811337578210781
+      ImportedBitmapFont_Atlas_91: 6963702545120236689
+      ImportedBitmapFont_Atlas_92: -253747064873853290
+      ImportedBitmapFont_Atlas_93: -4053719374408726495
+      ImportedBitmapFont_Atlas_94: -3457141700389964748
+      ImportedBitmapFont_Atlas_95: -5585320025694885145
+      ImportedBitmapFont_Atlas_96: 2523280302767834414
+      ImportedBitmapFont_Atlas_97: 6818406600292547255
+      ImportedBitmapFont_Atlas_98: 3263847499424775298
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

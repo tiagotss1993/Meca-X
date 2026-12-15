@@ -1,0 +1,3053 @@
+fileFormatVersion: 2
+guid: ac3cf8041a3985e45a04547c3300f07c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -617363614398751292
+    second: X8Bossfont_0_0
+  - first:
+      213: -1448774882420803851
+    second: X8Bossfont_0_1
+  - first:
+      213: 7077852683819490878
+    second: X8Bossfont_0_2
+  - first:
+      213: 6684341333855939540
+    second: X8Bossfont_0_3
+  - first:
+      213: -4260378675945034231
+    second: X8Bossfont_0_4
+  - first:
+      213: -6040652546057061919
+    second: X8Bossfont_0_5
+  - first:
+      213: 2445171200412463783
+    second: X8Bossfont_0_6
+  - first:
+      213: 3795162556992099477
+    second: X8Bossfont_0_7
+  - first:
+      213: 5853121266905776542
+    second: X8Bossfont_0_8
+  - first:
+      213: -3239827122664505050
+    second: X8Bossfont_0_9
+  - first:
+      213: -8337451111403954300
+    second: X8Bossfont_0_10
+  - first:
+      213: -1313093070889784714
+    second: X8Bossfont_0_11
+  - first:
+      213: -6996840475732640176
+    second: X8Bossfont_0_12
+  - first:
+      213: 6829851588146121231
+    second: X8Bossfont_0_13
+  - first:
+      213: 5743522656357463012
+    second: X8Bossfont_0_14
+  - first:
+      213: 6671484476221185437
+    second: X8Bossfont_0_15
+  - first:
+      213: 4862845695981695660
+    second: X8Bossfont_0_16
+  - first:
+      213: -7035942037814830743
+    second: X8Bossfont_0_17
+  - first:
+      213: 5332376542078053602
+    second: X8Bossfont_0_18
+  - first:
+      213: -6934819173701075503
+    second: X8Bossfont_0_19
+  - first:
+      213: 335689622829415469
+    second: X8Bossfont_0_20
+  - first:
+      213: 2463056464378599075
+    second: X8Bossfont_0_21
+  - first:
+      213: 5678160919397760361
+    second: X8Bossfont_0_22
+  - first:
+      213: -5113486129143744901
+    second: X8Bossfont_0_23
+  - first:
+      213: -5071349132404532494
+    second: X8Bossfont_0_24
+  - first:
+      213: -6383654706467396196
+    second: X8Bossfont_0_25
+  - first:
+      213: 2293005558903896343
+    second: X8Bossfont_0_26
+  - first:
+      213: -7203091769741188140
+    second: X8Bossfont_0_27
+  - first:
+      213: 4171891351883767595
+    second: X8Bossfont_0_28
+  - first:
+      213: 7567570403059841517
+    second: X8Bossfont_0_29
+  - first:
+      213: 2244015241750284483
+    second: X8Bossfont_0_30
+  - first:
+      213: -1486656928255993251
+    second: X8Bossfont_0_31
+  - first:
+      213: 3067996330309357671
+    second: X8Bossfont_0_32
+  - first:
+      213: 8124224039203974759
+    second: X8Bossfont_0_33
+  - first:
+      213: -1072850508198010644
+    second: X8Bossfont_0_34
+  - first:
+      213: 2460184357866362954
+    second: X8Bossfont_0_35
+  - first:
+      213: 5370371079159041948
+    second: X8Bossfont_0_36
+  - first:
+      213: -6905560470972321236
+    second: X8Bossfont_0_37
+  - first:
+      213: -7859658926819865705
+    second: X8Bossfont_0_38
+  - first:
+      213: 3398111005883949054
+    second: X8Bossfont_0_39
+  - first:
+      213: 5695079214120748766
+    second: X8Bossfont_0_40
+  - first:
+      213: -9179321473294126443
+    second: X8Bossfont_0_41
+  - first:
+      213: 5328136436944175619
+    second: X8Bossfont_0_42
+  - first:
+      213: 704627903754994219
+    second: X8Bossfont_0_43
+  - first:
+      213: -488137554022792636
+    second: X8Bossfont_0_44
+  - first:
+      213: -1667335053200342879
+    second: X8Bossfont_0_45
+  - first:
+      213: 769628274711919976
+    second: X8Bossfont_0_46
+  - first:
+      213: -1956039339299880561
+    second: X8Bossfont_0_47
+  - first:
+      213: -5561737434373646970
+    second: X8Bossfont_0_48
+  - first:
+      213: 6474288449988903916
+    second: X8Bossfont_0_49
+  - first:
+      213: -8189085456966588984
+    second: X8Bossfont_0_50
+  - first:
+      213: -802187710611110327
+    second: X8Bossfont_0_51
+  - first:
+      213: 6709716164600388046
+    second: X8Bossfont_0_52
+  - first:
+      213: -2453881476005089871
+    second: X8Bossfont_0_53
+  - first:
+      213: -6676048269574701227
+    second: X8Bossfont_0_54
+  - first:
+      213: -1870212963338281862
+    second: X8Bossfont_0_55
+  - first:
+      213: 7972740751273597876
+    second: X8Bossfont_0_56
+  - first:
+      213: 8622621106514400981
+    second: X8Bossfont_0_57
+  - first:
+      213: -4221847124766060667
+    second: X8Bossfont_0_58
+  - first:
+      213: -8040173617909302506
+    second: X8Bossfont_0_59
+  - first:
+      213: 638207625276861058
+    second: X8Bossfont_0_60
+  - first:
+      213: 2581573306777948829
+    second: X8Bossfont_0_61
+  - first:
+      213: 1512839005794321492
+    second: X8Bossfont_0_62
+  - first:
+      213: -8534253679056515286
+    second: X8Bossfont_0_63
+  - first:
+      213: 4041319677382401937
+    second: X8Bossfont_0_64
+  - first:
+      213: -931882713628706317
+    second: X8Bossfont_0_65
+  - first:
+      213: 5118464082279476138
+    second: X8Bossfont_0_66
+  - first:
+      213: 2190991493824782334
+    second: X8Bossfont_0_67
+  - first:
+      213: -5512412105740109946
+    second: X8Bossfont_0_68
+  - first:
+      213: -6252947862979935034
+    second: X8Bossfont_0_69
+  - first:
+      213: 7222308966842309124
+    second: X8Bossfont_0_70
+  - first:
+      213: 7946320506965144322
+    second: X8Bossfont_0_71
+  - first:
+      213: 5214103155766763550
+    second: X8Bossfont_0_72
+  - first:
+      213: -8730071672618245149
+    second: X8Bossfont_0_73
+  - first:
+      213: -999605068276024692
+    second: X8Bossfont_0_74
+  - first:
+      213: 7855253747399843565
+    second: X8Bossfont_0_75
+  - first:
+      213: 3701861526005545441
+    second: X8Bossfont_0_76
+  - first:
+      213: 7586620193333863130
+    second: X8Bossfont_0_77
+  - first:
+      213: -3613591149004902382
+    second: X8Bossfont_0_78
+  - first:
+      213: 5081780070786001746
+    second: X8Bossfont_0_79
+  - first:
+      213: -7485873873839884737
+    second: X8Bossfont_0_80
+  - first:
+      213: -8169826300283257556
+    second: X8Bossfont_0_81
+  - first:
+      213: -6722776295734088380
+    second: X8Bossfont_0_82
+  - first:
+      213: 3656824896570478650
+    second: X8Bossfont_0_83
+  - first:
+      213: -7709653727166923669
+    second: X8Bossfont_0_84
+  - first:
+      213: 4096585204426728107
+    second: X8Bossfont_0_85
+  - first:
+      213: 7617012688049431099
+    second: X8Bossfont_0_86
+  - first:
+      213: 7411445641914907998
+    second: X8Bossfont_0_87
+  - first:
+      213: -1146316754804419375
+    second: X8Bossfont_0_88
+  - first:
+      213: -7479619085756138095
+    second: X8Bossfont_0_89
+  - first:
+      213: -1314913235296684618
+    second: X8Bossfont_0_90
+  - first:
+      213: -462672051640530475
+    second: X8Bossfont_0_91
+  - first:
+      213: 5109223402739929982
+    second: X8Bossfont_0_92
+  - first:
+      213: 294787695660791565
+    second: X8Bossfont_0_93
+  - first:
+      213: -2190710672268739720
+    second: X8Bossfont_0_94
+  - first:
+      213: -5388966846626607324
+    second: X8Bossfont_0_95
+  - first:
+      213: -4444048033447451028
+    second: X8Bossfont_0_96
+  - first:
+      213: 4930515476054992262
+    second: X8Bossfont_0_97
+  - first:
+      213: 94849384144045886
+    second: X8Bossfont_0_98
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: X8Bossfont_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 242
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cdd28a401fae67f0800000000000000
+      internalID: -617363614398751292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_1
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 244
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6bccd9beae4ebe0800000000000000
+      internalID: -1448774882420803851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_2
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 242
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e1b9f0485993260800000000000000
+      internalID: 7077852683819490878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_3
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 242
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dba1f9270d83cc50800000000000000
+      internalID: 6684341333855939540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_4
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 242
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ea5abaa2810e4c0800000000000000
+      internalID: -4260378675945034231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_5
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 242
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9b5bc938a4b2ca0800000000000000
+      internalID: -6040652546057061919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_6
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 242
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2b99f604efee120800000000000000
+      internalID: 2445171200412463783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_7
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 242
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 594906aec302ba430800000000000000
+      internalID: 3795162556992099477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_8
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 244
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e910435f7c67a3150800000000000000
+      internalID: 5853121266905776542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_9
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 242
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62108e3b562d903d0800000000000000
+      internalID: -3239827122664505050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_10
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 244
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48fd49c436c6b4c80800000000000000
+      internalID: -8337451111403954300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_11
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 242
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a66902fc4f6cde0800000000000000
+      internalID: -1313093070889784714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_12
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 242
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e71ed78aa36ee90800000000000000
+      internalID: -6996840475732640176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_13
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 242
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a461455d188ce50800000000000000
+      internalID: 6829851588146121231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_14
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 244
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3389bec6715bf40800000000000000
+      internalID: 5743522656357463012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_15
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 242
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d52b9b8cfd59c50800000000000000
+      internalID: 6671484476221185437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_16
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 244
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2b682656c4c7340800000000000000
+      internalID: 4862845695981695660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_17
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 242
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9691fcf9eff4b5e90800000000000000
+      internalID: -7035942037814830743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_18
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 244
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec203f7638600a40800000000000000
+      internalID: 5332376542078053602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_19
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 242
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ddbaf924b292cf90800000000000000
+      internalID: -6934819173701075503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_20
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 244
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c3883feeb98a400800000000000000
+      internalID: 335689622829415469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_21
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 242
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a61405fdc88e2220800000000000000
+      internalID: 2463056464378599075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_22
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 242
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d7532a541ecce40800000000000000
+      internalID: 5678160919397760361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_23
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 242
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b76ff7c357f3909b0800000000000000
+      internalID: -5113486129143744901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_24
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 242
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fada0f45d2fe99b0800000000000000
+      internalID: -5071349132404532494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_25
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 242
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95a244ddd3b867a0800000000000000
+      internalID: -6383654706467396196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_26
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 242
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719767e286462df10800000000000000
+      internalID: 2293005558903896343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_27
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 242
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d36904f23a790c90800000000000000
+      internalID: -7203091769741188140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_28
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 244
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f5e86b41985e930800000000000000
+      internalID: 4171891351883767595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_29
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 242
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de93427df29650960800000000000000
+      internalID: 7567570403059841517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_30
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 242
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8861b19f7542f10800000000000000
+      internalID: 2244015241750284483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a9d6086655e5be0800000000000000
+      internalID: -1486656928255993251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_32
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 226
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7609a405866b39a20800000000000000
+      internalID: 3067996330309357671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_33
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 228
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e217c38ba0fb070800000000000000
+      internalID: 8124224039203974759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_34
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0a2c1a5287c11f0800000000000000
+      internalID: -1072850508198010644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_35
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48d89c83a4542220800000000000000
+      internalID: 2460184357866362954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_36
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f4e450b04678a40800000000000000
+      internalID: 5370371079159041948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_37
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2237b0c6558a20a0800000000000000
+      internalID: -6905560470972321236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_38
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b8c2b29d1ece290800000000000000
+      internalID: -7859658926819865705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_39
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: effde05b4f3882f20800000000000000
+      internalID: 3398111005883949054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_40
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6c0651f5cf80f40800000000000000
+      internalID: 5695079214120748766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_41
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 592303111cf7c9080800000000000000
+      internalID: -9179321473294126443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_42
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3028fd61cd751f940800000000000000
+      internalID: 5328136436944175619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_43
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22052e585757c900800000000000000
+      internalID: 704627903754994219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_44
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44281fa1b79c939f0800000000000000
+      internalID: -488137554022792636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_45
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0cf606a9f6cd8e0800000000000000
+      internalID: -1667335053200342879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_46
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86dfc4396d44eaa00800000000000000
+      internalID: 769628274711919976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_47
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f81475e9590cad4e0800000000000000
+      internalID: -1956039339299880561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_48
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6859a22554db0d2b0800000000000000
+      internalID: -5561737434373646970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_49
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce3c0030b0b49d950800000000000000
+      internalID: 6474288449988903916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_50
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5603e1a268a5e80800000000000000
+      internalID: -8189085456966588984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_51
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94647d1078e0ed4f0800000000000000
+      internalID: -802187710611110327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_52
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec9d3b65d43bd1d50800000000000000
+      internalID: 6709716164600388046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_53
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd2ecd7ccf02fdd0800000000000000
+      internalID: -2453881476005089871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_54
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f73a45879e953a0800000000000000
+      internalID: -6676048269574701227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_55
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c14e9f73bab06e0800000000000000
+      internalID: -1870212963338281862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_56
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb91fdc87dd4ae60800000000000000
+      internalID: 7972740751273597876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_57
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d693963634b9a770800000000000000
+      internalID: 8622621106514400981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_58
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f8058886cf865c0800000000000000
+      internalID: -4221847124766060667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_59
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 228
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b7c0471b09b6090800000000000000
+      internalID: -8040173617909302506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_60
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 228
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28aa29d247e5bd800800000000000000
+      internalID: 638207625276861058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_61
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d925128ae3793d320800000000000000
+      internalID: 2581573306777948829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_62
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454c9b67f0faef410800000000000000
+      internalID: 1512839005794321492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_63
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f04ccce7d309980800000000000000
+      internalID: -8534253679056515286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_64
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 226
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f9c22b5d6a51830800000000000000
+      internalID: 4041319677382401937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_65
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f975d9fb994113f0800000000000000
+      internalID: -931882713628706317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_66
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 226
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab2ddbc6ff680740800000000000000
+      internalID: 5118464082279476138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_67
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff145fb727f76e10800000000000000
+      internalID: 2190991493824782334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_68
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 210
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6873cc5556aff73b0800000000000000
+      internalID: -5512412105740109946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_69
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 210
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c40b045c011939a0800000000000000
+      internalID: -6252947862979935034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_70
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 212
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a11ca6dbbca3460800000000000000
+      internalID: 7222308966842309124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_71
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 212
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2033f015660074e60800000000000000
+      internalID: 7946320506965144322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_72
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 212
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10a8b5d1373c5840800000000000000
+      internalID: 5214103155766763550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_73
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 212
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3a3e1511e88d680800000000000000
+      internalID: -8730071672618245149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_74
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 212
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a3abd8c70b022f0800000000000000
+      internalID: -999605068276024692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_75
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 212
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deed2521aa7730d60800000000000000
+      internalID: 7855253747399843565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_76
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 212
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9fe31d177af5330800000000000000
+      internalID: 3701861526005545441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_77
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 212
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad26875ced6194960800000000000000
+      internalID: 7586620193333863130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_78
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 211
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2103110eef1f9ddc0800000000000000
+      internalID: -3613591149004902382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_79
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 211
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25bebd9cc0c168640800000000000000
+      internalID: 5081780070786001746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_80
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 212
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f367564af55dc1890800000000000000
+      internalID: -7485873873839884737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_81
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 212
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2df8f6f342fe9e80800000000000000
+      internalID: -8169826300283257556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_82
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 212
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d6a5ce396e3b2a0800000000000000
+      internalID: -6722776295734088380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_83
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 212
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3053e56ed6afb230800000000000000
+      internalID: 3656824896570478650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_84
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 212
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6cf2fa58cec10590800000000000000
+      internalID: -7709653727166923669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_85
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 211
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2e9fde98ef9d830800000000000000
+      internalID: 4096585204426728107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_86
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 212
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3264d0eea015b960800000000000000
+      internalID: 7617012688049431099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_87
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 212
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d74763b8ebad660800000000000000
+      internalID: 7411445641914907998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_88
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 212
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4ddc52cf67710f0800000000000000
+      internalID: -1146316754804419375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_89
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 212
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19df54af11e033890800000000000000
+      internalID: -7479619085756138095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_90
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 212
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b57ea3116d70cde0800000000000000
+      internalID: -1314913235296684618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_91
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 212
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d9077a68324499f0800000000000000
+      internalID: -462672051640530475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_92
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 212
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e731d6e6d9b97e640800000000000000
+      internalID: 5109223402739929982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_93
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 212
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07740ce8db471400800000000000000
+      internalID: 294787695660791565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_94
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 210
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87bb3cd10480991e0800000000000000
+      internalID: -2190710672268739720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_95
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 212
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fc678743b8635b0800000000000000
+      internalID: -5388966846626607324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_96
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 211
+        width: 4
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c666791fbd19352c0800000000000000
+      internalID: -4444048033447451028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_97
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 210
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 685e2d5d3b5bc6440800000000000000
+      internalID: 4930515476054992262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_98
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 210
+        width: 4
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3702192309f05100800000000000000
+      internalID: 94849384144045886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_99
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 213
+        width: 5
+        height: 3
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5706e07e995bbfb4b9e8f87222383fb7
+      internalID: 73627285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_100
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 212
+        width: 5
+        height: 1
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03951c847fe4f43418dff4e7fccf3df8
+      internalID: -230890019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_101
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 226
+        width: 3
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9f36070f5d71fd4b887733c5e9feb77
+      internalID: -280142711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_102
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 210
+        width: 4
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffb634ecf9e797f4cb0bd7b44f8562b4
+      internalID: 471570612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_103
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 210
+        width: 4
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43ce888099cdd554d834745e8bca84d1
+      internalID: -1546910532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_104
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 210
+        width: 3
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9124963f104398a40822c9c3ee82d2bd
+      internalID: -679946230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_105
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 210
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4824c8a235e01247b3aa7ec0bc7b32c
+      internalID: 428996390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_106
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 212
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17941d6bdafe8ce438a47630a8c9342e
+      internalID: -1294727235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_107
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 210
+        width: 2
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9b4fb5efe731e149b531f5c46ba4374
+      internalID: -747178600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_108
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 212
+        width: 2
+        height: 2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b09021b2fcc2ce5408aab60d76a340db
+      internalID: 1814194727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_109
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 212
+        width: 2
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 588d9ed2373b08549b55ceb874add313
+      internalID: -2043648944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_110
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 212
+        width: 2
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1b481a0b89624a46a10eed7fbaaee5c
+      internalID: 1903234757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_111
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 210
+        width: 2
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22255f8abf9bf104e9a7d10aa95d6e63
+      internalID: -989760467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_112
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 212
+        width: 2
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b147eb29e6efb6a4782a30b4c734976b
+      internalID: 111120846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: X8Bossfont_0_113
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 212
+        width: 2
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d99f8ebb6e3dae94897e08860359d61d
+      internalID: -183411137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      X8Bossfont_0_0: -617363614398751292
+      X8Bossfont_0_1: -1448774882420803851
+      X8Bossfont_0_10: -8337451111403954300
+      X8Bossfont_0_100: -230890019
+      X8Bossfont_0_101: -280142711
+      X8Bossfont_0_102: 471570612
+      X8Bossfont_0_103: -1546910532
+      X8Bossfont_0_104: -679946230
+      X8Bossfont_0_105: 428996390
+      X8Bossfont_0_106: -1294727235
+      X8Bossfont_0_107: -747178600
+      X8Bossfont_0_108: 1814194727
+      X8Bossfont_0_109: -2043648944
+      X8Bossfont_0_11: -1313093070889784714
+      X8Bossfont_0_110: 1903234757
+      X8Bossfont_0_111: -989760467
+      X8Bossfont_0_112: 111120846
+      X8Bossfont_0_113: -183411137
+      X8Bossfont_0_12: -6996840475732640176
+      X8Bossfont_0_13: 6829851588146121231
+      X8Bossfont_0_14: 5743522656357463012
+      X8Bossfont_0_15: 6671484476221185437
+      X8Bossfont_0_16: 4862845695981695660
+      X8Bossfont_0_17: -7035942037814830743
+      X8Bossfont_0_18: 5332376542078053602
+      X8Bossfont_0_19: -6934819173701075503
+      X8Bossfont_0_2: 7077852683819490878
+      X8Bossfont_0_20: 335689622829415469
+      X8Bossfont_0_21: 2463056464378599075
+      X8Bossfont_0_22: 5678160919397760361
+      X8Bossfont_0_23: -5113486129143744901
+      X8Bossfont_0_24: -5071349132404532494
+      X8Bossfont_0_25: -6383654706467396196
+      X8Bossfont_0_26: 2293005558903896343
+      X8Bossfont_0_27: -7203091769741188140
+      X8Bossfont_0_28: 4171891351883767595
+      X8Bossfont_0_29: 7567570403059841517
+      X8Bossfont_0_3: 6684341333855939540
+      X8Bossfont_0_30: 2244015241750284483
+      X8Bossfont_0_31: -1486656928255993251
+      X8Bossfont_0_32: 3067996330309357671
+      X8Bossfont_0_33: 8124224039203974759
+      X8Bossfont_0_34: -1072850508198010644
+      X8Bossfont_0_35: 2460184357866362954
+      X8Bossfont_0_36: 5370371079159041948
+      X8Bossfont_0_37: -6905560470972321236
+      X8Bossfont_0_38: -7859658926819865705
+      X8Bossfont_0_39: 3398111005883949054
+      X8Bossfont_0_4: -4260378675945034231
+      X8Bossfont_0_40: 5695079214120748766
+      X8Bossfont_0_41: -9179321473294126443
+      X8Bossfont_0_42: 5328136436944175619
+      X8Bossfont_0_43: 704627903754994219
+      X8Bossfont_0_44: -488137554022792636
+      X8Bossfont_0_45: -1667335053200342879
+      X8Bossfont_0_46: 769628274711919976
+      X8Bossfont_0_47: -1956039339299880561
+      X8Bossfont_0_48: -5561737434373646970
+      X8Bossfont_0_49: 6474288449988903916
+      X8Bossfont_0_5: -6040652546057061919
+      X8Bossfont_0_50: -8189085456966588984
+      X8Bossfont_0_51: -802187710611110327
+      X8Bossfont_0_52: 6709716164600388046
+      X8Bossfont_0_53: -2453881476005089871
+      X8Bossfont_0_54: -6676048269574701227
+      X8Bossfont_0_55: -1870212963338281862
+      X8Bossfont_0_56: 7972740751273597876
+      X8Bossfont_0_57: 8622621106514400981
+      X8Bossfont_0_58: -4221847124766060667
+      X8Bossfont_0_59: -8040173617909302506
+      X8Bossfont_0_6: 2445171200412463783
+      X8Bossfont_0_60: 638207625276861058
+      X8Bossfont_0_61: 2581573306777948829
+      X8Bossfont_0_62: 1512839005794321492
+      X8Bossfont_0_63: -8534253679056515286
+      X8Bossfont_0_64: 4041319677382401937
+      X8Bossfont_0_65: -931882713628706317
+      X8Bossfont_0_66: 5118464082279476138
+      X8Bossfont_0_67: 2190991493824782334
+      X8Bossfont_0_68: -5512412105740109946
+      X8Bossfont_0_69: -6252947862979935034
+      X8Bossfont_0_7: 3795162556992099477
+      X8Bossfont_0_70: 7222308966842309124
+      X8Bossfont_0_71: 7946320506965144322
+      X8Bossfont_0_72: 5214103155766763550
+      X8Bossfont_0_73: -8730071672618245149
+      X8Bossfont_0_74: -999605068276024692
+      X8Bossfont_0_75: 7855253747399843565
+      X8Bossfont_0_76: 3701861526005545441
+      X8Bossfont_0_77: 7586620193333863130
+      X8Bossfont_0_78: -3613591149004902382
+      X8Bossfont_0_79: 5081780070786001746
+      X8Bossfont_0_8: 5853121266905776542
+      X8Bossfont_0_80: -7485873873839884737
+      X8Bossfont_0_81: -8169826300283257556
+      X8Bossfont_0_82: -6722776295734088380
+      X8Bossfont_0_83: 3656824896570478650
+      X8Bossfont_0_84: -7709653727166923669
+      X8Bossfont_0_85: 4096585204426728107
+      X8Bossfont_0_86: 7617012688049431099
+      X8Bossfont_0_87: 7411445641914907998
+      X8Bossfont_0_88: -1146316754804419375
+      X8Bossfont_0_89: -7479619085756138095
+      X8Bossfont_0_9: -3239827122664505050
+      X8Bossfont_0_90: -1314913235296684618
+      X8Bossfont_0_91: -462672051640530475
+      X8Bossfont_0_92: 5109223402739929982
+      X8Bossfont_0_93: 294787695660791565
+      X8Bossfont_0_94: -2190710672268739720
+      X8Bossfont_0_95: -5388966846626607324
+      X8Bossfont_0_96: -4444048033447451028
+      X8Bossfont_0_97: 4930515476054992262
+      X8Bossfont_0_98: 94849384144045886
+      X8Bossfont_0_99: 73627285
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

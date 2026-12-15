@@ -10,7 +10,7 @@ public class BossWeapon
 {
     public X8WeaponData data;
     public bool active;                  // desbloqueada?
-    public float currentAmmo = 28f;
+    public float currentAmmo = 28f/*0*/;
     public float maxAmmo = 28f;
 
     [NonSerialized] public float cooldownUntil;

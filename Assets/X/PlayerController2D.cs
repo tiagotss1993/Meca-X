@@ -766,7 +766,9 @@ public class PlayerController2D : MonoBehaviour, IDamageable
     {
         if (TryClimb()) return true;
         if (DashBuffered && airDashCount > 0 && !IsGrounded && !FacingWallWith(moveX != 0 ? moveX : Facing))
-        { ChangeState(State.AirDash); return true; }
+        { 
+            ChangeState(State.AirDash); return true; 
+        }
         return false;
     }
 
