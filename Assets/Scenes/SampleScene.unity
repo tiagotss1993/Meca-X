@@ -11662,26 +11662,26 @@ MonoBehaviour:
   player: {fileID: 1919807818}
   cam: {fileID: 519420031}
   pixelsPerUnit: 16
-  barX: {fileID: 2800000, guid: b1d23483d4b185747b914bb9f231f57a, type: 3}
-  barBike: {fileID: 2800000, guid: f16385d6fc92bcf4695ba5281e1d4ab9, type: 3}
-  barRideArmor: {fileID: 2800000, guid: a644369f207a3444d9368709d8968fbb, type: 3}
-  barWeapon: {fileID: 2800000, guid: a65afc18b106b904194755933678c41e, type: 3}
+  barX: {fileID: 21300000, guid: b1d23483d4b185747b914bb9f231f57a, type: 3}
+  barBike: {fileID: 21300000, guid: f16385d6fc92bcf4695ba5281e1d4ab9, type: 3}
+  barRideArmor: {fileID: 21300000, guid: a644369f207a3444d9368709d8968fbb, type: 3}
+  barWeapon: {fileID: 21300000, guid: a65afc18b106b904194755933678c41e, type: 3}
   hpFill: {fileID: 2800000, guid: 9f98e8b958e126e478d9f0505d92bc28, type: 3}
-  barBoss: {fileID: 2800000, guid: 15e99ea4c33286e44b98c6c230741ea0, type: 3}
-  barLumine: {fileID: 2800000, guid: bc5217695fa61e64a913581e7c07f290, type: 3}
-  barMystery: {fileID: 2800000, guid: 95e6b1759d0d0904994f69c8b2292ed7, type: 3}
-  barSecret: {fileID: 2800000, guid: 315c315f840efd94cad2e7e41f3e452a, type: 3}
-  barSecret2: {fileID: 2800000, guid: 7b2d29a37d402c342a5d0e634813db61, type: 3}
-  barSigma: {fileID: 2800000, guid: 06537feccb155664f80f42ea80bcd2d8, type: 3}
+  barBoss: {fileID: 21300000, guid: 15e99ea4c33286e44b98c6c230741ea0, type: 3}
+  barLumine: {fileID: 21300000, guid: bc5217695fa61e64a913581e7c07f290, type: 3}
+  barMystery: {fileID: 21300000, guid: 95e6b1759d0d0904994f69c8b2292ed7, type: 3}
+  barSecret: {fileID: 21300000, guid: 315c315f840efd94cad2e7e41f3e452a, type: 3}
+  barSecret2: {fileID: 21300000, guid: 7b2d29a37d402c342a5d0e634813db61, type: 3}
+  barSigma: {fileID: 21300000, guid: 06537feccb155664f80f42ea80bcd2d8, type: 3}
   specialBar: {fileID: 2800000, guid: 879caa2eb9ee6404c880cab0c25d754a, type: 3}
   specialFillHermes: {fileID: 2800000, guid: 283dabfd0925f004f89c00c04e928a56, type: 3}
   specialFillIcarus: {fileID: 2800000, guid: 939565be44896b84899a8d14a0eccfed, type: 3}
   specialBlink: {fileID: 2800000, guid: 4394c5db31170ae48900975d4abf4adf, type: 3}
   bossFillClip: {fileID: 8300000, guid: 857bfae4f9a95664a8eabdde0d6160fc, type: 3}
   bossFillVolume: 0.126
-  introSheet: {fileID: 0}
+  introSheet: {fileID: 2800000, guid: d22b4502dce4a924dac04dc60c7caf29, type: 3}
   alertClip: {fileID: 8300000, guid: 10abda52a49ea5c4499f3639108895eb, type: 3}
-  showDebug: 0
+  showDebug: 1
   versionText: X8FC Unity port
   font: {fileID: 0}
 --- !u!114 &1454732013
@@ -11714,9 +11714,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
   m_UiScaleMode: 1
-  m_ReferencePixelsPerUnit: 14
+  m_ReferencePixelsPerUnit: 16
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 512, y: 448}
+  m_ReferenceResolution: {x: 256, y: 224}
   m_ScreenMatchMode: 1
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3

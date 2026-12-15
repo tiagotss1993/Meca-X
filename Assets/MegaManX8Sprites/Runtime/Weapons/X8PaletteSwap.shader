@@ -1,5 +1,4 @@
-
-Shader "X8/PaletteSwap"
+Shader "X8/PaletteSwapURP"
 {
     Properties
     {
@@ -8,35 +7,32 @@ Shader "X8/PaletteSwap"
 
         _Flash ("Flash", Range(0,1)) = 0
         _Charge ("Charge", Range(0,1)) = 0
-        [Gamma] _ChargeColor ("Charge Color", Color) = (1,1,1,1)
+        _ChargeColor ("Color", Color) = (1,1,1,1)
         _Alert ("Alert", Float) = 0
         _Alpha ("Alpha", Range(0,1)) = 1
         _Tolerance ("Tolerance", Float) = 0.01
 
-        // Cores originais
-        [Gamma] _Main1 ("MainColor1", Color) = (0,0.501961,0.972549,1)
-        [Gamma] _Main2 ("MainColor2", Color) = (0,0.25098,0.941176,1)
-        [Gamma] _Main3 ("MainColor3", Color) = (0.12549,0.188235,0.501961,1)
-        [Gamma] _Main4 ("MainColor4", Color) = (0.470588,0.847059,0.941176,1)
-        [Gamma] _Main5 ("MainColor5", Color) = (0.313726,0.627451,0.941176,1)
-        [Gamma] _Main6 ("MainColor6", Color) = (0.0941176,0.345098,0.690196,1)
+        _Main1 ("MainColor1", Color) = (0,0.501961,0.972549,1)
+        _Main2 ("MainColor2", Color) = (0,0.25098,0.941176,1)
+        _Main3 ("MainColor3", Color) = (0.12549,0.188235,0.501961,1)
+        _Main4 ("MainColor4", Color) = (0.470588,0.847059,0.941176,1)
+        _Main5 ("MainColor5", Color) = (0.313726,0.627451,0.941176,1)
+        _Main6 ("MainColor6", Color) = (0.0941176,0.345098,0.690196,1)
 
-        // Cores de destino
-        [Gamma] _R1 ("R_MainColor1", Color) = (0,0.501961,0.972549,1)
-        [Gamma] _R2 ("R_MainColor2", Color) = (0,0.25098,0.941176,1)
-        [Gamma] _R3 ("R_MainColor3", Color) = (0.12549,0.188235,0.501961,1)
-        [Gamma] _R4 ("R_MainColor4", Color) = (0.470588,0.847059,0.941176,1)
-        [Gamma] _R5 ("R_MainColor5", Color) = (0.313726,0.627451,0.941176,1)
-        [Gamma] _R6 ("R_MainColor6", Color) = (0.0941176,0.345098,0.690196,1)
+        _R1 ("R_MainColor1", Color) = (0,0.501961,0.972549,1)
+        _R2 ("R_MainColor2", Color) = (0,0.25098,0.941176,1)
+        _R3 ("R_MainColor3", Color) = (0.12549,0.188235,0.501961,1)
+        _R4 ("R_MainColor4", Color) = (0.470588,0.847059,0.941176,1)
+        _R5 ("R_MainColor5", Color) = (0.313726,0.627451,0.941176,1)
+        _R6 ("R_MainColor6", Color) = (0.0941176,0.345098,0.690196,1)
 
-        // Cristais
-        [Gamma] _Crystal1 ("CrystalColor1", Color) = (0.909804,1,0.733333,1)
-        [Gamma] _Crystal2 ("CrystalColor2", Color) = (0.541176,0.854902,0.341176,1)
-        [Gamma] _Crystal3 ("CrystalColor3", Color) = (0.207843,0.619608,0.415686,1)
+        _Crystal1 ("CrystalColor1", Color) = (0.909804,1,0.733333,1)
+        _Crystal2 ("CrystalColor2", Color) = (0.541176,0.854902,0.341176,1)
+        _Crystal3 ("CrystalColor3", Color) = (0.207843,0.619608,0.415686,1)
 
-        [Gamma] _RCrystal1 ("R_CrystalColor1", Color) = (0.941176,0.941176,0.941176,1)
-        [Gamma] _RCrystal2 ("R_CrystalColor2", Color) = (0.941176,0.25098,0.0627451,1)
-        [Gamma] _RCrystal3 ("R_CrystalColor3", Color) = (0.447059,0.133333,0.215686,1)
+        _RCrystal1 ("R_CrystalColor1", Color) = (0.941176,0.941176,0.941176,1)
+        _RCrystal2 ("R_CrystalColor2", Color) = (0.941176,0.25098,0.0627451,1)
+        _RCrystal3 ("R_CrystalColor3", Color) = (0.447059,0.133333,0.215686,1)
     }
 
     SubShader
@@ -47,7 +43,6 @@ Shader "X8/PaletteSwap"
             "Queue" = "Transparent"
             "RenderType" = "Transparent"
             "IgnoreProjector" = "True"
-            "PreviewType" = "Plane"
             "CanUseSpriteAtlas" = "True"
         }
 
@@ -57,10 +52,7 @@ Shader "X8/PaletteSwap"
 
         Pass
         {
-            Tags
-            {
-                "LightMode" = "Universal2D"
-            }
+            Tags { "LightMode" = "Universal2D" }
 
             HLSLPROGRAM
 
@@ -75,10 +67,10 @@ Shader "X8/PaletteSwap"
             CBUFFER_START(UnityPerMaterial)
 
                 float4 _Color;
+                float4 _ChargeColor;
 
                 float _Flash;
                 float _Charge;
-                float4 _ChargeColor;
                 float _Alert;
                 float _Alpha;
                 float _Tolerance;
@@ -109,16 +101,17 @@ Shader "X8/PaletteSwap"
             };
 
             // Gamma / Linear conversion
+
             float3 ToGamma(float3 c)
             {
                 #if defined(UNITY_COLORSPACE_GAMMA)
                     return c;
                 #else
-                    return lerp(
-                        c * 12.92,
-                        1.055 * pow(max(c, 0.0), 1.0 / 2.4) - 0.055,
-                        step(0.0031308, c)
-                    );
+                    float3 low = c * 12.92;
+                    float3 high =
+                        1.055 * pow(max(c, 0.0), 1.0 / 2.4) - 0.055;
+
+                    return lerp(high, low, step(c, 0.0031308));
                 #endif
             }
 
@@ -127,38 +120,66 @@ Shader "X8/PaletteSwap"
                 #if defined(UNITY_COLORSPACE_GAMMA)
                     return c;
                 #else
-                    return lerp(
-                        c / 12.92,
-                        pow(max((c + 0.055) / 1.055, 0.0), 2.4),
-                        step(0.04045, c)
-                    );
+                    float3 low = c / 12.92;
+                    float3 high =
+                        pow(max((c + 0.055) / 1.055, 0.0), 2.4);
+
+                    return lerp(high, low, step(c, 0.04045));
                 #endif
+            }
+
+            // Godot roundEven()
+
+            float RoundEven(float x)
+            {
+                float f = floor(x);
+                float d = x - f;
+
+                if (d < 0.5) return f;
+                if (d > 0.5) return f + 1.0;
+
+                return (fmod(abs(f), 2.0) < 0.5)
+                    ? f
+                    : f + 1.0;
             }
 
             Varyings vert(Attributes v)
             {
                 Varyings o;
 
-                o.positionHCS = TransformObjectToHClip(v.positionOS.xyz);
+                o.positionHCS =
+                    TransformObjectToHClip(v.positionOS.xyz);
+
                 o.uv = v.uv;
                 o.color = v.color * _Color;
 
                 return o;
             }
 
-            // Substituição exata com tolerância por canal
-            float3 Replace(
-                float3 col,
+            // Godot replace()
+
+            bool Replace(
+                float3 color,
                 float3 key,
                 float3 replacement,
                 float tolerance,
-                out bool hit)
+                out float3 output)
             {
-                float3 d = abs(col - key);
+                float3 diff = color - key;
 
-                hit = max(d.x, max(d.y, d.z)) <= tolerance;
+                float m = max(
+                    max(abs(diff.r), abs(diff.g)),
+                    abs(diff.b)
+                );
 
-                return hit ? replacement : col;
+                if (m <= tolerance)
+                {
+                    output = replacement;
+                    return true;
+                }
+
+                output = color;
+                return false;
             }
 
             float4 frag(Varyings i) : SV_Target
@@ -169,144 +190,170 @@ Shader "X8/PaletteSwap"
                     i.uv
                 );
 
-                // Textura e propriedades comparadas em sRGB
-                float3 col = ToGamma(tex.rgb);
-
-                float tol = _Tolerance;
                 float T = _Time.y;
+                float tol = _Tolerance;
 
-                // Alerta dos cristais
-                float alertMul = _Alert <= 0.0
+                // Texture em espaço Gamma para comparação.
+                float3 currentColor = ToGamma(tex.rgb);
+
+                float3 finalColor = currentColor;
+                float3 result;
+
+                // ALERTA DOS CRISTAIS
+
+                float alertMul = 1.0;
+
+                if (_Alert > 0.0)
+                {
+                    alertMul =
+                        (cos(T * 8.5) + 1.4) *
+                        (_Alert * 1.5);
+                }
+
+                // CRISTAIS: prioridade sobre cores principais
+
+                if (Replace(
+                    currentColor,
+                    ToGamma(_Crystal1.rgb),
+                    ToGamma(_RCrystal1.rgb) * alertMul,
+                    tol,
+                    result))
+                {
+                    finalColor = result;
+                }
+                else if (Replace(
+                    currentColor,
+                    ToGamma(_Crystal2.rgb),
+                    ToGamma(_RCrystal2.rgb) * alertMul,
+                    tol,
+                    result))
+                {
+                    finalColor = result;
+                }
+                else if (Replace(
+                    currentColor,
+                    ToGamma(_Crystal3.rgb),
+                    ToGamma(_RCrystal3.rgb) * alertMul,
+                    tol,
+                    result))
+                {
+                    finalColor = result;
+                }
+
+                // PALETA PRINCIPAL
+
+                else if (Replace(
+                    currentColor, ToGamma(_Main1.rgb),
+                    ToGamma(_R1.rgb), tol, result))
+                {
+                    finalColor = result;
+                }
+                else if (Replace(
+                    currentColor, ToGamma(_Main2.rgb),
+                    ToGamma(_R2.rgb), tol, result))
+                {
+                    finalColor = result;
+                }
+                else if (Replace(
+                    currentColor, ToGamma(_Main3.rgb),
+                    ToGamma(_R3.rgb), tol, result))
+                {
+                    finalColor = result;
+                }
+                else if (Replace(
+                    currentColor, ToGamma(_Main4.rgb),
+                    ToGamma(_R4.rgb), tol, result))
+                {
+                    finalColor = result;
+                }
+                else if (Replace(
+                    currentColor, ToGamma(_Main5.rgb),
+                    ToGamma(_R5.rgb), tol, result))
+                {
+                    finalColor = result;
+                }
+                else if (Replace(
+                    currentColor, ToGamma(_Main6.rgb),
+                    ToGamma(_R6.rgb), tol, result))
+                {
+                    finalColor = result;
+                }
+
+                // CARGA
+                // roundEven(abs(cos(TIME * 42) - 0.3))
+
+                // original Godot: roundEven(abs(cos(TIME*42)) - 0.3)
+                float chargeSignal =
+                    RoundEven(abs(cos(T * 42.0)) - 0.3);
+
+                float chargeValue = chargeSignal * _Charge;
+
+                float brightness = dot(
+                    finalColor,
+                    float3(0.333333, 0.333333, 0.333333)
+                );
+
+                float mask = brightness <= 0.3 + 0.00001
                     ? 1.0
-                    : (cos(T * 8.5) + 1.4) * (_Alert * 1.5);
+                    : 0.0;
 
-                bool h;
-                bool done = false;
+                float3 chargeColor = ToGamma(_ChargeColor.rgb);
 
-                // Converte as cores de origem e destino
-                // para o mesmo espaço Gamma.
+                float3 chargedColor = max(
+                    min(chargeColor, mask.xxx),
+                    finalColor
+                );
 
-                if (!done)
+                // original (If:37): |charge-0.5|<1e-5 -> preto; <0.5 -> normal; senão -> carregado
+                if (abs(chargeValue - 0.5) < 0.00001)
                 {
-                    float3 r = Replace(
-                        col,
-                        ToGamma(_Crystal1.rgb),
-                        ToGamma(_RCrystal1.rgb) * alertMul,
-                        tol,
-                        h
+                    finalColor = 0;
+                }
+                else if (chargeValue > 0.5)
+                {
+                    finalColor = chargedColor;
+                }
+
+                // ALPHA / INVENCIBILIDADE
+
+                float alpha = tex.a;
+
+                if (abs(_Alpha - 1.0) < 0.00001)
+                {
+                    alpha = tex.a;
+                }
+                else if (_Alpha < 1.0)
+                {
+                    float blink = RoundEven(
+                        (cos(T * 120.0) + 1.0) / 2.0
                     );
 
-                    if (h) { col = r; done = true; }
+                    alpha *= blink;
                 }
 
-                if (!done)
+                // FLASH
+
+                if (abs(_Flash - 0.5) < 0.00001)
                 {
-                    float3 r = Replace(
-                        col,
-                        ToGamma(_Crystal2.rgb),
-                        ToGamma(_RCrystal2.rgb) * alertMul,
-                        tol,
-                        h
-                    );
-
-                    if (h) { col = r; done = true; }
+                    finalColor = 0;
+                    alpha = 0;
                 }
-
-                if (!done)
+                else if (_Flash > 0.5)
                 {
-                    float3 r = Replace(
-                        col,
-                        ToGamma(_Crystal3.rgb),
-                        ToGamma(_RCrystal3.rgb) * alertMul,
-                        tol,
-                        h
-                    );
-
-                    if (h) { col = r; done = true; }
+                    finalColor = _Flash.xxx;
+                    alpha = tex.a;
                 }
 
-                if (!done)
-                {
-                    float3 r = Replace(col, ToGamma(_Main1.rgb), ToGamma(_R1.rgb), tol, h);
-                    if (h) { col = r; done = true; }
-                }
+                // SAÍDA
 
-                if (!done)
-                {
-                    float3 r = Replace(col, ToGamma(_Main2.rgb), ToGamma(_R2.rgb), tol, h);
-                    if (h) { col = r; done = true; }
-                }
+                float3 outputColor = ToLinear(
+                    saturate(finalColor)
+                );
 
-                if (!done)
-                {
-                    float3 r = Replace(col, ToGamma(_Main3.rgb), ToGamma(_R3.rgb), tol, h);
-                    if (h) { col = r; done = true; }
-                }
+                outputColor *= i.color.rgb;
+                alpha *= i.color.a;
 
-                if (!done)
-                {
-                    float3 r = Replace(col, ToGamma(_Main4.rgb), ToGamma(_R4.rgb), tol, h);
-                    if (h) { col = r; done = true; }
-                }
-
-                if (!done)
-                {
-                    float3 r = Replace(col, ToGamma(_Main5.rgb), ToGamma(_R5.rgb), tol, h);
-                    if (h) { col = r; done = true; }
-                }
-
-                if (!done)
-                {
-                    float3 r = Replace(col, ToGamma(_Main6.rgb), ToGamma(_R6.rgb), tol, h);
-                    if (h) { col = r; done = true; }
-                }
-
-                // Pulso de carga
-                float chargePulse =
-                    step(0.8, abs(cos(T * 42.0))) * _Charge;
-
-                if (chargePulse >= 0.5)
-                {
-                    float mask =
-                        dot(col, float3(1,1,1) / 3.0) < 0.3
-                        ? 1.0 : 0.0;
-
-                    float3 chargeColor = ToGamma(_ChargeColor.rgb);
-
-                    col = max(
-                        min(chargeColor, mask.xxx),
-                        col
-                    );
-                }
-
-                // Invencibilidade
-                float a = tex.a;
-
-                if (_Alpha < 1.0)
-                {
-                    a = tex.a *
-                        floor((cos(T * 120.0) + 1.0) * 0.5 + 0.5);
-                }
-
-                // Flash
-                if (_Flash > 0.55)
-                {
-                    col = _Flash.xxx;
-                    a = tex.a;
-                }
-                else if (_Flash > 0.45)
-                {
-                    col = 0;
-                    a = 0;
-                }
-
-                // Resultado
-                float3 outRgb = ToLinear(saturate(col));
-
-                outRgb *= i.color.rgb;
-                a *= i.color.a;
-
-                return float4(outRgb * a, a);
+                return float4(outputColor * alpha, alpha);
             }
 
             ENDHLSL

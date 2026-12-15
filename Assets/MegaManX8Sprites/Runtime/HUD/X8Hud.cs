@@ -24,14 +24,14 @@ public class X8Hud : MonoBehaviour
     public Func<float> rideHealth;                      // vida da montaria (0 = sem montaria). Bike: max 32, ride armor: max 32
 
     [Header("Texturas (pasta HUD/)")]
-    public Texture2D barX;                              // X_bar.png
-    public Texture2D barBike;                           // R_bar.png   (Ride Bar)
-    public Texture2D barRideArmor;                      // R2_bar.png
-    public Texture2D barWeapon;                         // Weapon_bar.png
+    public Sprite barX;                              // X_bar.png
+    public Sprite barBike;                           // R_bar.png   (Ride Bar)
+    public Sprite barRideArmor;                      // R2_bar.png
+    public Sprite barWeapon;                         // Weapon_bar.png
     public Texture2D hpFill;                            // hp_fill.png (6x63)
     [Header("Variações da barra do chefe")]
-    public Texture2D barBoss;                           // Boss_bar.png
-    public Texture2D barLumine, barMystery, barSecret, barSecret2, barSigma;
+    public Sprite barBoss;                           // Boss_bar.png
+    public Sprite barLumine, barMystery, barSecret, barSecret2, barSigma;
     [Header("Barra especial (pasta Textures/)")]
     public Texture2D specialBar, specialFillHermes, specialFillIcarus, specialBlink;
 
@@ -201,7 +201,7 @@ public class X8Hud : MonoBehaviour
 
         // ---------------- X Bar (8,56) 14x52 ; cresce para cima com a vida máxima
         playerBar = TL(root, "X Bar", 8, 56, 14, 52);
-        playerFrame = Img(playerBar, MakeSprite(barX, BarBorder), Image.Type.Sliced);
+        playerFrame = Img(playerBar, barX/*MakeSprite(barX, BarBorder)*/, Image.Type.Sliced);
         playerFrame.material = flashMat;
         playerGroup = playerBar.gameObject.AddComponent<CanvasGroup>();
 
@@ -212,7 +212,7 @@ public class X8Hud : MonoBehaviour
 
         // WeaponBar (filho do X Bar): left 15, 76 de altura, 14 de largura
         weaponBar = BL(playerBar, "WeaponBar", 15, 0, 14, 76);
-        weaponFrame = Img(weaponBar, MakeSprite(barWeapon, BarBorder), Image.Type.Sliced);
+        weaponFrame = Img(weaponBar, barWeapon/*MakeSprite(barWeapon, BarBorder)*/, Image.Type.Sliced);
         weaponFill = Fill(BL(weaponBar, "ammo", 4, 17, 6, 63), MakeSprite(hpFill, Vector4.zero));
         weaponIcon = Img(BL(playerBar, "WeaponIcon", 17, 4, 10, 10), null);   // ícone 10x10 acima da base
         weaponBar.gameObject.SetActive(false);
@@ -231,19 +231,19 @@ public class X8Hud : MonoBehaviour
 
         // ---------------- Ride Bar (bike) e RideArmor Bar: começam fora da tela (x = -14)
         rideBar = TL(root, "Ride Bar", -14, 56, 14, 52);
-        Img(rideBar, MakeSprite(barBike, BarBorder), Image.Type.Sliced);
+        Img(rideBar, barBike/*MakeSprite(barBike, BarBorder)*/, Image.Type.Sliced);
         rideFill = Fill(BL(rideBar, "hp", 4, 17, 6, 63), MakeSprite(hpFill, Vector4.zero));
         rideGroup = rideBar.gameObject.AddComponent<CanvasGroup>();
 
         rideArmorBar = TL(root, "RideArmor Bar", -14, 24, 14, 84);
-        Img(rideArmorBar, MakeSprite(barRideArmor, BarBorder), Image.Type.Sliced);
+        Img(rideArmorBar, barRideArmor/*MakeSprite(barRideArmor, BarBorder)*/, Image.Type.Sliced);
         rideArmorFill = Fill(BL(rideArmorBar, "hp", 4, 17, 6, 63), MakeSprite(hpFill, Vector4.zero));
         rideArmorGroup = rideArmorBar.gameObject.AddComponent<CanvasGroup>();
         rideArmorBar.gameObject.SetActive(false);
 
         // ---------------- Boss Bar (377,24) 14x84
         bossBar = TL(root, "Boss Bar", 377, 24, 14, 84);
-        bossFrame = Img(bossBar, MakeSprite(barBoss, BarBorder), Image.Type.Sliced);
+        bossFrame = Img(bossBar, barBoss/*MakeSprite(barBoss, BarBorder)*/, Image.Type.Sliced);
         bossFrame.material = bossFlashMat;
         var bossFillRt = TL(bossBar, "hp", 4, 4, 6, 63);
         bossFill = Fill(bossFillRt, MakeSprite(hpFill, Vector4.zero));
@@ -448,7 +448,7 @@ public class X8Hud : MonoBehaviour
 
     public void SetBossBarStyle(BossBarStyle style)
     {
-        Texture2D t;
+        Sprite t;
         switch (style)
         {
             case BossBarStyle.Lumine: t = barLumine; break;
@@ -458,7 +458,7 @@ public class X8Hud : MonoBehaviour
             case BossBarStyle.Sigma: t = barSigma; break;
             default: t = barBoss; break;
         }
-        if (t != null) bossFrame.sprite = MakeSprite(t, BarBorder);
+        if (t != null) bossFrame.sprite = t/*MakeSprite(t, BarBorder)*/;
     }
 
     // ---------------------------------------------------------------- Fader das barras (BarFader.gd / BossBar.gd)
