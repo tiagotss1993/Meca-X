@@ -130,6 +130,13 @@ public class X8PaletteRecolor : MonoBehaviour
         }
     }
 
+    /// <summary>Armor.change_colors: cores da família (Hermes/Icarus) = R_MainColor4..6 da armadura.</summary>
+    public void SetArmorFamilyColors(Color[] c)
+    {
+        if (!armorMat || c == null || c.Length < 3) return;
+        for (int i = 0; i < 3; i++) armorMat.SetColor(RIds[3 + i], c[i]);
+    }
+
     /// <summary>Volta para as cores originais do X (Buster).</summary>
     public void ResetPalette() => SetPalette(bodySource, false);
 

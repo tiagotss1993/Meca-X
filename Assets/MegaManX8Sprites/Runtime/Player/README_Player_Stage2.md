@@ -19,3 +19,19 @@ Todos os números abaixo vêm do `Player.tscn` (que sobrescreve os defaults dos 
 - **Death (`PlayerDeath.cs`):** 0.5 s de pausa, sprite some, explosão (se morreu fora da câmera, é puxado para dentro e não explode), clarão após 1.5 s, `PlayerEvents.DeathFinished` aos 5 s.
 - **Recolor:** flash ao levar dano; o piscar de invencibilidade só começa depois do knockback; cor da carga = cor da arma (nível 3 = `superChargeColor`).
 - **Forced.gd:** já coberto por `ForceMovement/StopForcedMovement` + `CutsceneDeactivate`.
+
+## Parte 2: módulos de combate (`Runtime/Player/Combat/`)
+| Arquivo | Godot | Notas |
+|---|---|---|
+| `X8LifeSteal.cs` | `LifeSteal.gd` | desativado por padrão; Hermes body liga. Cura 1 por acerto (mín. 0,33 s), decai -1 após 1,5 s e depois a cada 0,65 s. Fontes: `PlayerEvents.HitEnemy/EnemyKill/XDrive/CollectedHealth` e `X8Subtanks.HealthRestored`. HUD: `X8HudEvents.RaiseHealableAmount`. |
+| `X8JumpDamage.cs` | `JumpDamage.gd` + `IcarusHeadArea.gd` | desativado por padrão; Icarus head liga. Escudo ao pular: 5 de dano, uma vez por inimigo (`IDamageable`). Cápsula 80x84 px (do .tscn, posição não confirmada). |
+| `PlayerCrushCheck.cs` | `CrushCheck.gd` | 2 raios opostos acertando o cenário = `Kill()`. Raios 15 px vertical, 7 px horizontal a 8 px acima da origem. Defina `mask` com a camada do cenário. |
+| `PlayerHurtboxRelay.cs` | `Enemy Collision Detector.gd` | filho do player com Collider2D; repassa `TakeDamage`; desliga ao morrer. |
+| `X8PlayerArmor.cs` | `Player.gd equip_*_parts`, `is_full_armor`, `Armor.gd` (lógica) | Hermes/Icarus: cabeça, corpo, braços, pernas (valores na descrição da classe). `Equip("hermes_legs")`. |
+
+Mudanças no `PlayerController2D`: `VerticalSpeed/HorizontalSpeed`, `dashInvulnerability`, `SetAirLimits()`, `Damaged` agora passa o valor de `reduced_health` (inclui a "última chance").
+
+### Não portado nesta etapa (fica para as etapas seguintes)
+- `Armor.gd` visual: sincronizar as animações das peças por camada (head/body/arms/cannon/legs_armor), `turn_yellow_over_time`, `ArmorPart.gd`. Precisa dos sprites de armadura por camada.
+- `Ride.gd` e Ride Armor: etapa 5 (Props/RideArmor, 29 scripts).
+- `AltFire.gd`, `WeaponStasis.gd`, `Talk.gd`, `trail.gd` (afterimage), `MovementRecorder.gd`, `CheatEngine.gd`, `NewStateMachine/*` (usada por inimigos/chefes): vão junto com armas, inimigos e chefes.
