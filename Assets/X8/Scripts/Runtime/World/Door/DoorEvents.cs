@@ -33,6 +33,8 @@ public static class GamePause
 
     public static void Pause(string source) { if (sources.Add(source)) Changed?.Invoke(IsPaused); }
     public static void Unpause(string source) { if (sources.Remove(source)) Changed?.Invoke(IsPaused); }
+    /// <summary>force_unpause do GameManager: limpa todas as fontes.</summary>
+    public static void ForceUnpause() { if (sources.Count > 0) { sources.Clear(); Changed?.Invoke(false); } }
 }
 
 /// <summary>Implemente em moto/ride chaser que pode arrebentar a porta (velocidade horizontal > 325 px/s).</summary>

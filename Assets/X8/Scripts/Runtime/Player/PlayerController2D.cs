@@ -208,16 +208,16 @@ public class PlayerController2D : MonoBehaviour, IDamageable
             return;
         }
         prevMoveX = moveX;
-        float ax = Input.GetAxisRaw(horizontalAxis);
+        float ax = X8Input.GetAxisRaw(horizontalAxis);
         moveX = ax > 0.3f ? 1 : ax < -0.3f ? -1 : 0;
-        moveY = Input.GetAxisRaw(verticalAxis);
+        moveY = X8Input.GetAxisRaw(verticalAxis);
 
-        if (Input.GetButtonDown(jumpButton)) jumpPressedAt = Time.time;
-        if (Input.GetButtonDown(dashButton)) { dashPressedAt = Time.time; lastDashPress = Time.time; }
-        if (Input.GetButtonDown(fireButton)) fireDown = true;
-        jumpHeld = Input.GetButton(jumpButton);
-        dashHeld = Input.GetButton(dashButton);
-        fireHeld = Input.GetButton(fireButton);
+        if (X8Input.GetButtonDown(jumpButton)) jumpPressedAt = Time.time;
+        if (X8Input.GetButtonDown(dashButton)) { dashPressedAt = Time.time; lastDashPress = Time.time; }
+        if (X8Input.GetButtonDown(fireButton)) fireDown = true;
+        jumpHeld = X8Input.GetButton(jumpButton);
+        dashHeld = X8Input.GetButton(dashButton);
+        fireHeld = X8Input.GetButton(fireButton);
     }
 
     void FixedUpdate()
