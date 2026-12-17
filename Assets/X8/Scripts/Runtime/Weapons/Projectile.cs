@@ -18,11 +18,11 @@ public class Projectile : MonoBehaviour
 
     public event Action<Projectile> Destroyed;
 
-    Rigidbody2D rb;
-    int direction = 1;
-    float ppu = 16f;
+    protected Rigidbody2D rb;
+    protected int direction = 1;
+    protected float ppu = 16f;
 
-    void Awake()
+    protected virtual void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         if (rb == null) rb = gameObject.AddComponent<Rigidbody2D>();
@@ -31,7 +31,7 @@ public class Projectile : MonoBehaviour
         GetComponent<Collider2D>().isTrigger = true;
     }
 
-    public void Launch(int dir, float pixelsPerUnit)
+    public virtual void Launch(int dir, float pixelsPerUnit)
     {
         direction = dir >= 0 ? 1 : -1;
         ppu = pixelsPerUnit;
@@ -41,7 +41,7 @@ public class Projectile : MonoBehaviour
         Destroy(gameObject, lifetime);
     }
 
-    void FixedUpdate()
+    protected virtual void FixedUpdate()
     {
         Vector2 v = new Vector2(direction * speed / ppu, 0f);
 #if UNITY_6000_0_OR_NEWER
@@ -51,7 +51,7 @@ public class Projectile : MonoBehaviour
 #endif
     }
 
-    void OnTriggerEnter2D(Collider2D other)
+    protected virtual void OnTriggerEnter2D(Collider2D other)
     {
         if (((1 << other.gameObject.layer) & hitMask) == 0) return;
 
@@ -64,5 +64,5 @@ public class Projectile : MonoBehaviour
         if (destroyOnHit) Destroy(gameObject);
     }
 
-    void OnDestroy() => Destroyed?.Invoke(this);
+    protected virtual void OnDestroy() => Destroyed?.Invoke(this);
 }

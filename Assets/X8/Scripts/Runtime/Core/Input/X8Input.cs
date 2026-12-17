@@ -99,8 +99,28 @@ public class X8Input : MonoBehaviour
             case "move_up": return Input.GetAxisRaw("Vertical") > 0.3f;
             case "move_down": return Input.GetAxisRaw("Vertical") < -0.3f;
             case "alt_fire": return Input.GetButton("Fire2");
+            case "jump": return Input.GetButton("Jump");
+            case "dash": return GetButton("Fire3");
+            case "shot": return Input.GetButton("Fire1");
         }
         return false;
+    }
+
+    // ---- "just pressed/released" das ações lógicas (comparando com o quadro anterior) ----
+    static readonly Dictionary<string, bool> prevHeld = new Dictionary<string, bool>();
+    static readonly Dictionary<string, int> prevFrame = new Dictionary<string, int>();
+    static readonly Dictionary<string, bool> heldAtPrevFrame = new Dictionary<string, bool>();
+
+    /// <summary>Equivale a Input.is_action_just_pressed(action).</summary>
+    public static bool IsActionDown(string action) { bool now = IsActionHeld(action); return now && !PrevHeld(action); }
+    /// <summary>Equivale a Input.is_action_just_released(action).</summary>
+    public static bool IsActionUp(string action) { bool now = IsActionHeld(action); return !now && PrevHeld(action); }
+
+    static bool PrevHeld(string action) => heldAtPrevFrame.TryGetValue(action, out var v) && v;
+
+    void LateUpdate()
+    {
+        foreach (var a in RebindableActions) heldAtPrevFrame[a] = IsActionHeld(a);
     }
 
     // ============================================================ rebind

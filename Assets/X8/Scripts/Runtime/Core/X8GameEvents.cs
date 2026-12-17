@@ -34,9 +34,12 @@ public static class X8GameEvents
     // câmera
     public static event Action<float> Screenshake;
     public static event Action<GameObject> NewCameraFocus;
+    public static event Action<Vector2, float> CameraOffset;      // (offset em unidades, duração)
     public static event Action CameraFollowTarget, CameraMovementConcluded, NewCameraLimits;
 
     // diversos
+    public static event Action Gigacrash, XDrive;
+    public static event Action CapsuleOpen, CapsuleDialogueEnd, StageTeleport, StageTeleportEnd, StageRotate, StageRotateEnd, DisableUnneededObjects;
     public static event Action DoorTransitionStart, DoorTransitionEnd;
     public static event Action<string> Collected, CharacterTalking, StoppedTalking, GotRankS;
     public static event Action DialogStarted, DialogConcluded;
@@ -99,10 +102,18 @@ public static class X8GameEvents
 
     public static void EmitScreenshake(float amount) => Screenshake?.Invoke(amount);
     public static void EmitNewCameraFocus(GameObject f) => NewCameraFocus?.Invoke(f);
+    public static void EmitCameraOffset(Vector2 offset, float duration) => CameraOffset?.Invoke(offset, duration);
     public static void EmitCameraFollowTarget() => CameraFollowTarget?.Invoke();
     public static void EmitCameraMovementConcluded() => CameraMovementConcluded?.Invoke();
     public static void EmitNewCameraLimits() => NewCameraLimits?.Invoke();
 
+    public static void EmitGigacrash() => Gigacrash?.Invoke();
+    public static void EmitXDrive() => XDrive?.Invoke();
+    public static void EmitCapsuleOpen() => CapsuleOpen?.Invoke();
+    public static void EmitCapsuleDialogueEnd() => CapsuleDialogueEnd?.Invoke();
+    public static void EmitStageTeleport(bool start) { if (start) StageTeleport?.Invoke(); else StageTeleportEnd?.Invoke(); }
+    public static void EmitStageRotate(bool start) { if (start) StageRotate?.Invoke(); else StageRotateEnd?.Invoke(); }
+    public static void EmitDisableUnneededObjects() => DisableUnneededObjects?.Invoke();
     public static void EmitDoorTransition(bool start) { if (start) DoorTransitionStart?.Invoke(); else DoorTransitionEnd?.Invoke(); }
     public static void EmitCollected(string c) => Collected?.Invoke(c);
     public static void EmitCharacterTalking(string n) => CharacterTalking?.Invoke(n);

@@ -1,0 +1,1255 @@
+fileFormatVersion: 2
+guid: be55fad471b6bb348b52691883cf9135
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2729358880054000159
+    second: squeeze_bomb_0
+  - first:
+      213: 2291230489318712001
+    second: squeeze_bomb_1
+  - first:
+      213: -9091800461553211634
+    second: squeeze_bomb_2
+  - first:
+      213: 8938964613255627481
+    second: squeeze_bomb_3
+  - first:
+      213: 7890458162507811900
+    second: squeeze_bomb_4
+  - first:
+      213: 6590426060032005817
+    second: squeeze_bomb_5
+  - first:
+      213: 3581349960924128257
+    second: squeeze_bomb_6
+  - first:
+      213: 619408421667477022
+    second: squeeze_bomb_7
+  - first:
+      213: 8374737370544692033
+    second: squeeze_bomb_8
+  - first:
+      213: 7552371429079914992
+    second: squeeze_bomb_9
+  - first:
+      213: -3700908387790249259
+    second: squeeze_bomb_10
+  - first:
+      213: 6841062908740202121
+    second: squeeze_bomb_11
+  - first:
+      213: -2648323795008522519
+    second: squeeze_bomb_12
+  - first:
+      213: -8060633185890544085
+    second: squeeze_bomb_13
+  - first:
+      213: 3968917620785921243
+    second: squeeze_bomb_14
+  - first:
+      213: -5636637780976853792
+    second: squeeze_bomb_15
+  - first:
+      213: 338305125453496681
+    second: squeeze_bomb_16
+  - first:
+      213: 2408320646400062873
+    second: squeeze_bomb_17
+  - first:
+      213: -9088356132280703124
+    second: squeeze_bomb_18
+  - first:
+      213: 6280419252814400550
+    second: squeeze_bomb_19
+  - first:
+      213: 1989344058681056921
+    second: squeeze_bomb_20
+  - first:
+      213: 3706216116575428872
+    second: squeeze_bomb_21
+  - first:
+      213: -7578281745361290780
+    second: squeeze_bomb_22
+  - first:
+      213: 2721145491057221579
+    second: squeeze_bomb_23
+  - first:
+      213: 6356785629469835030
+    second: squeeze_bomb_24
+  - first:
+      213: -8819336848818533950
+    second: squeeze_bomb_25
+  - first:
+      213: -5064885606933367997
+    second: squeeze_bomb_26
+  - first:
+      213: 8835150272530126073
+    second: squeeze_bomb_27
+  - first:
+      213: 4357742593224556639
+    second: squeeze_bomb_28
+  - first:
+      213: -203316305041707829
+    second: squeeze_bomb_29
+  - first:
+      213: -5947387150165268963
+    second: squeeze_bomb_30
+  - first:
+      213: -8046204657233666887
+    second: squeeze_bomb_31
+  - first:
+      213: -6700943561772096983
+    second: squeeze_bomb_32
+  - first:
+      213: -195916351027447034
+    second: squeeze_bomb_33
+  - first:
+      213: 5283144328908698862
+    second: squeeze_bomb_34
+  - first:
+      213: -3907523274670153462
+    second: squeeze_bomb_35
+  - first:
+      213: 2599832080268794929
+    second: squeeze_bomb_36
+  - first:
+      213: 508675234442573256
+    second: squeeze_bomb_37
+  - first:
+      213: -7390314534096680820
+    second: squeeze_bomb_38
+  - first:
+      213: 8220757076587110314
+    second: squeeze_bomb_39
+  - first:
+      213: 6900650150141447615
+    second: squeeze_bomb_40
+  - first:
+      213: -721533207734939342
+    second: squeeze_bomb_41
+  - first:
+      213: 6479123302556416744
+    second: squeeze_bomb_42
+  - first:
+      213: 1648158542778598524
+    second: squeeze_bomb_43
+  - first:
+      213: -7387139851819367633
+    second: squeeze_bomb_44
+  - first:
+      213: 5683364560841562575
+    second: squeeze_bomb_45
+  - first:
+      213: -7444442790499888624
+    second: squeeze_bomb_46
+  - first:
+      213: -5999274362392260205
+    second: squeeze_bomb_47
+  - first:
+      213: -8544878641565616152
+    second: squeeze_bomb_48
+  - first:
+      213: 2078026823438977696
+    second: squeeze_bomb_49
+  - first:
+      213: 6558815351580243968
+    second: squeeze_bomb_50
+  - first:
+      213: -8308282173833649959
+    second: squeeze_bomb_51
+  - first:
+      213: -5809198548897909558
+    second: squeeze_bomb_52
+  - first:
+      213: 8734464581670704576
+    second: squeeze_bomb_53
+  - first:
+      213: 7236353126060378310
+    second: squeeze_bomb_54
+  - first:
+      213: 206780642169343341
+    second: squeeze_bomb_55
+  - first:
+      213: -8858316948179259108
+    second: squeeze_bomb_56
+  - first:
+      213: -7461215091730525871
+    second: squeeze_bomb_57
+  - first:
+      213: -6036449753070743101
+    second: squeeze_bomb_58
+  - first:
+      213: -4627133824931478131
+    second: squeeze_bomb_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: squeeze_bomb_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 505
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f33b9068ed8b2cf4cb6138436a50ac68
+      internalID: 389975575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_001
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 505
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0352f8125294f344d9f5e01503d6801c
+      internalID: -557661460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_002
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 505
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de42222decfb0d040970603d1e407084
+      internalID: 75527278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_003
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 505
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4995be7b413bcdf4784a3784ae3c69e0
+      internalID: -1081454975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_004
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 505
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72323a8e1d043214dadbac174743b0d2
+      internalID: -1250854345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_005
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 505
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3839c3b2d56ff64084d8f496bce43d7
+      internalID: 1824911394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_006
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 505
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad4417a137dd420488865935e1b5d6b1
+      internalID: -464582849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 404
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca6520c11254372489d6731300deb67c
+      internalID: 1718392045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_008
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 404
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f3d43873ae2e174c91e7da125cf1cfa
+      internalID: 1517624138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_009
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 404
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a770e0bd3e47a2640a063df618d49ed2
+      internalID: 565348504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_010
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 404
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c352c0f980549f4cbfa7318eb62654b
+      internalID: 886140107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_011
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 404
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 335b8f5cef750d6478a68be62acd9102
+      internalID: -1412188408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_012
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 404
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52629ea187d8a2e4d96d2e274ab7141f
+      internalID: 567244252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_013
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 404
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 446c3a986459167419e3c0e86c0aa10d
+      internalID: 535162393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 303
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5573fbb83231834da886cab271e0724
+      internalID: -1599320003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_015
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 303
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a45c68799da8ca49b9d9bbd5ac06383
+      internalID: -344964087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_016
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 303
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d614c2898353f984cbef075d2b2d95b1
+      internalID: 863703679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_017
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 303
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f735349462776ca45b0186f9c7485e86
+      internalID: 1819171816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_018
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 303
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66c155d8a848fcb44a7c7f5dd11c87f6
+      internalID: 1672645165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_019
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 303
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1a8382c203e9d945937a7eddf00d135
+      internalID: 1590092752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_020
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 303
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d8434f9c485a0a42b28165b0842d5d0
+      internalID: -1940095141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 202
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f50845e25d889048b873c2feb473a08
+      internalID: -126981535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_022
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 202
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dc02c4b67af5cb4bac025594a8f72b5
+      internalID: -631746352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_023
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 202
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c88a538ef561f941a17c1473355f2d6
+      internalID: 751721198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_024
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 202
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08cd67d453cabb84a9ce45821d35e354
+      internalID: -499277954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_025
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 202
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 466386adc88540b4ea8dd914851d808b
+      internalID: -1350855866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_026
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 202
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a0530504a719ba4a943e4d24054fa08
+      internalID: -1407748698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_027
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 202
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cd8e373c2f295d47b6f83d1244fb609
+      internalID: -1467646107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 101
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3544f6918972f1b4da9ae172b5a03f10
+      internalID: 1662999725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_029
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 101
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b966b0ab3a98df43b24e0d8dd378d3a
+      internalID: -1719217897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_030
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 101
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93a96f255e0d41347b2fb149bc2f25ed
+      internalID: 2016585088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_031
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 101
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 315cace7beb2dba438982acc6240a53e
+      internalID: -1084858619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_032
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 101
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e93b1b693ea97642a27fd4f06621c86
+      internalID: -1261877938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_033
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 101
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d31b1f036a8130444b60c673415848fd
+      internalID: 2053703119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_034
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 101
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9836f1ae0d1d7440b0857134fb1d580
+      internalID: -1040015092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1b00ed3ab4426243b78623daf118c99
+      internalID: 1770354419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_036
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 0
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16abbd7f22a182f43ad706f692756613
+      internalID: 1975296393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_037
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 0
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 422c245eb3083364d92997f8c926400c
+      internalID: -1823573062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_038
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 0
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e2a0b4fc05cbe749a8230484bdf5c9b
+      internalID: 1509826789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_039
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 0
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 208e12ba0ef0cba44bc022a0299e7ae1
+      internalID: 1849303516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: squeeze_bomb_040
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 0
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e01c67a72614a34da529cd3139250f5
+      internalID: -871541559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      squeeze_bomb_000: 389975575
+      squeeze_bomb_001: -557661460
+      squeeze_bomb_002: 75527278
+      squeeze_bomb_003: -1081454975
+      squeeze_bomb_004: -1250854345
+      squeeze_bomb_005: 1824911394
+      squeeze_bomb_006: -464582849
+      squeeze_bomb_007: 1718392045
+      squeeze_bomb_008: 1517624138
+      squeeze_bomb_009: 565348504
+      squeeze_bomb_010: 886140107
+      squeeze_bomb_011: -1412188408
+      squeeze_bomb_012: 567244252
+      squeeze_bomb_013: 535162393
+      squeeze_bomb_014: -1599320003
+      squeeze_bomb_015: -344964087
+      squeeze_bomb_016: 863703679
+      squeeze_bomb_017: 1819171816
+      squeeze_bomb_018: 1672645165
+      squeeze_bomb_019: 1590092752
+      squeeze_bomb_020: -1940095141
+      squeeze_bomb_021: -126981535
+      squeeze_bomb_022: -631746352
+      squeeze_bomb_023: 751721198
+      squeeze_bomb_024: -499277954
+      squeeze_bomb_025: -1350855866
+      squeeze_bomb_026: -1407748698
+      squeeze_bomb_027: -1467646107
+      squeeze_bomb_028: 1662999725
+      squeeze_bomb_029: -1719217897
+      squeeze_bomb_030: 2016585088
+      squeeze_bomb_031: -1084858619
+      squeeze_bomb_032: -1261877938
+      squeeze_bomb_033: 2053703119
+      squeeze_bomb_034: -1040015092
+      squeeze_bomb_035: 1770354419
+      squeeze_bomb_036: 1975296393
+      squeeze_bomb_037: -1823573062
+      squeeze_bomb_038: 1509826789
+      squeeze_bomb_039: 1849303516
+      squeeze_bomb_040: -871541559
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

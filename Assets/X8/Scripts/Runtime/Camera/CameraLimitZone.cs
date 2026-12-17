@@ -81,5 +81,8 @@ public class CameraLimitZone : MonoBehaviour
         Gizmos.color = disabled ? new Color(1, 0, 0, 0.6f) : new Color(0, 1, 1, 0.6f);
         var r = limitsRect ? limitsRect : c;
         Gizmos.DrawWireCube(r.bounds.center, r.bounds.size);
+
+        Gizmos.color = new Color(1, 0.7330102f, 0, 0.3137255f);
+        Gizmos.DrawCube(r.bounds.center, r.bounds.size);
     }
 }

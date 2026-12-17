@@ -157,12 +157,12 @@ TextureImporter:
       name: charge_hit_0
       rect:
         serializedVersion: 2
-        x: 23
-        y: 99
-        width: 33
-        height: 41
+        x: 0
+        y: 80
+        width: 80
+        height: 80
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -179,12 +179,12 @@ TextureImporter:
       name: charge_hit_1
       rect:
         serializedVersion: 2
-        x: 103
-        y: 89
-        width: 46
-        height: 64
+        x: 80
+        y: 80
+        width: 80
+        height: 80
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -201,12 +201,12 @@ TextureImporter:
       name: charge_hit_2
       rect:
         serializedVersion: 2
-        x: 36
-        y: 46
-        width: 9
-        height: 14
+        x: 0
+        y: 0
+        width: 80
+        height: 80
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -223,12 +223,12 @@ TextureImporter:
       name: charge_hit_3
       rect:
         serializedVersion: 2
-        x: 40
-        y: 50
-        width: 27
-        height: 28
+        x: 80
+        y: 0
+        width: 80
+        height: 80
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -241,231 +241,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: charge_hit_4
-      rect:
-        serializedVersion: 2
-        x: 56
-        y: 30
-        width: 17
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a37fafa6e62db1820800000000000000
-      internalID: 2890134957571372858
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: charge_hit_5
-      rect:
-        serializedVersion: 2
-        x: 117
-        y: 46
-        width: 35
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8c4c1fd8103d3f5b0800000000000000
-      internalID: -5335689129874045752
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: charge_hit_6
-      rect:
-        serializedVersion: 2
-        x: 135
-        y: 58
-        width: 9
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 506c7dbd715da9a30800000000000000
-      internalID: 4222921899062576645
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: charge_hit_7
-      rect:
-        serializedVersion: 2
-        x: 142
-        y: 28
-        width: 13
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d6793c2b6689f3bb0800000000000000
-      internalID: -4954073498231007379
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: charge_hit_8
-      rect:
-        serializedVersion: 2
-        x: 36
-        y: 21
-        width: 9
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 80ca03ab0c5599cf0800000000000000
-      internalID: -245070418469147640
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: charge_hit_9
-      rect:
-        serializedVersion: 2
-        x: 37
-        y: 36
-        width: 7
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 632fcfe4e4f8ed610800000000000000
-      internalID: 1647912080159601206
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: charge_hit_10
-      rect:
-        serializedVersion: 2
-        x: 40
-        y: 3
-        width: 27
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3025bcd34a6d6f810800000000000000
-      internalID: 1798861102080807427
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: charge_hit_11
-      rect:
-        serializedVersion: 2
-        x: 117
-        y: 20
-        width: 8
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 79e74960dbdf24b90800000000000000
-      internalID: -7258960661066776937
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: charge_hit_12
-      rect:
-        serializedVersion: 2
-        x: 135
-        y: 14
-        width: 11
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: dd58f9a337a23bf20800000000000000
-      internalID: 3437137615006959069
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: charge_hit_13
-      rect:
-        serializedVersion: 2
-        x: 122
-        y: 2
-        width: 20
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c2d0a04d1fd63e0f0800000000000000
-      internalID: -1088905799481553620
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: abfc09964161f5e44802b2a2b2429cd3
     internalID: 0
     vertices: []
     indices: 
@@ -473,22 +253,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":80.0,"y":80.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       charge_hit_0: -8247907879194975123
       charge_hit_1: -6858333724478155392
-      charge_hit_10: 1798861102080807427
-      charge_hit_11: -7258960661066776937
-      charge_hit_12: 3437137615006959069
-      charge_hit_13: -1088905799481553620
       charge_hit_2: -2068171068419498016
       charge_hit_3: 1940098107731746014
-      charge_hit_4: 2890134957571372858
-      charge_hit_5: -5335689129874045752
-      charge_hit_6: 4222921899062576645
-      charge_hit_7: -4954073498231007379
-      charge_hit_8: -245070418469147640
-      charge_hit_9: 1647912080159601206
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

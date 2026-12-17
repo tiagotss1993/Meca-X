@@ -40,6 +40,10 @@ public class WeaponSwitcher : MonoBehaviour, IShotOverride
     public event Action<BossWeapon> Unlocked;
 
     PlayerController2D player;
+    readonly Dictionary<string, X8WeaponBehavior> behaviors = new Dictionary<string, X8WeaponBehavior>();
+    public PlayerController2D Player => player;
+    public AudioSource Audio => audioSource;
+    public bool InfiniteAmmo => infiniteAmmo;
     readonly List<BossWeapon> list = new List<BossWeapon>();   // ativas; índice 0 = Buster (null)
     int index;                                                  // 0 = Buster
     X8HudWeapon busterHud;
@@ -58,6 +62,7 @@ public class WeaponSwitcher : MonoBehaviour, IShotOverride
         if (!recolor) recolor = GetComponent<X8PaletteRecolor>();
         if (!audioSource) audioSource = GetComponent<AudioSource>();
         player.shotOverride = this;
+        foreach (var b in GetComponentsInChildren<X8WeaponBehavior>(true)) { b.Init(this); behaviors[b.weaponName] = b; }
         if (persistUnlocks)
             foreach (var w in bossWeapons)
                 if (w.data && !string.IsNullOrEmpty(w.data.collectible) && PlayerPrefs.GetInt("x8_weapon_" + w.data.collectible, 0) == 1) w.active = true;
@@ -188,6 +193,7 @@ public class WeaponSwitcher : MonoBehaviour, IShotOverride
 
     bool Shoot(BossWeapon w, bool charged)
     {
+        if (behaviors.TryGetValue(w.Name, out var behavior) && behavior.TryFire(w, charged)) return true;   // comportamento especial da arma
         Projectile p = w.Fire(charged, player.ShotOrigin, player.Facing, player.pixelsPerUnit, infiniteAmmo, audioSource);
         if (p == null) return false;
         player.NotifyShot(p, charged ? chargedLevel : 0);

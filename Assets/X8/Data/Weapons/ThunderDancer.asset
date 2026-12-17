@@ -17,7 +17,7 @@ MonoBehaviour:
   iconTexture: {fileID: 2800000, guid: 7b1c464fd3021d24ebb05971818f9f2e, type: 3}
   icon: {fileID: 0}
   fadedIconTexture: {fileID: 0}
-  regularShot: {fileID: 0}
+  regularShot: {fileID: 3752346506092971595, guid: 112cdbd3c0ab96c4e91f2ffa8cc1af62, type: 3}
   chargedShot: {fileID: 0}
   regularAmmoCost: 0.5
   chargedAmmoCost: 8
