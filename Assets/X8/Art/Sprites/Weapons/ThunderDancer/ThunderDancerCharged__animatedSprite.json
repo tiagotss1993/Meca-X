@@ -1,0 +1,338 @@
+{
+ "frames": [
+  {
+   "filename": "ThunderDancerCharged__animatedSprite 0.ase",
+   "frame": {
+    "x": 128,
+    "y": 240,
+    "w": 128,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 48
+   },
+   "duration": 31
+  },
+  {
+   "filename": "ThunderDancerCharged__animatedSprite 1.ase",
+   "frame": {
+    "x": 128,
+    "y": 240,
+    "w": 128,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 48
+   },
+   "duration": 31
+  },
+  {
+   "filename": "ThunderDancerCharged__animatedSprite 2.ase",
+   "frame": {
+    "x": 128,
+    "y": 96,
+    "w": 128,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 48
+   },
+   "duration": 31
+  },
+  {
+   "filename": "ThunderDancerCharged__animatedSprite 3.ase",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 48
+   },
+   "duration": 31
+  },
+  {
+   "filename": "ThunderDancerCharged__animatedSprite 4.ase",
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 128,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 48
+   },
+   "duration": 31
+  },
+  {
+   "filename": "ThunderDancerCharged__animatedSprite 5.ase",
+   "frame": {
+    "x": 0,
+    "y": 48,
+    "w": 128,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 48
+   },
+   "duration": 31
+  },
+  {
+   "filename": "ThunderDancerCharged__animatedSprite 6.ase",
+   "frame": {
+    "x": 128,
+    "y": 48,
+    "w": 128,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 48
+   },
+   "duration": 31
+  },
+  {
+   "filename": "ThunderDancerCharged__animatedSprite 7.ase",
+   "frame": {
+    "x": 0,
+    "y": 96,
+    "w": 128,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 48
+   },
+   "duration": 31
+  },
+  {
+   "filename": "ThunderDancerCharged__animatedSprite 8.ase",
+   "frame": {
+    "x": 128,
+    "y": 96,
+    "w": 128,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 48
+   },
+   "duration": 31
+  },
+  {
+   "filename": "ThunderDancerCharged__animatedSprite 9.ase",
+   "frame": {
+    "x": 0,
+    "y": 144,
+    "w": 128,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 48
+   },
+   "duration": 31
+  },
+  {
+   "filename": "ThunderDancerCharged__animatedSprite 10.ase",
+   "frame": {
+    "x": 128,
+    "y": 144,
+    "w": 128,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 48
+   },
+   "duration": 31
+  },
+  {
+   "filename": "ThunderDancerCharged__animatedSprite 11.ase",
+   "frame": {
+    "x": 0,
+    "y": 192,
+    "w": 128,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 48
+   },
+   "duration": 31
+  },
+  {
+   "filename": "ThunderDancerCharged__animatedSprite 12.ase",
+   "frame": {
+    "x": 128,
+    "y": 192,
+    "w": 128,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 48
+   },
+   "duration": 31
+  },
+  {
+   "filename": "ThunderDancerCharged__animatedSprite 13.ase",
+   "frame": {
+    "x": 0,
+    "y": 240,
+    "w": 128,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 48
+   },
+   "duration": 31
+  }
+ ],
+ "meta": {
+  "app": "x8-godot-scene",
+  "image": "ThunderDancerCharged__animatedSprite.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 256,
+   "h": 288
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "default",
+    "from": 0,
+    "to": 13,
+    "direction": "forward",
+    "color": "#000000ff"
+   }
+  ],
+  "godotAnimations": [
+   {
+    "name": "default",
+    "fps": 32.0,
+    "loop": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "frames": [
+  {
+   "filename": "CrystalBouncer__animatedSprite 0.ase",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "sourceSize": {
+    "w": 16,
+    "h": 16
+   },
+   "duration": 200
+  }
+ ],
+ "meta": {
+  "app": "x8-godot-scene",
+  "image": "CrystalBouncer__animatedSprite.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 16,
+   "h": 16
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "default",
+    "from": 0,
+    "to": 0,
+    "direction": "forward",
+    "color": "#000000ff"
+   }
+  ],
+  "godotAnimations": [
+   {
+    "name": "default",
+    "fps": 5.0,
+    "loop": true
+   }
+  ]
+ }
+}

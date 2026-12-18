@@ -1,0 +1,162 @@
+{
+ "frames": [
+  {
+   "filename": "Triad_Charged_Buster__animatedSprite 0.ase",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 96
+   },
+   "duration": 20
+  },
+  {
+   "filename": "Triad_Charged_Buster__animatedSprite 1.ase",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 96,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 96
+   },
+   "duration": 20
+  },
+  {
+   "filename": "Triad_Charged_Buster__animatedSprite 2.ase",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 96,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 96
+   },
+   "duration": 20
+  },
+  {
+   "filename": "Triad_Charged_Buster__animatedSprite 3.ase",
+   "frame": {
+    "x": 0,
+    "y": 96,
+    "w": 96,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 96
+   },
+   "duration": 20
+  },
+  {
+   "filename": "Triad_Charged_Buster__animatedSprite 4.ase",
+   "frame": {
+    "x": 96,
+    "y": 96,
+    "w": 96,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 96
+   },
+   "duration": 20
+  },
+  {
+   "filename": "Triad_Charged_Buster__animatedSprite 5.ase",
+   "frame": {
+    "x": 192,
+    "y": 96,
+    "w": 96,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 96
+   },
+   "duration": 20
+  }
+ ],
+ "meta": {
+  "app": "x8-godot-scene",
+  "image": "Triad_Charged_Buster__animatedSprite.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 288,
+   "h": 192
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "default",
+    "from": 0,
+    "to": 5,
+    "direction": "forward",
+    "color": "#000000ff"
+   }
+  ],
+  "godotAnimations": [
+   {
+    "name": "default",
+    "fps": 50.0,
+    "loop": true
+   }
+  ]
+ }
+}

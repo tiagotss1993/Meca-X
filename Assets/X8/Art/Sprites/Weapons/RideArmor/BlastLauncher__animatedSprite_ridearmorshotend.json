@@ -1,0 +1,118 @@
+{
+ "frames": [
+  {
+   "filename": "BlastLauncher__animatedSprite_ridearmorshotend 0.ase",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 64
+   },
+   "duration": 31
+  },
+  {
+   "filename": "BlastLauncher__animatedSprite_ridearmorshotend 1.ase",
+   "frame": {
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 64
+   },
+   "duration": 31
+  },
+  {
+   "filename": "BlastLauncher__animatedSprite_ridearmorshotend 2.ase",
+   "frame": {
+    "x": 0,
+    "y": 64,
+    "w": 64,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 64
+   },
+   "duration": 31
+  },
+  {
+   "filename": "BlastLauncher__animatedSprite_ridearmorshotend 3.ase",
+   "frame": {
+    "x": 64,
+    "y": 64,
+    "w": 64,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 64
+   },
+   "duration": 31
+  }
+ ],
+ "meta": {
+  "app": "x8-godot-scene",
+  "image": "BlastLauncher__animatedSprite_ridearmorshotend.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 128,
+   "h": 128
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "end",
+    "from": 0,
+    "to": 3,
+    "direction": "forward",
+    "color": "#000000ff"
+   }
+  ],
+  "godotAnimations": [
+   {
+    "name": "end",
+    "fps": 32.0,
+    "loop": false
+   }
+  ]
+ }
+}

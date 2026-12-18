@@ -1,0 +1,162 @@
+{
+ "frames": [
+  {
+   "filename": "CrystalWallStarterProjectile__animatedSprite 0.ase",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 8
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 8
+   },
+   "sourceSize": {
+    "w": 8,
+    "h": 8
+   },
+   "duration": 41
+  },
+  {
+   "filename": "CrystalWallStarterProjectile__animatedSprite 1.ase",
+   "frame": {
+    "x": 8,
+    "y": 0,
+    "w": 8,
+    "h": 8
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 8
+   },
+   "sourceSize": {
+    "w": 8,
+    "h": 8
+   },
+   "duration": 41
+  },
+  {
+   "filename": "CrystalWallStarterProjectile__animatedSprite 2.ase",
+   "frame": {
+    "x": 16,
+    "y": 0,
+    "w": 8,
+    "h": 8
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 8
+   },
+   "sourceSize": {
+    "w": 8,
+    "h": 8
+   },
+   "duration": 41
+  },
+  {
+   "filename": "CrystalWallStarterProjectile__animatedSprite 3.ase",
+   "frame": {
+    "x": 0,
+    "y": 8,
+    "w": 8,
+    "h": 8
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 8
+   },
+   "sourceSize": {
+    "w": 8,
+    "h": 8
+   },
+   "duration": 41
+  },
+  {
+   "filename": "CrystalWallStarterProjectile__animatedSprite 4.ase",
+   "frame": {
+    "x": 8,
+    "y": 8,
+    "w": 8,
+    "h": 8
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 8
+   },
+   "sourceSize": {
+    "w": 8,
+    "h": 8
+   },
+   "duration": 41
+  },
+  {
+   "filename": "CrystalWallStarterProjectile__animatedSprite 5.ase",
+   "frame": {
+    "x": 16,
+    "y": 8,
+    "w": 8,
+    "h": 8
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 8
+   },
+   "sourceSize": {
+    "w": 8,
+    "h": 8
+   },
+   "duration": 41
+  }
+ ],
+ "meta": {
+  "app": "x8-godot-scene",
+  "image": "CrystalWallStarterProjectile__animatedSprite.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 24,
+   "h": 16
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "default",
+    "from": 0,
+    "to": 5,
+    "direction": "forward",
+    "color": "#000000ff"
+   }
+  ],
+  "godotAnimations": [
+   {
+    "name": "default",
+    "fps": 24.0,
+    "loop": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,2368 @@
+fileFormatVersion: 2
+guid: cca797f767b94df4c8069ab005dda063
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6197915954294129082
+    second: DriftShoryuken__dash_particle_0
+  - first:
+      213: 7820326711701016729
+    second: DriftShoryuken__dash_particle_1
+  - first:
+      213: -4253324149091647057
+    second: DriftShoryuken__dash_particle_2
+  - first:
+      213: -8515142869137949675
+    second: DriftShoryuken__dash_particle_3
+  - first:
+      213: -7930391497283890248
+    second: DriftShoryuken__dash_particle_4
+  - first:
+      213: -5802598789913298412
+    second: DriftShoryuken__dash_particle_5
+  - first:
+      213: 6663802479809772261
+    second: DriftShoryuken__dash_particle_6
+  - first:
+      213: -2711821523407874616
+    second: DriftShoryuken__dash_particle_7
+  - first:
+      213: 2137088105893330622
+    second: DriftShoryuken__dash_particle_8
+  - first:
+      213: -7713163213823420432
+    second: DriftShoryuken__dash_particle_9
+  - first:
+      213: -3746442398624852825
+    second: DriftShoryuken__dash_particle_10
+  - first:
+      213: -7567647621894314075
+    second: DriftShoryuken__dash_particle_11
+  - first:
+      213: 6842514875335538818
+    second: DriftShoryuken__dash_particle_12
+  - first:
+      213: -8865186825730709890
+    second: DriftShoryuken__dash_particle_13
+  - first:
+      213: 1824841586493219365
+    second: DriftShoryuken__dash_particle_14
+  - first:
+      213: 8738743200380572201
+    second: DriftShoryuken__dash_particle_15
+  - first:
+      213: 8454584690942664519
+    second: DriftShoryuken__dash_particle_16
+  - first:
+      213: 5015869893137904299
+    second: DriftShoryuken__dash_particle_17
+  - first:
+      213: 7828165988437336335
+    second: DriftShoryuken__dash_particle_18
+  - first:
+      213: -2609004709163311450
+    second: DriftShoryuken__dash_particle_19
+  - first:
+      213: 5162273231291137891
+    second: DriftShoryuken__dash_particle_20
+  - first:
+      213: -522344319732321288
+    second: DriftShoryuken__dash_particle_21
+  - first:
+      213: 7686697986772479430
+    second: DriftShoryuken__dash_particle_22
+  - first:
+      213: -2195413951580207623
+    second: DriftShoryuken__dash_particle_23
+  - first:
+      213: -8360091143326283129
+    second: DriftShoryuken__dash_particle_24
+  - first:
+      213: -7425428732735332684
+    second: DriftShoryuken__dash_particle_25
+  - first:
+      213: -8316146724848387357
+    second: DriftShoryuken__dash_particle_26
+  - first:
+      213: 6632815313822607184
+    second: DriftShoryuken__dash_particle_27
+  - first:
+      213: 5407942938292010389
+    second: DriftShoryuken__dash_particle_28
+  - first:
+      213: 6819561263679902946
+    second: DriftShoryuken__dash_particle_29
+  - first:
+      213: -8096129211041271127
+    second: DriftShoryuken__dash_particle_30
+  - first:
+      213: -5749096862247332560
+    second: DriftShoryuken__dash_particle_31
+  - first:
+      213: 3072953968155105686
+    second: DriftShoryuken__dash_particle_32
+  - first:
+      213: 1498240586489075113
+    second: DriftShoryuken__dash_particle_33
+  - first:
+      213: -8185466086698874925
+    second: DriftShoryuken__dash_particle_34
+  - first:
+      213: 8867599932625952417
+    second: DriftShoryuken__dash_particle_35
+  - first:
+      213: -482658690451192598
+    second: DriftShoryuken__dash_particle_36
+  - first:
+      213: 4718621683830944349
+    second: DriftShoryuken__dash_particle_37
+  - first:
+      213: -5124145353795295537
+    second: DriftShoryuken__dash_particle_38
+  - first:
+      213: 8095565699786869946
+    second: DriftShoryuken__dash_particle_39
+  - first:
+      213: 7329035068303224354
+    second: DriftShoryuken__dash_particle_40
+  - first:
+      213: 408406632273113855
+    second: DriftShoryuken__dash_particle_41
+  - first:
+      213: -6236198963952894122
+    second: DriftShoryuken__dash_particle_42
+  - first:
+      213: 8045637509964994766
+    second: DriftShoryuken__dash_particle_43
+  - first:
+      213: -8133828646468750059
+    second: DriftShoryuken__dash_particle_44
+  - first:
+      213: 2840382030356025463
+    second: DriftShoryuken__dash_particle_45
+  - first:
+      213: 2715783475892618133
+    second: DriftShoryuken__dash_particle_46
+  - first:
+      213: 3706352658774843807
+    second: DriftShoryuken__dash_particle_47
+  - first:
+      213: -6206150643931653299
+    second: DriftShoryuken__dash_particle_48
+  - first:
+      213: 869367963129202157
+    second: DriftShoryuken__dash_particle_49
+  - first:
+      213: 1179200036896832586
+    second: DriftShoryuken__dash_particle_50
+  - first:
+      213: 9003210380485873156
+    second: DriftShoryuken__dash_particle_51
+  - first:
+      213: 1582318470809713742
+    second: DriftShoryuken__dash_particle_52
+  - first:
+      213: 129349828871479121
+    second: DriftShoryuken__dash_particle_53
+  - first:
+      213: -6883891102299346568
+    second: DriftShoryuken__dash_particle_54
+  - first:
+      213: -3970424314134062410
+    second: DriftShoryuken__dash_particle_55
+  - first:
+      213: 5551555912193886698
+    second: DriftShoryuken__dash_particle_56
+  - first:
+      213: -2393937802925541839
+    second: DriftShoryuken__dash_particle_57
+  - first:
+      213: 1377465111834195330
+    second: DriftShoryuken__dash_particle_58
+  - first:
+      213: -1823320886947915718
+    second: DriftShoryuken__dash_particle_59
+  - first:
+      213: -6640334581464779207
+    second: DriftShoryuken__dash_particle_60
+  - first:
+      213: -6364441076751099229
+    second: DriftShoryuken__dash_particle_61
+  - first:
+      213: -4417294221436797206
+    second: DriftShoryuken__dash_particle_62
+  - first:
+      213: 602516739149783960
+    second: DriftShoryuken__dash_particle_63
+  - first:
+      213: -6867174346081404409
+    second: DriftShoryuken__dash_particle_64
+  - first:
+      213: -747140892246029424
+    second: DriftShoryuken__dash_particle_65
+  - first:
+      213: 697539606990240033
+    second: DriftShoryuken__dash_particle_66
+  - first:
+      213: -2150954039636434963
+    second: DriftShoryuken__dash_particle_67
+  - first:
+      213: 8373826993066070486
+    second: DriftShoryuken__dash_particle_68
+  - first:
+      213: 2317573357256825933
+    second: DriftShoryuken__dash_particle_69
+  - first:
+      213: -5629682722558410862
+    second: DriftShoryuken__dash_particle_70
+  - first:
+      213: 8843964345260541554
+    second: DriftShoryuken__dash_particle_71
+  - first:
+      213: 5201268562353280507
+    second: DriftShoryuken__dash_particle_72
+  - first:
+      213: 2554586237821832125
+    second: DriftShoryuken__dash_particle_73
+  - first:
+      213: 8395901933616102390
+    second: DriftShoryuken__dash_particle_74
+  - first:
+      213: 53104851260376153
+    second: DriftShoryuken__dash_particle_75
+  - first:
+      213: 7082714065747370839
+    second: DriftShoryuken__dash_particle_76
+  - first:
+      213: 2269426616893166049
+    second: DriftShoryuken__dash_particle_77
+  - first:
+      213: 1760386714491975286
+    second: DriftShoryuken__dash_particle_78
+  - first:
+      213: -8893557760436468676
+    second: DriftShoryuken__dash_particle_79
+  - first:
+      213: 6237755071054234496
+    second: DriftShoryuken__dash_particle_80
+  - first:
+      213: -5116376472775384430
+    second: DriftShoryuken__dash_particle_81
+  - first:
+      213: 8253172167357976923
+    second: DriftShoryuken__dash_particle_82
+  - first:
+      213: 7652678313636300243
+    second: DriftShoryuken__dash_particle_83
+  - first:
+      213: 4835564259968226125
+    second: DriftShoryuken__dash_particle_84
+  - first:
+      213: 2763854650143407246
+    second: DriftShoryuken__dash_particle_85
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 180
+        width: 35
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e729c07449cf9a0800000000000000
+      internalID: -6197915954294129082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_1
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 191
+        width: 50
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990107ed5b1678c60800000000000000
+      internalID: 7820326711701016729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_2
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 236
+        width: 67
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa14dc2b83829f4c0800000000000000
+      internalID: -4253324149091647057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_3
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 314
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51cf459fca224d980800000000000000
+      internalID: -8515142869137949675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_4
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 277
+        width: 35
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b39d9243f691f190800000000000000
+      internalID: -7930391497283890248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_5
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 328
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a3b11e427097fa0800000000000000
+      internalID: -5802598789913298412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_6
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 286
+        width: 51
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eabd6e8c059a7c50800000000000000
+      internalID: 6663802479809772261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_7
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 322
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5d30b31bcad5ad0800000000000000
+      internalID: -2711821523407874616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_8
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 315
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebefb7d3f4678ad10800000000000000
+      internalID: 2137088105893330622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_9
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 313
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7d1715ce655f490800000000000000
+      internalID: -7713163213823420432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_10
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 327
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4d08aec76f10cc0800000000000000
+      internalID: -3746442398624852825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_11
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 313
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7e8af35905af690800000000000000
+      internalID: -7567647621894314075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_12
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 315
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28873b2a60f75fe50800000000000000
+      internalID: 6842514875335538818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_13
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 327
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7629d04d8788f480800000000000000
+      internalID: -8865186825730709890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_14
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 274
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 522e94621c3235910800000000000000
+      internalID: 1824841586493219365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_15
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 283
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9225b0214a0464970800000000000000
+      internalID: 8738743200380572201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_16
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 283
+        width: 66
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74fd71b6bf7b45570800000000000000
+      internalID: 8454584690942664519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_17
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 288
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2bf04b713fb9540800000000000000
+      internalID: 5015869893137904299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_18
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 284
+        width: 45
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f012a97bd7b33ac60800000000000000
+      internalID: 7828165988437336335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_19
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 279
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aedff44a04facbd0800000000000000
+      internalID: -2609004709163311450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_20
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 273
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36fbd98272414a740800000000000000
+      internalID: 5162273231291137891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_21
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 275
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f379e3db9240c8f0800000000000000
+      internalID: -522344319732321288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_22
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 275
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cda845d713acaa60800000000000000
+      internalID: 7686697986772479430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_23
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 249
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5002194a25881e0800000000000000
+      internalID: -2195413951580207623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_24
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 266
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ac528166dfafb80800000000000000
+      internalID: -8360091143326283129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_25
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 236
+        width: 49
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bed450c8e393f890800000000000000
+      internalID: -7425428732735332684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_26
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 263
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea32655d9c179c80800000000000000
+      internalID: -8316146724848387357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_27
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 258
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 057ea21c26e7c0c50800000000000000
+      internalID: 6632815313822607184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_28
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 263
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d3a7a237fdc0b40800000000000000
+      internalID: 5407942938292010389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_29
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 258
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e497a576d2f3ae50800000000000000
+      internalID: 6819561263679902946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_30
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 245
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a2b830b065c4af80800000000000000
+      internalID: -8096129211041271127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_31
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 264
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0355f622dda1730b0800000000000000
+      internalID: -5749096862247332560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_32
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 268
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69913035a5355aa20800000000000000
+      internalID: 3072953968155105686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_33
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 250
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a511c910e1dac410800000000000000
+      internalID: 1498240586489075113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_34
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 234
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d78e4d66f1676e80800000000000000
+      internalID: -8185466086698874925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_35
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 252
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ae927af72b001b70800000000000000
+      internalID: 8867599932625952417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_36
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 249
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae4c6ef6a704d49f0800000000000000
+      internalID: -482658690451192598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_37
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 90
+        width: 43
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52f23ecb69eb7140800000000000000
+      internalID: 4718621683830944349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_38
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 250
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6209913f063e8b0800000000000000
+      internalID: -5124145353795295537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_39
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 250
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc02af9c1a395070800000000000000
+      internalID: 8095565699786869946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_40
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 220
+        width: 39
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e28905096f5b560800000000000000
+      internalID: 7329035068303224354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_41
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 250
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff27d801ba3faa500800000000000000
+      internalID: 408406632273113855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_42
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 234
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65fbde445129479a0800000000000000
+      internalID: -6236198963952894122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_43
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 235
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8950d00b8d7af60800000000000000
+      internalID: 8045637509964994766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_44
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 208
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515755fd0f5de1f80800000000000000
+      internalID: -8133828646468750059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_45
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 207
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77016c958601b6720800000000000000
+      internalID: 2840382030356025463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_46
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 218
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5938477bea660b520800000000000000
+      internalID: 2715783475892618133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_47
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 217
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9169962b1c9f6330800000000000000
+      internalID: 3706352658774843807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_48
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 131
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b54e5fed25fd9a0800000000000000
+      internalID: -6206150643931653299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_49
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 153
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5cb6d6e8d901c00800000000000000
+      internalID: 869367963129202157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_50
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 148
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4cfc569f2c5d5010800000000000000
+      internalID: 1179200036896832586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_51
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 139
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e48f6d324d1fc70800000000000000
+      internalID: 9003210380485873156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_52
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 123
+        width: 45
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4cf626044685f510800000000000000
+      internalID: 1582318470809713742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_53
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 149
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f54a9ebfa8bc100800000000000000
+      internalID: 129349828871479121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_54
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 139
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 879a9fec3818770a0800000000000000
+      internalID: -6883891102299346568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_55
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 135
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba177c5f1836e8c0800000000000000
+      internalID: -3970424314134062410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_56
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 81
+        width: 109
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9490150b61b0d40800000000000000
+      internalID: 5551555912193886698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_57
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 144
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1367e3a704607ced0800000000000000
+      internalID: -2393937802925541839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_58
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 111
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 285fe59983dbd1310800000000000000
+      internalID: 1377465111834195330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_59
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 96
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a385bed405342b6e0800000000000000
+      internalID: -1823320886947915718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_60
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 87
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936bc0251eac8d3a0800000000000000
+      internalID: -6640334581464779207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_61
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 115
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa985a9f86fca7a0800000000000000
+      internalID: -6364441076751099229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_62
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 117
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeebfd63f4e92b2c0800000000000000
+      internalID: -4417294221436797206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_63
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 84
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893ef3038c19c5800800000000000000
+      internalID: 602516739149783960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_64
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 118
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a742be055e2b0a0800000000000000
+      internalID: -6867174346081404409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_65
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 124
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09bc188215f91a5f0800000000000000
+      internalID: -747140892246029424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_66
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 91
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1293b6ba3982ea900800000000000000
+      internalID: 697539606990240033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_67
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 118
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: def574b72b64622e0800000000000000
+      internalID: -2150954039636434963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_68
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 97
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1d744a84fc53470800000000000000
+      internalID: 8373826993066070486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_69
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 115
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4cd33c70bca92020800000000000000
+      internalID: 2317573357256825933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_70
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 85
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f70c324695fd1b0800000000000000
+      internalID: -5629682722558410862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_71
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 116
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2768975f6b21cba70800000000000000
+      internalID: 8843964345260541554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_72
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 90
+        width: 24
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf55970333e9e2840800000000000000
+      internalID: 5201268562353280507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_73
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 118
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbbc87506a6b37320800000000000000
+      internalID: 2554586237821832125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_74
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 117
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fbf332435c348470800000000000000
+      internalID: 8395901933616102390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_75
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 102
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9548933b49aacb000800000000000000
+      internalID: 53104851260376153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_76
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 116
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 753e88ebaeada4260800000000000000
+      internalID: 7082714065747370839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_77
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 98
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e1dbbfeb7f9e7f10800000000000000
+      internalID: 2269426616893166049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_78
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 74
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6767c90d3662e6810800000000000000
+      internalID: 1760386714491975286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_79
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 117
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3404c3465cb39480800000000000000
+      internalID: -8893557760436468676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_80
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 90
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08344162035f09650800000000000000
+      internalID: 6237755071054234496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_81
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 116
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292ae0ba4bafef8b0800000000000000
+      internalID: -5116376472775384430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_82
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 90
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b515389eb58298270800000000000000
+      internalID: 8253172167357976923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_83
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 60
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d580a07166c33a60800000000000000
+      internalID: 7652678313636300243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_84
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 72
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d431bf313106b1340800000000000000
+      internalID: 4835564259968226125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DriftShoryuken__dash_particle_85
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 70
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8cfb98292f2b5620800000000000000
+      internalID: 2763854650143407246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DriftShoryuken__dash_particle_0: -6197915954294129082
+      DriftShoryuken__dash_particle_1: 7820326711701016729
+      DriftShoryuken__dash_particle_10: -3746442398624852825
+      DriftShoryuken__dash_particle_11: -7567647621894314075
+      DriftShoryuken__dash_particle_12: 6842514875335538818
+      DriftShoryuken__dash_particle_13: -8865186825730709890
+      DriftShoryuken__dash_particle_14: 1824841586493219365
+      DriftShoryuken__dash_particle_15: 8738743200380572201
+      DriftShoryuken__dash_particle_16: 8454584690942664519
+      DriftShoryuken__dash_particle_17: 5015869893137904299
+      DriftShoryuken__dash_particle_18: 7828165988437336335
+      DriftShoryuken__dash_particle_19: -2609004709163311450
+      DriftShoryuken__dash_particle_2: -4253324149091647057
+      DriftShoryuken__dash_particle_20: 5162273231291137891
+      DriftShoryuken__dash_particle_21: -522344319732321288
+      DriftShoryuken__dash_particle_22: 7686697986772479430
+      DriftShoryuken__dash_particle_23: -2195413951580207623
+      DriftShoryuken__dash_particle_24: -8360091143326283129
+      DriftShoryuken__dash_particle_25: -7425428732735332684
+      DriftShoryuken__dash_particle_26: -8316146724848387357
+      DriftShoryuken__dash_particle_27: 6632815313822607184
+      DriftShoryuken__dash_particle_28: 5407942938292010389
+      DriftShoryuken__dash_particle_29: 6819561263679902946
+      DriftShoryuken__dash_particle_3: -8515142869137949675
+      DriftShoryuken__dash_particle_30: -8096129211041271127
+      DriftShoryuken__dash_particle_31: -5749096862247332560
+      DriftShoryuken__dash_particle_32: 3072953968155105686
+      DriftShoryuken__dash_particle_33: 1498240586489075113
+      DriftShoryuken__dash_particle_34: -8185466086698874925
+      DriftShoryuken__dash_particle_35: 8867599932625952417
+      DriftShoryuken__dash_particle_36: -482658690451192598
+      DriftShoryuken__dash_particle_37: 4718621683830944349
+      DriftShoryuken__dash_particle_38: -5124145353795295537
+      DriftShoryuken__dash_particle_39: 8095565699786869946
+      DriftShoryuken__dash_particle_4: -7930391497283890248
+      DriftShoryuken__dash_particle_40: 7329035068303224354
+      DriftShoryuken__dash_particle_41: 408406632273113855
+      DriftShoryuken__dash_particle_42: -6236198963952894122
+      DriftShoryuken__dash_particle_43: 8045637509964994766
+      DriftShoryuken__dash_particle_44: -8133828646468750059
+      DriftShoryuken__dash_particle_45: 2840382030356025463
+      DriftShoryuken__dash_particle_46: 2715783475892618133
+      DriftShoryuken__dash_particle_47: 3706352658774843807
+      DriftShoryuken__dash_particle_48: -6206150643931653299
+      DriftShoryuken__dash_particle_49: 869367963129202157
+      DriftShoryuken__dash_particle_5: -5802598789913298412
+      DriftShoryuken__dash_particle_50: 1179200036896832586
+      DriftShoryuken__dash_particle_51: 9003210380485873156
+      DriftShoryuken__dash_particle_52: 1582318470809713742
+      DriftShoryuken__dash_particle_53: 129349828871479121
+      DriftShoryuken__dash_particle_54: -6883891102299346568
+      DriftShoryuken__dash_particle_55: -3970424314134062410
+      DriftShoryuken__dash_particle_56: 5551555912193886698
+      DriftShoryuken__dash_particle_57: -2393937802925541839
+      DriftShoryuken__dash_particle_58: 1377465111834195330
+      DriftShoryuken__dash_particle_59: -1823320886947915718
+      DriftShoryuken__dash_particle_6: 6663802479809772261
+      DriftShoryuken__dash_particle_60: -6640334581464779207
+      DriftShoryuken__dash_particle_61: -6364441076751099229
+      DriftShoryuken__dash_particle_62: -4417294221436797206
+      DriftShoryuken__dash_particle_63: 602516739149783960
+      DriftShoryuken__dash_particle_64: -6867174346081404409
+      DriftShoryuken__dash_particle_65: -747140892246029424
+      DriftShoryuken__dash_particle_66: 697539606990240033
+      DriftShoryuken__dash_particle_67: -2150954039636434963
+      DriftShoryuken__dash_particle_68: 8373826993066070486
+      DriftShoryuken__dash_particle_69: 2317573357256825933
+      DriftShoryuken__dash_particle_7: -2711821523407874616
+      DriftShoryuken__dash_particle_70: -5629682722558410862
+      DriftShoryuken__dash_particle_71: 8843964345260541554
+      DriftShoryuken__dash_particle_72: 5201268562353280507
+      DriftShoryuken__dash_particle_73: 2554586237821832125
+      DriftShoryuken__dash_particle_74: 8395901933616102390
+      DriftShoryuken__dash_particle_75: 53104851260376153
+      DriftShoryuken__dash_particle_76: 7082714065747370839
+      DriftShoryuken__dash_particle_77: 2269426616893166049
+      DriftShoryuken__dash_particle_78: 1760386714491975286
+      DriftShoryuken__dash_particle_79: -8893557760436468676
+      DriftShoryuken__dash_particle_8: 2137088105893330622
+      DriftShoryuken__dash_particle_80: 6237755071054234496
+      DriftShoryuken__dash_particle_81: -5116376472775384430
+      DriftShoryuken__dash_particle_82: 8253172167357976923
+      DriftShoryuken__dash_particle_83: 7652678313636300243
+      DriftShoryuken__dash_particle_84: 4835564259968226125
+      DriftShoryuken__dash_particle_85: 2763854650143407246
+      DriftShoryuken__dash_particle_9: -7713163213823420432
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,96 @@
+{
+ "frames": [
+  {
+   "filename": "DarkArrowCharged__animatedSprite 0.ase",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 70,
+    "h": 146
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 70,
+    "h": 146
+   },
+   "sourceSize": {
+    "w": 70,
+    "h": 146
+   },
+   "duration": 29
+  },
+  {
+   "filename": "DarkArrowCharged__animatedSprite 1.ase",
+   "frame": {
+    "x": 70,
+    "y": 0,
+    "w": 70,
+    "h": 146
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 70,
+    "h": 146
+   },
+   "sourceSize": {
+    "w": 70,
+    "h": 146
+   },
+   "duration": 29
+  },
+  {
+   "filename": "DarkArrowCharged__animatedSprite 2.ase",
+   "frame": {
+    "x": 140,
+    "y": 0,
+    "w": 70,
+    "h": 146
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 70,
+    "h": 146
+   },
+   "sourceSize": {
+    "w": 70,
+    "h": 146
+   },
+   "duration": 29
+  }
+ ],
+ "meta": {
+  "app": "x8-godot-scene",
+  "image": "DarkArrowCharged__animatedSprite.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 210,
+   "h": 146
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "default",
+    "from": 0,
+    "to": 2,
+    "direction": "forward",
+    "color": "#000000ff"
+   }
+  ],
+  "godotAnimations": [
+   {
+    "name": "default",
+    "fps": 34.0,
+    "loop": true
+   }
+  ]
+ }
+}

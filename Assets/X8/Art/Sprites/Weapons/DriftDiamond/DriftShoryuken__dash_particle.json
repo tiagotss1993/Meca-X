@@ -1,0 +1,338 @@
+{
+ "frames": [
+  {
+   "filename": "DriftShoryuken__dash_particle 0.ase",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 177
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 177
+   },
+   "duration": 31
+  },
+  {
+   "filename": "DriftShoryuken__dash_particle 1.ase",
+   "frame": {
+    "x": 79,
+    "y": 0,
+    "w": 79,
+    "h": 177
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 177
+   },
+   "duration": 31
+  },
+  {
+   "filename": "DriftShoryuken__dash_particle 2.ase",
+   "frame": {
+    "x": 158,
+    "y": 0,
+    "w": 79,
+    "h": 177
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 177
+   },
+   "duration": 31
+  },
+  {
+   "filename": "DriftShoryuken__dash_particle 3.ase",
+   "frame": {
+    "x": 237,
+    "y": 0,
+    "w": 79,
+    "h": 177
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 177
+   },
+   "duration": 31
+  },
+  {
+   "filename": "DriftShoryuken__dash_particle 4.ase",
+   "frame": {
+    "x": 316,
+    "y": 0,
+    "w": 79,
+    "h": 177
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 177
+   },
+   "duration": 31
+  },
+  {
+   "filename": "DriftShoryuken__dash_particle 5.ase",
+   "frame": {
+    "x": 395,
+    "y": 0,
+    "w": 79,
+    "h": 177
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 177
+   },
+   "duration": 31
+  },
+  {
+   "filename": "DriftShoryuken__dash_particle 6.ase",
+   "frame": {
+    "x": 474,
+    "y": 0,
+    "w": 79,
+    "h": 177
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 177
+   },
+   "duration": 31
+  },
+  {
+   "filename": "DriftShoryuken__dash_particle 7.ase",
+   "frame": {
+    "x": 0,
+    "y": 177,
+    "w": 79,
+    "h": 177
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 177
+   },
+   "duration": 31
+  },
+  {
+   "filename": "DriftShoryuken__dash_particle 8.ase",
+   "frame": {
+    "x": 79,
+    "y": 177,
+    "w": 79,
+    "h": 177
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 177
+   },
+   "duration": 31
+  },
+  {
+   "filename": "DriftShoryuken__dash_particle 9.ase",
+   "frame": {
+    "x": 158,
+    "y": 177,
+    "w": 79,
+    "h": 177
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 177
+   },
+   "duration": 31
+  },
+  {
+   "filename": "DriftShoryuken__dash_particle 10.ase",
+   "frame": {
+    "x": 237,
+    "y": 177,
+    "w": 79,
+    "h": 177
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 177
+   },
+   "duration": 31
+  },
+  {
+   "filename": "DriftShoryuken__dash_particle 11.ase",
+   "frame": {
+    "x": 316,
+    "y": 177,
+    "w": 79,
+    "h": 177
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 177
+   },
+   "duration": 31
+  },
+  {
+   "filename": "DriftShoryuken__dash_particle 12.ase",
+   "frame": {
+    "x": 395,
+    "y": 177,
+    "w": 79,
+    "h": 177
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 177
+   },
+   "duration": 31
+  },
+  {
+   "filename": "DriftShoryuken__dash_particle 13.ase",
+   "frame": {
+    "x": 474,
+    "y": 177,
+    "w": 79,
+    "h": 177
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 79,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 177
+   },
+   "duration": 31
+  }
+ ],
+ "meta": {
+  "app": "x8-godot-scene",
+  "image": "DriftShoryuken__dash_particle.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 553,
+   "h": 354
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "default",
+    "from": 0,
+    "to": 13,
+    "direction": "forward",
+    "color": "#000000ff"
+   }
+  ],
+  "godotAnimations": [
+   {
+    "name": "default",
+    "fps": 32.0,
+    "loop": false
+   }
+  ]
+ }
+}
