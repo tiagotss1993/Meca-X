@@ -21,7 +21,10 @@ public class PlayerHurtboxRelay : MonoBehaviour, IDamageable
 
     void Deactivate() { foreach (var c in colliders) if (c) c.enabled = false; }
 
-    public void TakeDamage(float amount, Vector2 sourcePosition) { if (player) player.TakeDamage(amount, sourcePosition); }
+    public void TakeDamage(float amount, Vector2 sourcePosition) 
+    { 
+        if (player) player.TakeDamage(amount, sourcePosition); 
+    }
     public bool IsInvulnerable => player && player.IsInvulnerable;
     public PlayerController2D Character => player;
     public int FacingDirection => player ? player.Facing : 1;

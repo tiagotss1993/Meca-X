@@ -67,7 +67,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -81,7 +81,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -104,10 +104,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -145,243 +145,133 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: FireDashCharged__animatedSprite_0
+      name: FireDashCharged__animatedSprite_000
       rect:
         serializedVersion: 2
-        x: 1
-        y: 155
-        width: 10
-        height: 8
+        x: 96
+        y: 128
+        width: 96
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e6edf6388fea9eff0800000000000000
-      internalID: -6281542084075922
+      spriteID: d4200d3bb97418949971372ffcb00ce1
+      internalID: -501503240
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FireDashCharged__animatedSprite_1
-      rect:
-        serializedVersion: 2
-        x: 15
-        y: 127
-        width: 67
-        height: 59
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0d51bb1519c523a20800000000000000
-      internalID: 3040594477639734736
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: FireDashCharged__animatedSprite_2
-      rect:
-        serializedVersion: 2
-        x: 122
-        y: 145
-        width: 40
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6b5d896c432f5f070800000000000000
-      internalID: 8139678210026165686
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: FireDashCharged__animatedSprite_3
-      rect:
-        serializedVersion: 2
-        x: 17
-        y: 66
-        width: 65
-        height: 58
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: af2a64e0728c34dc0800000000000000
-      internalID: -3655858402425920774
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: FireDashCharged__animatedSprite_4
-      rect:
-        serializedVersion: 2
-        x: 107
-        y: 68
-        width: 70
-        height: 54
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6143244ba705e7b50800000000000000
-      internalID: 6592795392457454614
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: FireDashCharged__animatedSprite_5
-      rect:
-        serializedVersion: 2
-        x: 116
-        y: 120
-        width: 21
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a15508739a9a4c9f0800000000000000
-      internalID: -449047518584482534
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: FireDashCharged__animatedSprite_6
+      name: FireDashCharged__animatedSprite_001
       rect:
         serializedVersion: 2
         x: 0
-        y: 79
-        width: 19
-        height: 32
+        y: 64
+        width: 96
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 60a3e9ea6787df2b0800000000000000
-      internalID: -5549146714719503866
+      spriteID: 1ccbf4320d5eb5b4a984253aa2e530c9
+      internalID: 503869229
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FireDashCharged__animatedSprite_7
+      name: FireDashCharged__animatedSprite_002
       rect:
         serializedVersion: 2
-        x: 95
-        y: 86
-        width: 16
-        height: 18
+        x: 96
+        y: 64
+        width: 96
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 988850838384a2c10800000000000000
-      internalID: 2029513988379084937
+      spriteID: 23c2844e0436a57478332d2e8c3c24e9
+      internalID: 1561721417
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FireDashCharged__animatedSprite_8
+      name: FireDashCharged__animatedSprite_003
       rect:
         serializedVersion: 2
-        x: 115
-        y: 59
-        width: 22
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 516ebb0c798fad340800000000000000
-      internalID: 4889493676121384469
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: FireDashCharged__animatedSprite_9
-      rect:
-        serializedVersion: 2
-        x: 26
-        y: 17
-        width: 40
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0143c144444c1cdb0800000000000000
-      internalID: -4773318332556495856
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: FireDashCharged__animatedSprite_10
-      rect:
-        serializedVersion: 2
-        x: 95
+        x: 0
         y: 0
-        width: 77
-        height: 57
+        width: 96
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5dc21c2efc9ca9400800000000000000
-      internalID: 331799417264876757
+      spriteID: 8edf2a28a97442642af832e912c43443
+      internalID: 707063753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDashCharged__animatedSprite_004
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 96
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74583ad87b903164dab3906adcf882e5
+      internalID: -1329230192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDashCharged__animatedSprite_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 96
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 287ed0e6386bd054ea59aeba6fbadef3
+      internalID: 1918250265
       vertices: []
       indices: 
       edges: []
@@ -390,7 +280,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 6f10a12f4a73f2b4c9ac634dd389b3c9
     internalID: 0
     vertices: []
     indices: 
@@ -400,17 +290,12 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      FireDashCharged__animatedSprite_0: -6281542084075922
-      FireDashCharged__animatedSprite_1: 3040594477639734736
-      FireDashCharged__animatedSprite_10: 331799417264876757
-      FireDashCharged__animatedSprite_2: 8139678210026165686
-      FireDashCharged__animatedSprite_3: -3655858402425920774
-      FireDashCharged__animatedSprite_4: 6592795392457454614
-      FireDashCharged__animatedSprite_5: -449047518584482534
-      FireDashCharged__animatedSprite_6: -5549146714719503866
-      FireDashCharged__animatedSprite_7: 2029513988379084937
-      FireDashCharged__animatedSprite_8: 4889493676121384469
-      FireDashCharged__animatedSprite_9: -4773318332556495856
+      FireDashCharged__animatedSprite_000: -501503240
+      FireDashCharged__animatedSprite_001: 503869229
+      FireDashCharged__animatedSprite_002: 1561721417
+      FireDashCharged__animatedSprite_003: 707063753
+      FireDashCharged__animatedSprite_004: -1329230192
+      FireDashCharged__animatedSprite_005: 1918250265
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

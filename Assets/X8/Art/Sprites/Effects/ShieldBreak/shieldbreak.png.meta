@@ -85,7 +85,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -99,7 +99,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -122,10 +122,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -163,375 +163,221 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: shieldbreak_0
+      name: shieldbreak_000
       rect:
         serializedVersion: 2
-        x: 212
-        y: 448
-        width: 107
-        height: 108
+        x: 0
+        y: 384
+        width: 192
+        height: 192
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0c1b1e42316b47bf0800000000000000
-      internalID: -327436679551798848
+      spriteID: 387bc360318369c48948743f131c1468
+      internalID: -611101123
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: shieldbreak_1
+      name: shieldbreak_001
       rect:
         serializedVersion: 2
-        x: 398
-        y: 492
-        width: 70
-        height: 70
+        x: 192
+        y: 384
+        width: 192
+        height: 192
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 07eb1bac701e7f250800000000000000
-      internalID: 5978494453939289712
+      spriteID: 0d2f419bd18b6b349876cfc7d724453b
+      internalID: 404600029
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: shieldbreak_2
+      name: shieldbreak_002
       rect:
         serializedVersion: 2
-        x: 589
-        y: 538
-        width: 25
-        height: 25
+        x: 384
+        y: 384
+        width: 192
+        height: 192
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 821272441ee1754d0800000000000000
-      internalID: -3146011861835112152
+      spriteID: 0a1369b727b56134ab097b0b9d1596f4
+      internalID: -1772998263
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: shieldbreak_3
+      name: shieldbreak_003
       rect:
         serializedVersion: 2
-        x: 42
-        y: 447
-        width: 87
-        height: 87
+        x: 576
+        y: 384
+        width: 192
+        height: 192
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5b7dd0ca66b901410800000000000000
-      internalID: 1445826345661487029
+      spriteID: 1577dfeb8d8c6504abfe05127b0d8bb7
+      internalID: -2027961016
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: shieldbreak_4
+      name: shieldbreak_004
       rect:
         serializedVersion: 2
-        x: 426
-        y: 426
-        width: 44
-        height: 44
+        x: 0
+        y: 192
+        width: 192
+        height: 192
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1369e7fe7424d9050800000000000000
-      internalID: 5808871971105969713
+      spriteID: 1e8a4e013e68f1c4f901948b8112f39f
+      internalID: -2043907187
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: shieldbreak_5
+      name: shieldbreak_005
       rect:
         serializedVersion: 2
-        x: 596
-        y: 404
-        width: 130
-        height: 130
+        x: 192
+        y: 192
+        width: 192
+        height: 192
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fe039f51e09f4ee00800000000000000
-      internalID: 1073256450114531567
+      spriteID: 8da6b397c733cd849a8f9a6f985415d1
+      internalID: 1677885040
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: shieldbreak_6
+      name: shieldbreak_006
       rect:
         serializedVersion: 2
-        x: 12
-        y: 362
-        width: 10
-        height: 10
+        x: 384
+        y: 192
+        width: 192
+        height: 192
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b20bebb97ef83ce30800000000000000
-      internalID: 4522616675723292715
+      spriteID: 4a4a48419e125ee41a9b1a94e2d0e5d6
+      internalID: 1333564278
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: shieldbreak_7
+      name: shieldbreak_007
       rect:
         serializedVersion: 2
-        x: 14
-        y: 206
-        width: 158
-        height: 158
+        x: 576
+        y: 192
+        width: 192
+        height: 192
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 01f09dd6d0ef60d80800000000000000
-      internalID: -8284655130870477040
+      spriteID: 3a433087d1224974ab32ddd5d6448a5d
+      internalID: 369705957
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: shieldbreak_8
+      name: shieldbreak_008
       rect:
         serializedVersion: 2
-        x: 238
-        y: 212
-        width: 132
-        height: 158
+        x: 0
+        y: 0
+        width: 192
+        height: 192
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f16d3d69c90d449f0800000000000000
-      internalID: -485033488885230049
+      spriteID: aaafb8a2c1a950643b9adeb65b0f741a
+      internalID: -1882201052
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: shieldbreak_9
+      name: shieldbreak_009
       rect:
         serializedVersion: 2
-        x: 538
-        y: 346
-        width: 25
-        height: 25
+        x: 192
+        y: 0
+        width: 192
+        height: 192
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8e35ac36c7c122540800000000000000
-      internalID: 4981575458400916456
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: shieldbreak_10
-      rect:
-        serializedVersion: 2
-        x: 746
-        y: 362
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1f94c9d9996450ed0800000000000000
-      internalID: -2448473196817790479
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: shieldbreak_11
-      rect:
-        serializedVersion: 2
-        x: 430
-        y: 206
-        width: 132
-        height: 132
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3b9ffeb0bc73086a0800000000000000
-      internalID: -6449093321176385101
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: shieldbreak_12
-      rect:
-        serializedVersion: 2
-        x: 622
-        y: 238
-        width: 100
-        height: 100
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0396809dc5c9b01c0800000000000000
-      internalID: -4536360277053511376
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: shieldbreak_13
-      rect:
-        serializedVersion: 2
-        x: 205
-        y: 205
-        width: 25
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bf8eba1450f08a090800000000000000
-      internalID: -8023146220909500165
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: shieldbreak_14
-      rect:
-        serializedVersion: 2
-        x: 396
-        y: 204
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bacfa9c3df68bde10800000000000000
-      internalID: 2223519263239109803
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: shieldbreak_15
-      rect:
-        serializedVersion: 2
-        x: 730
-        y: 205
-        width: 25
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 901ded1fa26b28630800000000000000
-      internalID: 3927902120583287049
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: shieldbreak_16
-      rect:
-        serializedVersion: 2
-        x: 170
-        y: 12
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1096e33f180e045f0800000000000000
-      internalID: -774372287171368703
+      spriteID: 15bc6660519cd0f4db3b6156a58bea57
+      internalID: 424090507
       vertices: []
       indices: 
       edges: []
@@ -540,7 +386,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 4b928a39e62b1b5489267b9d653c4dd4
     internalID: 0
     vertices: []
     indices: 
@@ -550,23 +396,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      shieldbreak_0: -327436679551798848
-      shieldbreak_1: 5978494453939289712
-      shieldbreak_10: -2448473196817790479
-      shieldbreak_11: -6449093321176385101
-      shieldbreak_12: -4536360277053511376
-      shieldbreak_13: -8023146220909500165
-      shieldbreak_14: 2223519263239109803
-      shieldbreak_15: 3927902120583287049
-      shieldbreak_16: -774372287171368703
-      shieldbreak_2: -3146011861835112152
-      shieldbreak_3: 1445826345661487029
-      shieldbreak_4: 5808871971105969713
-      shieldbreak_5: 1073256450114531567
-      shieldbreak_6: 4522616675723292715
-      shieldbreak_7: -8284655130870477040
-      shieldbreak_8: -485033488885230049
-      shieldbreak_9: 4981575458400916456
+      shieldbreak_000: -611101123
+      shieldbreak_001: 404600029
+      shieldbreak_002: -1772998263
+      shieldbreak_003: -2027961016
+      shieldbreak_004: -2043907187
+      shieldbreak_005: 1677885040
+      shieldbreak_006: 1333564278
+      shieldbreak_007: 369705957
+      shieldbreak_008: -1882201052
+      shieldbreak_009: 424090507
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

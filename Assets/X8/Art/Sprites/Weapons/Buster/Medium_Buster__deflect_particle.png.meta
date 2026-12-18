@@ -52,7 +52,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -66,7 +66,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -89,10 +89,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -130,133 +130,199 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Medium_Buster__deflect_particle_0
+      name: Medium_Buster__deflect_particle_000
       rect:
         serializedVersion: 2
-        x: 3
-        y: 67
-        width: 26
-        height: 26
+        x: 0
+        y: 64
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bd189b868cbe51fa0800000000000000
-      internalID: -5830494896578264613
+      spriteID: 119d4b00c4fbd434aa2323cd94ef715d
+      internalID: -79718078
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Medium_Buster__deflect_particle_1
+      name: Medium_Buster__deflect_particle_001
       rect:
         serializedVersion: 2
-        x: 37
-        y: 69
-        width: 22
-        height: 22
+        x: 32
+        y: 64
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0d2cd794290aed220800000000000000
-      internalID: 2512622192277963472
+      spriteID: 1dd109d0470d5174283c4977f81c880e
+      internalID: -1782608028
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Medium_Buster__deflect_particle_2
+      name: Medium_Buster__deflect_particle_002
       rect:
         serializedVersion: 2
-        x: 71
-        y: 71
-        width: 18
-        height: 18
+        x: 64
+        y: 64
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c77b7008a25539b30800000000000000
-      internalID: 4292868510839191420
+      spriteID: 147745a77eeb4fd4fbb528af4146dee8
+      internalID: -513322899
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Medium_Buster__deflect_particle_3
+      name: Medium_Buster__deflect_particle_003
       rect:
         serializedVersion: 2
-        x: 3
-        y: 3
-        width: 26
-        height: 57
+        x: 0
+        y: 32
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 74299f392756be770800000000000000
-      internalID: 8641111852823712327
+      spriteID: 056b6c8ffb4d0c146af71100e7292740
+      internalID: -230698497
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Medium_Buster__deflect_particle_4
+      name: Medium_Buster__deflect_particle_004
       rect:
         serializedVersion: 2
-        x: 35
-        y: 3
-        width: 26
-        height: 58
+        x: 32
+        y: 32
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c4198bf00264569d0800000000000000
-      internalID: -2781740091314761396
+      spriteID: c84f468a941349a4ab6879067082eabe
+      internalID: -1692351768
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Medium_Buster__deflect_particle_5
+      name: Medium_Buster__deflect_particle_005
       rect:
         serializedVersion: 2
-        x: 67
-        y: 35
-        width: 26
-        height: 26
+        x: 64
+        y: 32
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 71c6aed0e4f0c8f30800000000000000
-      internalID: 4579051749044284439
+      spriteID: d478a7d6c88e50d45b45716749d7ab03
+      internalID: -820900080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medium_Buster__deflect_particle_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69bab9822d145ab449dedef42d4b95bf
+      internalID: -56286854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medium_Buster__deflect_particle_007
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cde43acfc7d5c5b4baeca0ed103211c4
+      internalID: -1812904194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medium_Buster__deflect_particle_008
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f245f280edff4d4590e7b9010495b1a
+      internalID: 1110163368
       vertices: []
       indices: 
       edges: []
@@ -265,7 +331,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e233ff9fcb945a429d4b241395e007c
     internalID: 0
     vertices: []
     indices: 
@@ -275,12 +341,15 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Medium_Buster__deflect_particle_0: -5830494896578264613
-      Medium_Buster__deflect_particle_1: 2512622192277963472
-      Medium_Buster__deflect_particle_2: 4292868510839191420
-      Medium_Buster__deflect_particle_3: 8641111852823712327
-      Medium_Buster__deflect_particle_4: -2781740091314761396
-      Medium_Buster__deflect_particle_5: 4579051749044284439
+      Medium_Buster__deflect_particle_000: -79718078
+      Medium_Buster__deflect_particle_001: -1782608028
+      Medium_Buster__deflect_particle_002: -513322899
+      Medium_Buster__deflect_particle_003: -230698497
+      Medium_Buster__deflect_particle_004: -1692351768
+      Medium_Buster__deflect_particle_005: -820900080
+      Medium_Buster__deflect_particle_006: -56286854
+      Medium_Buster__deflect_particle_007: -1812904194
+      Medium_Buster__deflect_particle_008: 1110163368
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

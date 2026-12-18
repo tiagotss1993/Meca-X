@@ -135,7 +135,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -158,7 +158,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 0
@@ -199,7 +199,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: laser_shot_0
+      name: laser_shot_000
       rect:
         serializedVersion: 2
         x: 0
@@ -212,16 +212,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f38d2a0749f509350800000000000000
-      internalID: 6021417792943872063
+      spriteID: 075ea0a8a60de764caf3e7eeb5062397
+      internalID: -22740483
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: laser_shot_1
+      name: laser_shot_001
       rect:
         serializedVersion: 2
         x: 80
@@ -234,16 +234,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 196181d7cd6b82290800000000000000
-      internalID: -7914875286995855727
+      spriteID: a3a02d6cf22f76a4199bcf6fee515e99
+      internalID: -1252753946
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: laser_shot_2
+      name: laser_shot_002
       rect:
         serializedVersion: 2
         x: 160
@@ -256,16 +256,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 10c167537312eaf10800000000000000
-      internalID: 2282798582127270913
+      spriteID: 83de6261d879e9e47acd468d07d37d39
+      internalID: 1791097998
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: laser_shot_3
+      name: laser_shot_003
       rect:
         serializedVersion: 2
         x: 240
@@ -278,16 +278,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f421a5defd18882d0800000000000000
-      internalID: -3276225930152242609
+      spriteID: 30c0ead44be9b4e4e89b48ed7c380f62
+      internalID: 733788130
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: laser_shot_4
+      name: laser_shot_004
       rect:
         serializedVersion: 2
         x: 0
@@ -300,16 +300,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 00a8fe988ea92ff30800000000000000
-      internalID: 4607915692290705920
+      spriteID: 3e0068e254579eb4784bfeeb153c16a2
+      internalID: -1439170840
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: laser_shot_5
+      name: laser_shot_005
       rect:
         serializedVersion: 2
         x: 80
@@ -322,16 +322,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5749cd3f82a8e2ae0800000000000000
-      internalID: -1572167311411080075
+      spriteID: 6d61f34bb957c404f9acb12ba061897b
+      internalID: -1438386164
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: laser_shot_6
+      name: laser_shot_006
       rect:
         serializedVersion: 2
         x: 160
@@ -344,16 +344,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 11940a14a69816a80800000000000000
-      internalID: -8475341934274000623
+      spriteID: 0a83f8b2d5669314096aa45d4c1b4dd9
+      internalID: 1290651633
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: laser_shot_7
+      name: laser_shot_007
       rect:
         serializedVersion: 2
         x: 240
@@ -366,16 +366,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b8c194c09d4cbe850800000000000000
-      internalID: 6407431331357727883
+      spriteID: cba1e0ff3e016054fbb6ed34554e1276
+      internalID: 1260796857
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: laser_shot_8
+      name: laser_shot_008
       rect:
         serializedVersion: 2
         x: 0
@@ -388,16 +388,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8d8393d2937df9000800000000000000
-      internalID: 44991161868826840
+      spriteID: 8e89d7ba2816a11418578fe666ea112c
+      internalID: 296099457
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: laser_shot_9
+      name: laser_shot_009
       rect:
         serializedVersion: 2
         x: 80
@@ -410,16 +410,38 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d11ccb8001c2e2c70800000000000000
-      internalID: 8948137957009441053
+      spriteID: 5dafa059ab690c7468b757669275e6ab
+      internalID: -2075767428
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: laser_shot_10
+      name: laser_shot_010
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdb0e8b3eacc97a478fe1e3ca9a9c900
+      internalID: 917588067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_shot_011
       rect:
         serializedVersion: 2
         x: 240
@@ -432,10 +454,10 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 992238654ad1e3200800000000000000
-      internalID: 161599228295193241
+      spriteID: e12dcae7c0764d3478216367436f49e3
+      internalID: -1567466635
       vertices: []
       indices: 
       edges: []
@@ -456,17 +478,18 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":3.0},"gridSpriteSize":{"x":80.0,"y":80.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      laser_shot_0: 6021417792943872063
-      laser_shot_1: -7914875286995855727
-      laser_shot_10: 161599228295193241
-      laser_shot_2: 2282798582127270913
-      laser_shot_3: -3276225930152242609
-      laser_shot_4: 4607915692290705920
-      laser_shot_5: -1572167311411080075
-      laser_shot_6: -8475341934274000623
-      laser_shot_7: 6407431331357727883
-      laser_shot_8: 44991161868826840
-      laser_shot_9: 8948137957009441053
+      laser_shot_000: -22740483
+      laser_shot_001: -1252753946
+      laser_shot_002: 1791097998
+      laser_shot_003: 733788130
+      laser_shot_004: -1439170840
+      laser_shot_005: -1438386164
+      laser_shot_006: 1290651633
+      laser_shot_007: 1260796857
+      laser_shot_008: 296099457
+      laser_shot_009: -2075767428
+      laser_shot_010: 917588067
+      laser_shot_011: -1567466635
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

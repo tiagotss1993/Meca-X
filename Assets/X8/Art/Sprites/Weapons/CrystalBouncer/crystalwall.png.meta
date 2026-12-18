@@ -82,7 +82,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -96,7 +96,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -119,10 +119,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -160,353 +160,353 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: crystalwall_0
+      name: crystalwall_000
       rect:
         serializedVersion: 2
-        x: 16
+        x: 0
         y: 240
-        width: 32
-        height: 32
+        width: 64
+        height: 80
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b880bcf417043ac80800000000000000
-      internalID: -8312729631781615477
+      spriteID: 50a40e27aa5dd7e4a8a6dfb40ca8f630
+      internalID: 1642516833
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: crystalwall_1
+      name: crystalwall_001
       rect:
         serializedVersion: 2
-        x: 72
-        y: 239
-        width: 48
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0c3bc55d9ed48b060800000000000000
-      internalID: 6969406090058183616
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: crystalwall_2
-      rect:
-        serializedVersion: 2
-        x: 143
+        x: 64
         y: 240
-        width: 34
-        height: 70
+        width: 64
+        height: 80
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1fb0c945ed0e6ed50800000000000000
-      internalID: 6766342735677623281
+      spriteID: 656da31804b1c394991ad8d5ff6b5a45
+      internalID: -1060184596
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: crystalwall_3
+      name: crystalwall_002
       rect:
         serializedVersion: 2
-        x: 207
+        x: 128
         y: 240
-        width: 34
-        height: 67
+        width: 64
+        height: 80
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6637f16800c2a4140800000000000000
-      internalID: 4704621141503734630
+      spriteID: 84e535e792a96cd489748fbd35fe028a
+      internalID: -898134974
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: crystalwall_4
+      name: crystalwall_003
       rect:
         serializedVersion: 2
-        x: 15
+        x: 192
+        y: 240
+        width: 64
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c6ede231338b74438a4b12db575ad65
+      internalID: 1043140214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystalwall_004
+      rect:
+        serializedVersion: 2
+        x: 0
         y: 160
-        width: 34
-        height: 67
+        width: 64
+        height: 80
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d29fcd3b288fa1a80800000000000000
-      internalID: -8495204506833979091
+      spriteID: afdf9b2985a9155439af9b748122a69e
+      internalID: 1310911269
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: crystalwall_5
+      name: crystalwall_005
       rect:
         serializedVersion: 2
-        x: 79
+        x: 64
         y: 160
-        width: 34
-        height: 67
+        width: 64
+        height: 80
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d6c0d1e8c4cc48bb0800000000000000
-      internalID: -4934594662517371795
+      spriteID: 721712c6c6e971a4bb22a3b7af8852ef
+      internalID: -131666902
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: crystalwall_6
+      name: crystalwall_006
       rect:
         serializedVersion: 2
-        x: 143
+        x: 128
         y: 160
-        width: 34
-        height: 67
+        width: 64
+        height: 80
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 414c2db3a2e68ecb0800000000000000
-      internalID: -4834493072310877164
+      spriteID: 747930ca8f64aa14a8b238de9869b421
+      internalID: -1788836832
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: crystalwall_7
+      name: crystalwall_007
       rect:
         serializedVersion: 2
-        x: 207
+        x: 192
         y: 160
-        width: 34
-        height: 67
+        width: 64
+        height: 80
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0a1b38953520627c0800000000000000
-      internalID: -4096584254039543392
+      spriteID: fcd7ada7b194fce479033b4072b1305b
+      internalID: -1730211772
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: crystalwall_8
+      name: crystalwall_009
       rect:
         serializedVersion: 2
-        x: 15
+        x: 0
         y: 80
-        width: 34
-        height: 67
+        width: 64
+        height: 80
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bda67f8f1b0be85e0800000000000000
-      internalID: -1905391313898476837
+      spriteID: baa0b9f3d5e9b7e4aa501f3b1c295b81
+      internalID: 815503905
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: crystalwall_9
+      name: crystalwall_010
       rect:
         serializedVersion: 2
-        x: 79
+        x: 64
         y: 80
-        width: 34
-        height: 67
+        width: 64
+        height: 80
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6576184933b005f30800000000000000
-      internalID: 4562158738689058646
+      spriteID: eb41545379957d945859baeebd51708a
+      internalID: -1246621501
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: crystalwall_10
+      name: crystalwall_011
       rect:
         serializedVersion: 2
-        x: 143
+        x: 128
         y: 80
-        width: 34
-        height: 67
+        width: 64
+        height: 80
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a0ee2290c965fb5d0800000000000000
-      internalID: -3044619594910994934
+      spriteID: fe6a97bc8ab09cd459bf5187576beef1
+      internalID: -511435865
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: crystalwall_11
+      name: crystalwall_012
       rect:
         serializedVersion: 2
-        x: 207
+        x: 192
         y: 80
-        width: 34
-        height: 67
+        width: 64
+        height: 80
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0d51eea417a54b0c0800000000000000
-      internalID: -4560921079984548400
+      spriteID: 2aad2ac4c66ca5f4a8718a42413c3e8b
+      internalID: -134419248
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: crystalwall_12
+      name: crystalwall_014
       rect:
         serializedVersion: 2
-        x: 15
+        x: 0
         y: 0
-        width: 34
-        height: 67
+        width: 64
+        height: 80
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c7cf57a61668aa840800000000000000
-      internalID: 5236145269727689852
+      spriteID: 572846c2d06f30e428b304a38cd2e6e5
+      internalID: 79718590
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: crystalwall_13
+      name: crystalwall_018
       rect:
         serializedVersion: 2
-        x: 78
+        x: 64
         y: 0
-        width: 34
-        height: 67
+        width: 64
+        height: 80
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c610518220bd4b890800000000000000
-      internalID: -7443083481827704468
+      spriteID: 54b0478c2f5e7484ba711d02bb4fce6e
+      internalID: 1703926007
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: crystalwall_14
+      name: crystalwall_019
       rect:
         serializedVersion: 2
-        x: 144
+        x: 128
         y: 0
-        width: 34
-        height: 67
+        width: 64
+        height: 80
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3b38dc390934da960800000000000000
-      internalID: 7614816833187447731
+      spriteID: 1e8c546ec32a57a41a942ad9ce83050e
+      internalID: -1110779296
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: crystalwall_15
+      name: crystalwall_020
       rect:
         serializedVersion: 2
-        x: 207
+        x: 192
         y: 0
-        width: 34
-        height: 67
+        width: 64
+        height: 80
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f1864fd8970af34b0800000000000000
-      internalID: -5458467779416659937
+      spriteID: a068b6314eeb65a499bbef11083fd950
+      internalID: 1233113675
       vertices: []
       indices: 
       edges: []
@@ -515,7 +515,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: a5bc061515b911f40947d06de12ecdb6
     internalID: 0
     vertices: []
     indices: 
@@ -525,22 +525,22 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      crystalwall_0: -8312729631781615477
-      crystalwall_1: 6969406090058183616
-      crystalwall_10: -3044619594910994934
-      crystalwall_11: -4560921079984548400
-      crystalwall_12: 5236145269727689852
-      crystalwall_13: -7443083481827704468
-      crystalwall_14: 7614816833187447731
-      crystalwall_15: -5458467779416659937
-      crystalwall_2: 6766342735677623281
-      crystalwall_3: 4704621141503734630
-      crystalwall_4: -8495204506833979091
-      crystalwall_5: -4934594662517371795
-      crystalwall_6: -4834493072310877164
-      crystalwall_7: -4096584254039543392
-      crystalwall_8: -1905391313898476837
-      crystalwall_9: 4562158738689058646
+      crystalwall_000: 1642516833
+      crystalwall_001: -1060184596
+      crystalwall_002: -898134974
+      crystalwall_003: 1043140214
+      crystalwall_004: 1310911269
+      crystalwall_005: -131666902
+      crystalwall_006: -1788836832
+      crystalwall_007: -1730211772
+      crystalwall_009: 815503905
+      crystalwall_010: -1246621501
+      crystalwall_011: -511435865
+      crystalwall_012: -134419248
+      crystalwall_014: 79718590
+      crystalwall_018: 1703926007
+      crystalwall_019: -1110779296
+      crystalwall_020: 1233113675
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

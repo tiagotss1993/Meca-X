@@ -83,7 +83,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 0
@@ -124,7 +124,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: icarus_lemon_0
+      name: icarus_lemon_000
       rect:
         serializedVersion: 2
         x: 0
@@ -137,16 +137,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c05f35547ca316b80800000000000000
-      internalID: -8403370802160601844
+      spriteID: 86ea5c2e49a73ed4682e2e954ad75bf7
+      internalID: -469987834
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: icarus_lemon_1
+      name: icarus_lemon_001
       rect:
         serializedVersion: 2
         x: 32
@@ -159,16 +159,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 126a900daebb783b0800000000000000
-      internalID: -5510229001877477855
+      spriteID: 7fecfe23427fc0c478242660c9ea3488
+      internalID: 224761224
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: icarus_lemon_2
+      name: icarus_lemon_002
       rect:
         serializedVersion: 2
         x: 0
@@ -181,16 +181,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 03c05b01b7b0994f0800000000000000
-      internalID: -821612833829221328
+      spriteID: 247513408218d5b4d96a7f593bf2d239
+      internalID: -2026562728
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: icarus_lemon_3
+      name: icarus_lemon_003
       rect:
         serializedVersion: 2
         x: 32
@@ -203,10 +203,10 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6b5d43ccdd5797120800000000000000
-      internalID: 2412088670907848118
+      spriteID: 0243e6b8924b0e14eb35d734e698008d
+      internalID: 1037413793
       vertices: []
       indices: 
       edges: []
@@ -227,10 +227,10 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":2.0,"y":2.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      icarus_lemon_0: -8403370802160601844
-      icarus_lemon_1: -5510229001877477855
-      icarus_lemon_2: -821612833829221328
-      icarus_lemon_3: 2412088670907848118
+      icarus_lemon_000: -469987834
+      icarus_lemon_001: 224761224
+      icarus_lemon_002: -2026562728
+      icarus_lemon_003: 1037413793
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

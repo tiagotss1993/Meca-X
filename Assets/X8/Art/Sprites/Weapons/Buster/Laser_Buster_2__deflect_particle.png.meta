@@ -46,7 +46,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -60,7 +60,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -83,10 +83,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -124,89 +124,89 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Laser_Buster_2__deflect_particle_0
+      name: Laser_Buster_2__deflect_particle_000
       rect:
         serializedVersion: 2
-        x: 23
-        y: 87
-        width: 18
-        height: 18
+        x: 0
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ca701274b8d4335b0800000000000000
-      internalID: -5389879068443211860
+      spriteID: 87a67d09740d0f246b2412316da8c916
+      internalID: -457562377
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Laser_Buster_2__deflect_particle_1
+      name: Laser_Buster_2__deflect_particle_001
       rect:
         serializedVersion: 2
-        x: 86
-        y: 87
-        width: 19
-        height: 19
+        x: 64
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3a658187d7d095840800000000000000
-      internalID: 5213212876194993827
+      spriteID: 8e227825f7672c74b82e97f0f8f21ed8
+      internalID: 168745167
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Laser_Buster_2__deflect_particle_2
+      name: Laser_Buster_2__deflect_particle_002
       rect:
         serializedVersion: 2
-        x: 21
-        y: 21
-        width: 22
-        height: 22
+        x: 0
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 79a409a2e6b3779a0800000000000000
-      internalID: -6235449814724621673
+      spriteID: f0eaad9b81e08104390da49632b1b523
+      internalID: 721180223
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Laser_Buster_2__deflect_particle_3
+      name: Laser_Buster_2__deflect_particle_003
       rect:
         serializedVersion: 2
-        x: 85
-        y: 21
-        width: 22
-        height: 22
+        x: 64
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9b651bf0934cc94e0800000000000000
-      internalID: -1973486787339659591
+      spriteID: c6cc0ef11b1bb594e91f2254ed0959f0
+      internalID: -1305319851
       vertices: []
       indices: 
       edges: []
@@ -215,7 +215,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: db51bc02c7ef51f4cbe5e60f80ddc343
     internalID: 0
     vertices: []
     indices: 
@@ -225,10 +225,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Laser_Buster_2__deflect_particle_0: -5389879068443211860
-      Laser_Buster_2__deflect_particle_1: 5213212876194993827
-      Laser_Buster_2__deflect_particle_2: -6235449814724621673
-      Laser_Buster_2__deflect_particle_3: -1973486787339659591
+      Laser_Buster_2__deflect_particle_000: -457562377
+      Laser_Buster_2__deflect_particle_001: 168745167
+      Laser_Buster_2__deflect_particle_002: 721180223
+      Laser_Buster_2__deflect_particle_003: -1305319851
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

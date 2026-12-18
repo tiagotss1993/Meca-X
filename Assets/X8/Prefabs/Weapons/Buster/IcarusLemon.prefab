@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &1756809985802898742
+--- !u!1 &3423095132665087016
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,11 +8,11 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 8445966378062267439}
-  - component: {fileID: 482769514893366285}
-  - component: {fileID: 2748825987276900476}
-  - component: {fileID: 8506913390890625368}
-  - component: {fileID: 5184842189244100970}
+  - component: {fileID: 8200569417994849129}
+  - component: {fileID: 5625064809487703306}
+  - component: {fileID: 3742025483001464270}
+  - component: {fileID: 678326846330618438}
+  - component: {fileID: 8955541087342816793}
   m_Layer: 0
   m_Name: IcarusLemon
   m_TagString: Untagged
@@ -20,13 +20,13 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &8445966378062267439
+--- !u!4 &8200569417994849129
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1756809985802898742}
+  m_GameObject: {fileID: 3423095132665087016}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -35,14 +35,14 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!212 &482769514893366285
+--- !u!212 &5625064809487703306
 SpriteRenderer:
   serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1756809985802898742}
+  m_GameObject: {fileID: 3423095132665087016}
   m_Enabled: 1
   m_CastShadows: 0
   m_ReceiveShadows: 0
@@ -95,13 +95,13 @@ SpriteRenderer:
   m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!61 &2748825987276900476
+--- !u!61 &3742025483001464270
 BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1756809985802898742}
+  m_GameObject: {fileID: 3423095132665087016}
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
@@ -141,14 +141,14 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.875, y: 1.625}
   m_EdgeRadius: 0
---- !u!50 &8506913390890625368
+--- !u!50 &678326846330618438
 Rigidbody2D:
   serializedVersion: 5
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1756809985802898742}
+  m_GameObject: {fileID: 3423095132665087016}
   m_BodyType: 1
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
@@ -168,13 +168,13 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!114 &5184842189244100970
+--- !u!114 &8955541087342816793
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1756809985802898742}
+  m_GameObject: {fileID: 3423095132665087016}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9ada0c4540634054ab919400818b2355, type: 3}
@@ -182,13 +182,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::X8BusterShot
   speed: 360
   damage: 4
-  lifetime: 0
-  destroyOnHit: 0
+  lifetime: 1.5
+  destroyOnHit: 1
   hitMask:
     serializedVersion: 2
     m_Bits: 0
   hitEffect: {fileID: 0}
-  hitEffectOffsetPixels: 0
+  hitEffectOffsetPixels: 14
   breakGuards: 0
   popInTime: 0.048
   groundMask:

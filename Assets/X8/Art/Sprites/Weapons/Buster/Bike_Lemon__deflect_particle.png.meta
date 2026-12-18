@@ -46,7 +46,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -60,7 +60,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -83,10 +83,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -124,89 +124,89 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Bike_Lemon__deflect_particle_0
+      name: Bike_Lemon__deflect_particle_000
       rect:
         serializedVersion: 2
-        x: 23
-        y: 87
-        width: 18
-        height: 18
+        x: 0
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 222b6c9d6e7a29200800000000000000
-      internalID: 185395144613605922
+      spriteID: 740df833275ed424483e19f7d57684af
+      internalID: -1640558400
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Bike_Lemon__deflect_particle_1
+      name: Bike_Lemon__deflect_particle_001
       rect:
         serializedVersion: 2
-        x: 86
-        y: 87
-        width: 19
-        height: 19
+        x: 64
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 504173d77f35b9d00800000000000000
-      internalID: 980469666306003973
+      spriteID: 6933dfb90c985ec4b8113dd6eac4154b
+      internalID: 261960135
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Bike_Lemon__deflect_particle_2
+      name: Bike_Lemon__deflect_particle_002
       rect:
         serializedVersion: 2
-        x: 21
-        y: 21
-        width: 22
-        height: 22
+        x: 0
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fd021003c316ba970800000000000000
-      internalID: 8767208010738114783
+      spriteID: eee6a7377c9c09040a813a3730e6b155
+      internalID: -2078920422
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Bike_Lemon__deflect_particle_3
+      name: Bike_Lemon__deflect_particle_003
       rect:
         serializedVersion: 2
-        x: 85
-        y: 21
-        width: 22
-        height: 22
+        x: 64
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a1f6a3aa355d640d0800000000000000
-      internalID: -3438826710135836902
+      spriteID: be7010b167a45ea4384d0c85b0076121
+      internalID: -116999291
       vertices: []
       indices: 
       edges: []
@@ -215,7 +215,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 8a730e2bb882ffa4fabf554c7d573979
     internalID: 0
     vertices: []
     indices: 
@@ -225,10 +225,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Bike_Lemon__deflect_particle_0: 185395144613605922
-      Bike_Lemon__deflect_particle_1: 980469666306003973
-      Bike_Lemon__deflect_particle_2: 8767208010738114783
-      Bike_Lemon__deflect_particle_3: -3438826710135836902
+      Bike_Lemon__deflect_particle_000: -1640558400
+      Bike_Lemon__deflect_particle_001: 261960135
+      Bike_Lemon__deflect_particle_002: -2078920422
+      Bike_Lemon__deflect_particle_003: -116999291
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

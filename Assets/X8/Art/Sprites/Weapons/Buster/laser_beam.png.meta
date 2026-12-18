@@ -57,7 +57,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -80,7 +80,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 0
@@ -121,7 +121,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: laser_beam_0
+      name: laser_beam_000
       rect:
         serializedVersion: 2
         x: 0
@@ -134,16 +134,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 19c290ddf0eb2d2a0800000000000000
-      internalID: -6714095119113835375
+      spriteID: 5a236b743d1b03d40956cfa6b90faf12
+      internalID: -326330167
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: laser_beam_1
+      name: laser_beam_001
       rect:
         serializedVersion: 2
         x: 32
@@ -156,16 +156,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4c248538a467f9310800000000000000
-      internalID: 1413978870420882116
+      spriteID: 4ae70d04cf2222d4f813c9a64e7edee6
+      internalID: -169200065
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: laser_beam_2
+      name: laser_beam_002
       rect:
         serializedVersion: 2
         x: 64
@@ -178,16 +178,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e9cc720d7d20c8910800000000000000
-      internalID: 1840849473621183646
+      spriteID: 8e3f09f1a365aaa45887fab77cb6b6a8
+      internalID: 1502984132
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: laser_beam_3
+      name: laser_beam_003
       rect:
         serializedVersion: 2
         x: 96
@@ -202,14 +202,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b633cc0efed6e4148b4e6247fbd0368d
-      internalID: -435597337
+      spriteID: f64314ab10bbb014083f81cb7d1474bb
+      internalID: -1311102939
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: laser_beam_4
+      name: laser_beam_005
       rect:
         serializedVersion: 2
         x: 0
@@ -224,14 +224,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 895ea6d56ffc14b4da7ba966d8a1777e
-      internalID: -1200631918
+      spriteID: 319fd4c78b8953241b9ed4773ff06e04
+      internalID: 419662329
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: laser_beam_5
+      name: laser_beam_006
       rect:
         serializedVersion: 2
         x: 32
@@ -246,14 +246,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9b9ced13fdb840f46a6f353ab6fefb1b
-      internalID: 657330735
+      spriteID: 41d370d395cf15545be9a8fd22dd8cb4
+      internalID: -1089505730
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: laser_beam_6
+      name: laser_beam_007
       rect:
         serializedVersion: 2
         x: 64
@@ -268,14 +268,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 92fbe9ef895a27642bda3c11ab695f77
-      internalID: 2093812965
+      spriteID: 9af976ec4f475204290dc818cd9a348f
+      internalID: -1279370193
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: laser_beam_7
+      name: laser_beam_008
       rect:
         serializedVersion: 2
         x: 96
@@ -290,14 +290,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 33ba4a1a622031e41889fe5701a235b8
-      internalID: -749852324
+      spriteID: 1e26e90ebdf84164080be56f3880988a
+      internalID: 86483109
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: laser_beam_8
+      name: laser_beam_009
       rect:
         serializedVersion: 2
         x: 0
@@ -312,14 +312,36 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9b9c1bc69c98dc949a33c397dd32d1be
-      internalID: -1612043316
+      spriteID: ed4629ef8ff999e4abd63abeb44e5823
+      internalID: 1523031847
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: laser_beam_9
+      name: laser_beam_010
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 192e01561ee3a714f9b5e77b974f1004
+      internalID: 1764618638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_011
       rect:
         serializedVersion: 2
         x: 64
@@ -334,8 +356,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d2d7d5f6d5a1cf84fadd85821afd7f65
-      internalID: -665458418
+      spriteID: b135ff61f5e59524b98de0a4fe9d4c20
+      internalID: -864644048
       vertices: []
       indices: 
       edges: []
@@ -356,16 +378,17 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      laser_beam_0: -6714095119113835375
-      laser_beam_1: 1413978870420882116
-      laser_beam_2: 1840849473621183646
-      laser_beam_3: -435597337
-      laser_beam_4: -1200631918
-      laser_beam_5: 657330735
-      laser_beam_6: 2093812965
-      laser_beam_7: -749852324
-      laser_beam_8: -1612043316
-      laser_beam_9: -665458418
+      laser_beam_000: -326330167
+      laser_beam_001: -169200065
+      laser_beam_002: 1502984132
+      laser_beam_003: -1311102939
+      laser_beam_005: 419662329
+      laser_beam_006: -1089505730
+      laser_beam_007: -1279370193
+      laser_beam_008: 86483109
+      laser_beam_009: 1523031847
+      laser_beam_010: 1764618638
+      laser_beam_011: -864644048
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -61,7 +61,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -75,7 +75,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -98,10 +98,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -139,51 +139,51 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Triad_Charged_Buster__deflect_particle_0
+      name: Triad_Charged_Buster__deflect_particle_000
       rect:
         serializedVersion: 2
-        x: 1
-        y: 65
-        width: 30
-        height: 30
+        x: 0
+        y: 64
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f6a71d24ec8e75dd0800000000000000
-      internalID: -2497271495771719057
+      spriteID: 250c69e54e435a44cbc3f4f2411d175e
+      internalID: 679989846
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Triad_Charged_Buster__deflect_particle_1
+      name: Triad_Charged_Buster__deflect_particle_001
       rect:
         serializedVersion: 2
-        x: 34
-        y: 66
-        width: 28
-        height: 28
+        x: 32
+        y: 64
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3311beed88c753250800000000000000
-      internalID: 5923777812173099315
+      spriteID: 9b8c1b3ecb72d6245910e39d4e28435a
+      internalID: -1343496268
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Triad_Charged_Buster__deflect_particle_2
+      name: Triad_Charged_Buster__deflect_particle_002
       rect:
         serializedVersion: 2
         x: 64
@@ -191,147 +191,147 @@ TextureImporter:
         width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4f2af3c6d13e6b8c0800000000000000
-      internalID: -3983747104852958476
+      spriteID: 0b4d5f909dfdfe8479a6139272994113
+      internalID: 553274941
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Triad_Charged_Buster__deflect_particle_3
+      name: Triad_Charged_Buster__deflect_particle_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 683fd5546240c6c4994bdf46b5f6bf8c
+      internalID: -1347460666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triad_Charged_Buster__deflect_particle_004
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7f2f83e7ca2ce2479fda45698915ac8
+      internalID: -830144300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triad_Charged_Buster__deflect_particle_005
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c175b2ef17093174fb9f627f56795f31
+      internalID: -1898543893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Triad_Charged_Buster__deflect_particle_006
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 96
-        height: 65
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 30211dcd7d6e729a0800000000000000
-      internalID: -6257779342410968573
+      spriteID: 1131200bfd3b51a4b93af8cad560f407
+      internalID: 912173008
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Triad_Charged_Buster__deflect_particle_4
+      name: Triad_Charged_Buster__deflect_particle_007
       rect:
         serializedVersion: 2
-        x: 1
-        y: 22
-        width: 7
-        height: 8
+        x: 32
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1ef26612af64e4150800000000000000
-      internalID: 5858698205371707361
+      spriteID: a6dc684b7c6e3034dae164af1e800cdd
+      internalID: -1374180035
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Triad_Charged_Buster__deflect_particle_5
+      name: Triad_Charged_Buster__deflect_particle_008
       rect:
         serializedVersion: 2
-        x: 1
-        y: 1
-        width: 9
-        height: 9
+        x: 64
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5c6ae815d3d27ef00800000000000000
-      internalID: 1145934371573638853
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Triad_Charged_Buster__deflect_particle_6
-      rect:
-        serializedVersion: 2
-        x: 13
-        y: 13
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e1e7528ffab452040800000000000000
-      internalID: 4622183811720248862
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Triad_Charged_Buster__deflect_particle_7
-      rect:
-        serializedVersion: 2
-        x: 22
-        y: 1
-        width: 9
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8f45f5e65ce833e90800000000000000
-      internalID: -7047132013293251336
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Triad_Charged_Buster__deflect_particle_8
-      rect:
-        serializedVersion: 2
-        x: 24
-        y: 22
-        width: 7
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6f62e1afaa974fe10800000000000000
-      internalID: 2230541490702919414
+      spriteID: feb74d16a08187b4085eb747bdadfae9
+      internalID: -1545562166
       vertices: []
       indices: 
       edges: []
@@ -340,7 +340,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 8410f50c3a0284b4c8e9c7819822ca70
     internalID: 0
     vertices: []
     indices: 
@@ -350,15 +350,15 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Triad_Charged_Buster__deflect_particle_0: -2497271495771719057
-      Triad_Charged_Buster__deflect_particle_1: 5923777812173099315
-      Triad_Charged_Buster__deflect_particle_2: -3983747104852958476
-      Triad_Charged_Buster__deflect_particle_3: -6257779342410968573
-      Triad_Charged_Buster__deflect_particle_4: 5858698205371707361
-      Triad_Charged_Buster__deflect_particle_5: 1145934371573638853
-      Triad_Charged_Buster__deflect_particle_6: 4622183811720248862
-      Triad_Charged_Buster__deflect_particle_7: -7047132013293251336
-      Triad_Charged_Buster__deflect_particle_8: 2230541490702919414
+      Triad_Charged_Buster__deflect_particle_000: 679989846
+      Triad_Charged_Buster__deflect_particle_001: -1343496268
+      Triad_Charged_Buster__deflect_particle_002: 553274941
+      Triad_Charged_Buster__deflect_particle_003: -1347460666
+      Triad_Charged_Buster__deflect_particle_004: -830144300
+      Triad_Charged_Buster__deflect_particle_005: -1898543893
+      Triad_Charged_Buster__deflect_particle_006: 912173008
+      Triad_Charged_Buster__deflect_particle_007: -1374180035
+      Triad_Charged_Buster__deflect_particle_008: -1545562166
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -61,7 +61,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -75,7 +75,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -98,10 +98,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -139,51 +139,51 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Charged_Buster__deflect_particle_0
+      name: Charged_Buster__deflect_particle_000
       rect:
         serializedVersion: 2
-        x: 1
-        y: 65
-        width: 30
-        height: 30
+        x: 0
+        y: 64
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 87e5f82cb504e9d10800000000000000
-      internalID: 2134214036270571128
+      spriteID: 6761a26709f14fe43940c63a80cffa74
+      internalID: 762518729
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Charged_Buster__deflect_particle_1
+      name: Charged_Buster__deflect_particle_001
       rect:
         serializedVersion: 2
-        x: 34
-        y: 66
-        width: 28
-        height: 28
+        x: 32
+        y: 64
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6801db5216cc35f30800000000000000
-      internalID: 4563215565073485958
+      spriteID: e01a7806e3898404fb04020f3d164c70
+      internalID: -1745601736
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Charged_Buster__deflect_particle_2
+      name: Charged_Buster__deflect_particle_002
       rect:
         serializedVersion: 2
         x: 64
@@ -191,147 +191,147 @@ TextureImporter:
         width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a213b60dc1190daf0800000000000000
-      internalID: -373639216129953494
+      spriteID: ee4642c036722d947a7c70aa40efa5dd
+      internalID: -40653350
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Charged_Buster__deflect_particle_3
+      name: Charged_Buster__deflect_particle_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1ec16b4e0b10a141aabce7780d6d4ac
+      internalID: 639211120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Charged_Buster__deflect_particle_004
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8df27885e40ac0f45ad15e33db559d84
+      internalID: -1858369566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Charged_Buster__deflect_particle_005
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e11e3f0a07ba4c04ebac84ad99cef7f6
+      internalID: 653903961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Charged_Buster__deflect_particle_006
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 96
-        height: 65
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 42b20aa9fa053c140800000000000000
-      internalID: 4738719948067580708
+      spriteID: 017454852f6463d40ae8644d11b06df9
+      internalID: 886627395
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Charged_Buster__deflect_particle_4
+      name: Charged_Buster__deflect_particle_007
       rect:
         serializedVersion: 2
-        x: 1
-        y: 22
-        width: 7
-        height: 8
+        x: 32
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fa3df877827b77f00800000000000000
-      internalID: 1114560817229976495
+      spriteID: 481581d6166ac574fa5929a05b99df21
+      internalID: 2020808787
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Charged_Buster__deflect_particle_5
+      name: Charged_Buster__deflect_particle_008
       rect:
         serializedVersion: 2
-        x: 1
-        y: 1
-        width: 9
-        height: 9
+        x: 64
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bf1648bf6e7f40e90800000000000000
-      internalID: -7060245744375799301
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Charged_Buster__deflect_particle_6
-      rect:
-        serializedVersion: 2
-        x: 13
-        y: 13
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 59485ca1c7303a3d0800000000000000
-      internalID: -3196707478942940011
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Charged_Buster__deflect_particle_7
-      rect:
-        serializedVersion: 2
-        x: 22
-        y: 1
-        width: 9
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 14f481dbfd77b1d10800000000000000
-      internalID: 2097401854304997185
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Charged_Buster__deflect_particle_8
-      rect:
-        serializedVersion: 2
-        x: 24
-        y: 22
-        width: 7
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 158d1431247a0ed50800000000000000
-      internalID: 6764590542543247441
+      spriteID: 391b9212e9cf0e84f81accaf2f81c0b4
+      internalID: 2141943392
       vertices: []
       indices: 
       edges: []
@@ -340,7 +340,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 05244766682e8bf42b930aa01dfa8871
     internalID: 0
     vertices: []
     indices: 
@@ -350,15 +350,15 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Charged_Buster__deflect_particle_0: 2134214036270571128
-      Charged_Buster__deflect_particle_1: 4563215565073485958
-      Charged_Buster__deflect_particle_2: -373639216129953494
-      Charged_Buster__deflect_particle_3: 4738719948067580708
-      Charged_Buster__deflect_particle_4: 1114560817229976495
-      Charged_Buster__deflect_particle_5: -7060245744375799301
-      Charged_Buster__deflect_particle_6: -3196707478942940011
-      Charged_Buster__deflect_particle_7: 2097401854304997185
-      Charged_Buster__deflect_particle_8: 6764590542543247441
+      Charged_Buster__deflect_particle_000: 762518729
+      Charged_Buster__deflect_particle_001: -1745601736
+      Charged_Buster__deflect_particle_002: -40653350
+      Charged_Buster__deflect_particle_003: 639211120
+      Charged_Buster__deflect_particle_004: -1858369566
+      Charged_Buster__deflect_particle_005: 653903961
+      Charged_Buster__deflect_particle_006: 886627395
+      Charged_Buster__deflect_particle_007: 2020808787
+      Charged_Buster__deflect_particle_008: 2141943392
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

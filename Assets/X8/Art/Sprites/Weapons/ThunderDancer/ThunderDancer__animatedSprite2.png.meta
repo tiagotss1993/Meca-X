@@ -46,7 +46,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -60,7 +60,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -83,10 +83,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -124,89 +124,89 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ThunderDancer__animatedSprite2_0
+      name: ThunderDancer__animatedSprite2_000
       rect:
         serializedVersion: 2
-        x: 2
-        y: 33
-        width: 28
-        height: 28
+        x: 0
+        y: 32
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 07eaf641a217987c0800000000000000
-      internalID: -4068596362807103888
+      spriteID: 42d12e102be49914782a2acbd4094c84
+      internalID: 1584325720
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ThunderDancer__animatedSprite2_1
+      name: ThunderDancer__animatedSprite2_001
       rect:
         serializedVersion: 2
-        x: 38
-        y: 38
-        width: 20
-        height: 20
+        x: 32
+        y: 32
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7b8ee4b37bf9690f0800000000000000
-      internalID: -1110524648777389897
+      spriteID: 47b77452a1698aa4e81e21a676312a26
+      internalID: -895975889
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ThunderDancer__animatedSprite2_2
+      name: ThunderDancer__animatedSprite2_003
       rect:
         serializedVersion: 2
-        x: 7
-        y: 7
-        width: 18
-        height: 18
+        x: 0
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2aa810ee1fd42dfc0800000000000000
-      internalID: -3471626661273695582
+      spriteID: 21c52dade4a22e8498a706de67bd5994
+      internalID: -1617529649
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ThunderDancer__animatedSprite2_3
+      name: ThunderDancer__animatedSprite2_005
       rect:
         serializedVersion: 2
-        x: 41
-        y: 9
-        width: 14
-        height: 14
+        x: 32
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 78ab55bf34f0ac920800000000000000
-      internalID: 3011236085504522887
+      spriteID: 6a6458aa12ca2634a82274ed917a1fd6
+      internalID: -1723812884
       vertices: []
       indices: 
       edges: []
@@ -215,7 +215,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 901c97b2631b9e64f952a87e19c36a7a
     internalID: 0
     vertices: []
     indices: 
@@ -225,10 +225,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ThunderDancer__animatedSprite2_0: -4068596362807103888
-      ThunderDancer__animatedSprite2_1: -1110524648777389897
-      ThunderDancer__animatedSprite2_2: -3471626661273695582
-      ThunderDancer__animatedSprite2_3: 3011236085504522887
+      ThunderDancer__animatedSprite2_000: 1584325720
+      ThunderDancer__animatedSprite2_001: -895975889
+      ThunderDancer__animatedSprite2_003: -1617529649
+      ThunderDancer__animatedSprite2_005: -1723812884
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

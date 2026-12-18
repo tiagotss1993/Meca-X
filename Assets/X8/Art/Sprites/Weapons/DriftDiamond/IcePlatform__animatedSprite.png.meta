@@ -76,7 +76,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -90,7 +90,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -113,10 +113,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -154,309 +154,243 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: IcePlatform__animatedSprite_0
+      name: IcePlatform__animatedSprite_000
       rect:
         serializedVersion: 2
-        x: 16
-        y: 102
-        width: 32
-        height: 20
+        x: 64
+        y: 48
+        width: 64
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7494e72db0f3f5b60800000000000000
-      internalID: 7736972004854483271
+      spriteID: 75bc2b79f8a237f4490c9afdbcd50268
+      internalID: 1874583883
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: IcePlatform__animatedSprite_1
+      name: IcePlatform__animatedSprite_001
       rect:
         serializedVersion: 2
-        x: 77
-        y: 110
-        width: 12
-        height: 16
+        x: 128
+        y: 48
+        width: 64
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ec9aaaf08a8d00390800000000000000
-      internalID: -7854039533805196850
+      spriteID: 14b097f3b44aa3245a287f876e7ea33c
+      internalID: 1236015625
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: IcePlatform__animatedSprite_2
+      name: IcePlatform__animatedSprite_002
       rect:
         serializedVersion: 2
-        x: 93
-        y: 112
-        width: 24
-        height: 22
+        x: 192
+        y: 48
+        width: 64
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 418ff07b261bbc7f0800000000000000
-      internalID: -591183888532899820
+      spriteID: b2c0d3c4d99e1884989b2dbb8d15d983
+      internalID: -930520961
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: IcePlatform__animatedSprite_3
+      name: IcePlatform__animatedSprite_003
       rect:
         serializedVersion: 2
-        x: 137
-        y: 99
-        width: 41
-        height: 29
+        x: 0
+        y: 0
+        width: 64
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 70be58c857a542050800000000000000
-      internalID: 5774840083111078663
+      spriteID: 440d13d4396e6074e822cb66a32d1cc5
+      internalID: -999168629
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: IcePlatform__animatedSprite_4
+      name: IcePlatform__animatedSprite_004
       rect:
         serializedVersion: 2
-        x: 165
-        y: 120
-        width: 19
-        height: 16
+        x: 64
+        y: 0
+        width: 64
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 802342983035938b0800000000000000
-      internalID: -5172011422407446008
+      spriteID: 2586d087d4838e146ad94537e582d8dd
+      internalID: 625657767
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: IcePlatform__animatedSprite_5
+      name: IcePlatform__animatedSprite_005
       rect:
         serializedVersion: 2
-        x: 199
-        y: 99
-        width: 49
-        height: 37
+        x: 128
+        y: 0
+        width: 64
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f4db87e356b6fe3e0800000000000000
-      internalID: -2022279625082094257
+      spriteID: 87c1014051a12b4479f53cbf50f02b31
+      internalID: 564401827
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: IcePlatform__animatedSprite_6
+      name: IcePlatform__animatedSprite_006
       rect:
         serializedVersion: 2
-        x: 78
-        y: 99
-        width: 36
-        height: 14
+        x: 0
+        y: 96
+        width: 64
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cf49c7a2418d41210800000000000000
-      internalID: 1302903773340669180
+      spriteID: 7a1c88eb951c2ec46b4de120fba7d410
+      internalID: -1825996637
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: IcePlatform__animatedSprite_7
+      name: IcePlatform__animatedSprite_007
       rect:
         serializedVersion: 2
-        x: 7
-        y: 51
-        width: 49
-        height: 36
+        x: 64
+        y: 96
+        width: 64
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: dfe5dec983657e490800000000000000
-      internalID: -7717104635325096195
+      spriteID: 949f4865b17a22b4a8276b3c284458c7
+      internalID: 1451644846
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: IcePlatform__animatedSprite_8
+      name: IcePlatform__animatedSprite_008
       rect:
         serializedVersion: 2
-        x: 78
-        y: 50
-        width: 36
-        height: 19
+        x: 128
+        y: 96
+        width: 64
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 10a4db26504625720800000000000000
-      internalID: 2833437089863649793
+      spriteID: 16406a7aa0cdcd94bb04b5ae20e29ec5
+      internalID: -1767082238
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: IcePlatform__animatedSprite_9
+      name: IcePlatform__animatedSprite_009
       rect:
         serializedVersion: 2
-        x: 142
-        y: 50
-        width: 36
-        height: 19
+        x: 192
+        y: 96
+        width: 64
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3bf65a76121402ad0800000000000000
-      internalID: -2729109762457899085
+      spriteID: 5a8142383e5f3e04dafaf88d465fc9e2
+      internalID: 462098607
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: IcePlatform__animatedSprite_10
+      name: IcePlatform__animatedSprite_010
       rect:
         serializedVersion: 2
-        x: 206
-        y: 50
-        width: 36
-        height: 19
+        x: 0
+        y: 48
+        width: 64
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fb6d4a7237c7b81b0800000000000000
-      internalID: -5653288073205328193
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: IcePlatform__animatedSprite_11
-      rect:
-        serializedVersion: 2
-        x: 14
-        y: 2
-        width: 36
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 86da34084be8c2e50800000000000000
-      internalID: 6785955644437671272
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: IcePlatform__animatedSprite_12
-      rect:
-        serializedVersion: 2
-        x: 78
-        y: 2
-        width: 36
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0598a74b048c1c500800000000000000
-      internalID: 414832820926187856
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: IcePlatform__animatedSprite_13
-      rect:
-        serializedVersion: 2
-        x: 142
-        y: 2
-        width: 36
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3dc8b48dcc65efd80800000000000000
-      internalID: -8215033232475058989
+      spriteID: e2c1ecf06bc4f0e46ba62d0cab81f505
+      internalID: 280004452
       vertices: []
       indices: 
       edges: []
@@ -465,7 +399,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: ed1ecc11de6072642b7ded5dd01e6174
     internalID: 0
     vertices: []
     indices: 
@@ -475,20 +409,17 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      IcePlatform__animatedSprite_0: 7736972004854483271
-      IcePlatform__animatedSprite_1: -7854039533805196850
-      IcePlatform__animatedSprite_10: -5653288073205328193
-      IcePlatform__animatedSprite_11: 6785955644437671272
-      IcePlatform__animatedSprite_12: 414832820926187856
-      IcePlatform__animatedSprite_13: -8215033232475058989
-      IcePlatform__animatedSprite_2: -591183888532899820
-      IcePlatform__animatedSprite_3: 5774840083111078663
-      IcePlatform__animatedSprite_4: -5172011422407446008
-      IcePlatform__animatedSprite_5: -2022279625082094257
-      IcePlatform__animatedSprite_6: 1302903773340669180
-      IcePlatform__animatedSprite_7: -7717104635325096195
-      IcePlatform__animatedSprite_8: 2833437089863649793
-      IcePlatform__animatedSprite_9: -2729109762457899085
+      IcePlatform__animatedSprite_000: 1874583883
+      IcePlatform__animatedSprite_001: 1236015625
+      IcePlatform__animatedSprite_002: -930520961
+      IcePlatform__animatedSprite_003: -999168629
+      IcePlatform__animatedSprite_004: 625657767
+      IcePlatform__animatedSprite_005: 564401827
+      IcePlatform__animatedSprite_006: -1825996637
+      IcePlatform__animatedSprite_007: 1451644846
+      IcePlatform__animatedSprite_008: -1767082238
+      IcePlatform__animatedSprite_009: 462098607
+      IcePlatform__animatedSprite_010: 280004452
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

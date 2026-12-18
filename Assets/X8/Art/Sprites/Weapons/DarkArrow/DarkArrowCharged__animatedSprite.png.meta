@@ -43,7 +43,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -57,7 +57,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -80,10 +80,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -121,67 +121,67 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: DarkArrowCharged__animatedSprite_0
+      name: DarkArrowCharged__animatedSprite_000
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 71
+        width: 70
         height: 146
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 033e825c2097ba730800000000000000
-      internalID: 4011432945908245296
+      spriteID: 030e43925c29b9f4cb0a5fa06f9fecda
+      internalID: -900932129
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DarkArrowCharged__animatedSprite_1
+      name: DarkArrowCharged__animatedSprite_001
       rect:
         serializedVersion: 2
-        x: 69
+        x: 70
         y: 0
-        width: 66
+        width: 70
         height: 146
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0688b0e7d6258afe0800000000000000
-      internalID: -1177600672337786784
+      spriteID: dce37d7895b37874bbe81a8137e6e59d
+      internalID: 670084156
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DarkArrowCharged__animatedSprite_2
+      name: DarkArrowCharged__animatedSprite_002
       rect:
         serializedVersion: 2
-        x: 139
-        y: 10
-        width: 64
-        height: 126
+        x: 140
+        y: 0
+        width: 70
+        height: 146
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4e3f51b48669b3110800000000000000
-      internalID: 1241751496951198692
+      spriteID: 12ae23005b569b8478cc8c9c28026364
+      internalID: -908628943
       vertices: []
       indices: 
       edges: []
@@ -190,7 +190,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 90466406d0cd82d4b81e96eae840c0a4
     internalID: 0
     vertices: []
     indices: 
@@ -200,9 +200,9 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      DarkArrowCharged__animatedSprite_0: 4011432945908245296
-      DarkArrowCharged__animatedSprite_1: -1177600672337786784
-      DarkArrowCharged__animatedSprite_2: 1241751496951198692
+      DarkArrowCharged__animatedSprite_000: -900932129
+      DarkArrowCharged__animatedSprite_001: 670084156
+      DarkArrowCharged__animatedSprite_002: -908628943
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -268,7 +268,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -282,7 +282,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -305,10 +305,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -346,1717 +346,221 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: optic_target_0
+      name: optic_target_000
       rect:
         serializedVersion: 2
-        x: 20
-        y: 162
-        width: 10
-        height: 10
+        x: 0
+        y: 128
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9f5fee6e513909380800000000000000
-      internalID: -8966505135816641031
+      spriteID: fc5b4e3e925c2414990e61bb380d90dc
+      internalID: 1941392764
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: optic_target_1
+      name: optic_target_001
       rect:
         serializedVersion: 2
-        x: 25
-        y: 152
-        width: 15
-        height: 15
+        x: 64
+        y: 128
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: aedadabc2ef1e2f20800000000000000
-      internalID: 3399689827651530218
+      spriteID: cf0d220cccd58e5489f3052ad0410a4d
+      internalID: -920088651
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: optic_target_2
+      name: optic_target_002
       rect:
         serializedVersion: 2
-        x: 35
-        y: 162
-        width: 10
-        height: 10
+        x: 128
+        y: 128
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 156ff73db721fc590800000000000000
-      internalID: -7651876918840527279
+      spriteID: 0cef7c4d676c70e4f918f327cdc9ee63
+      internalID: -1729793167
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: optic_target_3
+      name: optic_target_003
       rect:
         serializedVersion: 2
-        x: 84
-        y: 162
-        width: 10
-        height: 10
+        x: 192
+        y: 128
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c4b0ef96d8108b600800000000000000
-      internalID: 484138666822601548
+      spriteID: f9d4ae6d37b4db94198cc5fc351b830d
+      internalID: -251784722
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: optic_target_4
+      name: optic_target_004
       rect:
         serializedVersion: 2
-        x: 89
-        y: 152
-        width: 15
-        height: 15
+        x: 0
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7b32b664dce2ac5d0800000000000000
-      internalID: -3041567139150748745
+      spriteID: 69d7381d9cec85e419a2702b623ecf47
+      internalID: 464201492
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: optic_target_5
+      name: optic_target_005
       rect:
         serializedVersion: 2
-        x: 99
-        y: 162
-        width: 10
-        height: 10
+        x: 64
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4bf0beae8d13004d0800000000000000
-      internalID: -3170479329944858700
+      spriteID: e2a4358a19ae9ec46a2fcb36c0ad9964
+      internalID: 713410965
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: optic_target_6
+      name: optic_target_006
       rect:
         serializedVersion: 2
-        x: 148
-        y: 162
-        width: 10
-        height: 10
+        x: 128
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e619a0a83f21f7c10800000000000000
-      internalID: 2053380792306536814
+      spriteID: eca5636162a5ebe4983917f4f0267a25
+      internalID: -218970294
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: optic_target_7
+      name: optic_target_007
       rect:
         serializedVersion: 2
-        x: 153
-        y: 152
-        width: 15
-        height: 15
+        x: 192
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cc2144718efdf1370800000000000000
-      internalID: 8295595226555486924
+      spriteID: 73f06a17313bcd449a21abfb1dbb1008
+      internalID: -1635442996
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: optic_target_8
+      name: optic_target_008
       rect:
         serializedVersion: 2
-        x: 163
-        y: 162
-        width: 10
-        height: 10
+        x: 0
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7231950c55e4d3180800000000000000
-      internalID: -9134058339031248089
+      spriteID: 2ac8f48a97789434c914dc22925b5adc
+      internalID: -328103530
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: optic_target_9
+      name: optic_target_009
       rect:
         serializedVersion: 2
-        x: 211
-        y: 163
-        width: 10
-        height: 10
+        x: 64
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e4dc3112b954ad3f0800000000000000
-      internalID: -875310644992946866
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_10
-      rect:
-        serializedVersion: 2
-        x: 217
-        y: 152
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0e800363cadcf3a60800000000000000
-      internalID: 7656064031080319200
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_11
-      rect:
-        serializedVersion: 2
-        x: 228
-        y: 163
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 811202338d2df6d50800000000000000
-      internalID: 6732831793954693400
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_12
-      rect:
-        serializedVersion: 2
-        x: 20
-        y: 147
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 971b4d8d0f177a550800000000000000
-      internalID: 6172027093578461561
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_13
-      rect:
-        serializedVersion: 2
-        x: 35
-        y: 147
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 16dcddc1572ecfc10800000000000000
-      internalID: 2088793319816416609
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_14
-      rect:
-        serializedVersion: 2
-        x: 84
-        y: 147
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 37547ed4e94e05800800000000000000
-      internalID: 599230119003243891
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_15
-      rect:
-        serializedVersion: 2
-        x: 99
-        y: 147
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fb318fb9d3f1738c0800000000000000
-      internalID: -4019709792934685761
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_16
-      rect:
-        serializedVersion: 2
-        x: 148
-        y: 147
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 00c8fb5868f64f5e0800000000000000
-      internalID: -1876752521146430464
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_17
-      rect:
-        serializedVersion: 2
-        x: 163
-        y: 147
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 578f356a42b7ef290800000000000000
-      internalID: -7854705302748006283
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_18
-      rect:
-        serializedVersion: 2
-        x: 211
-        y: 146
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9149214928da71410800000000000000
-      internalID: 1447816581564503065
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_19
-      rect:
-        serializedVersion: 2
-        x: 228
-        y: 146
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4a4061cf3c7397dc0800000000000000
-      internalID: -3640817508864883548
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_20
-      rect:
-        serializedVersion: 2
-        x: 28
-        y: 118
-        width: 9
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 604f5eaeaf9fc77c0800000000000000
-      internalID: -4072105106971692026
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_21
-      rect:
-        serializedVersion: 2
-        x: 92
-        y: 118
-        width: 9
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 072acfb04be576970800000000000000
-      internalID: 8748064928578708080
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_22
-      rect:
-        serializedVersion: 2
-        x: 92
-        y: 112
-        width: 9
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 80ea3790f1c66e8a0800000000000000
-      internalID: -6276210150135845368
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_23
-      rect:
-        serializedVersion: 2
-        x: 156
-        y: 112
-        width: 9
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fe9b66e3d933d31a0800000000000000
-      internalID: -6828244709574002193
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_24
-      rect:
-        serializedVersion: 2
-        x: 16
-        y: 102
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7f94ccddfbc5fbbd0800000000000000
-      internalID: -2612267279721936393
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_25
-      rect:
-        serializedVersion: 2
-        x: 39
-        y: 102
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 682f631ec7fcccea0800000000000000
-      internalID: -5851073680599747962
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_26
-      rect:
-        serializedVersion: 2
-        x: 79
-        y: 103
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0828fc71a6f4be3e0800000000000000
-      internalID: -2023436290488302976
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_27
-      rect:
-        serializedVersion: 2
-        x: 104
-        y: 103
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0f3ada636419f1d70800000000000000
-      internalID: 9016084709770109936
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_28
-      rect:
-        serializedVersion: 2
-        x: 143
-        y: 103
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4576ee38381875de0800000000000000
-      internalID: -1344463561892665516
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_29
-      rect:
-        serializedVersion: 2
-        x: 155
-        y: 105
-        width: 11
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4f719cfb40935cb10800000000000000
-      internalID: 2001068301996333044
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_30
-      rect:
-        serializedVersion: 2
-        x: 168
-        y: 103
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 44da86fd1ddc30bf0800000000000000
-      internalID: -359217243979469500
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_31
-      rect:
-        serializedVersion: 2
-        x: 207
-        y: 103
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9dd63f2433db04360800000000000000
-      internalID: 7151924236128579033
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_32
-      rect:
-        serializedVersion: 2
-        x: 220
-        y: 105
-        width: 9
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d55825ecff43dfc20800000000000000
-      internalID: 3241805580059444573
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_33
-      rect:
-        serializedVersion: 2
-        x: 232
-        y: 103
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 938d68ba4f7e57f00800000000000000
-      internalID: 1114051520879843385
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_34
-      rect:
-        serializedVersion: 2
-        x: 4
-        y: 91
-        width: 6
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c5bdd2a21df77d960800000000000000
-      internalID: 7626705030307765084
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_35
-      rect:
-        serializedVersion: 2
-        x: 25
-        y: 88
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b14567c8e583dcdf0800000000000000
-      internalID: -158408433153453029
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_36
-      rect:
-        serializedVersion: 2
-        x: 55
-        y: 91
-        width: 6
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c7b9ed54289188590800000000000000
-      internalID: -7671853917916980356
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_37
-      rect:
-        serializedVersion: 2
-        x: 68
-        y: 91
-        width: 6
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5e516eff9cff534e0800000000000000
-      internalID: -2002413216249539099
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_38
-      rect:
-        serializedVersion: 2
-        x: 74
-        y: 91
-        width: 6
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a372a1a585e049900800000000000000
-      internalID: 690192415526102842
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_39
-      rect:
-        serializedVersion: 2
-        x: 89
-        y: 88
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 660c4c2fdf8a71620800000000000000
-      internalID: 2744848306558779494
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_40
-      rect:
-        serializedVersion: 2
-        x: 113
-        y: 91
-        width: 6
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8c2a178d4aa564c20800000000000000
-      internalID: 3190337050091037384
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_41
-      rect:
-        serializedVersion: 2
-        x: 119
-        y: 91
-        width: 6
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: da735063e9d7932d0800000000000000
-      internalID: -3298467133607561299
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_42
-      rect:
-        serializedVersion: 2
-        x: 133
-        y: 91
-        width: 11
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f6d565e8366d07940800000000000000
-      internalID: 5291965285238463855
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_43
-      rect:
-        serializedVersion: 2
-        x: 144
-        y: 90
-        width: 7
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f7b3fbf418e5401f0800000000000000
-      internalID: -1079634101180351617
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_44
-      rect:
-        serializedVersion: 2
-        x: 153
-        y: 88
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 88fee30ff2335e780800000000000000
-      internalID: -8654454827935404152
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_45
-      rect:
-        serializedVersion: 2
-        x: 170
-        y: 90
-        width: 7
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 29ce105f2aa719b70800000000000000
-      internalID: 8904032778602015890
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_46
-      rect:
-        serializedVersion: 2
-        x: 177
-        y: 91
-        width: 11
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ff39652666596be50800000000000000
-      internalID: 6824806552295609343
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_47
-      rect:
-        serializedVersion: 2
-        x: 203
-        y: 91
-        width: 12
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9aa559a0498ab2100800000000000000
-      internalID: 84346371822672553
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_48
-      rect:
-        serializedVersion: 2
-        x: 217
-        y: 88
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3e8c47971eaf20bc0800000000000000
-      internalID: -3818213687744476957
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_49
-      rect:
-        serializedVersion: 2
-        x: 234
-        y: 91
-        width: 12
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 51fe88b1354050ed0800000000000000
-      internalID: -2448546067415240939
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_50
-      rect:
-        serializedVersion: 2
-        x: 16
-        y: 79
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2ce679128c8154ec0800000000000000
-      internalID: -3583430680667263294
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_51
-      rect:
-        serializedVersion: 2
-        x: 39
-        y: 79
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0f54b411ffcdb71f0800000000000000
-      internalID: -1045999500368591376
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_52
-      rect:
-        serializedVersion: 2
-        x: 79
-        y: 78
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0e076222ad11c4f50800000000000000
-      internalID: 6866883160406651104
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_53
-      rect:
-        serializedVersion: 2
-        x: 92
-        y: 73
-        width: 9
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: dec2a6178beeba280800000000000000
-      internalID: -9030862151817220883
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_54
-      rect:
-        serializedVersion: 2
-        x: 104
-        y: 78
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e73f77c8e18cb6b30800000000000000
-      internalID: 4281735904277033854
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_55
-      rect:
-        serializedVersion: 2
-        x: 143
-        y: 78
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c21c7e8e4a79b9cb0800000000000000
-      internalID: -4856121038651014868
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_56
-      rect:
-        serializedVersion: 2
-        x: 155
-        y: 79
-        width: 11
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5aab5c6a73a91a5e0800000000000000
-      internalID: -1900068003961783643
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_57
-      rect:
-        serializedVersion: 2
-        x: 156
-        y: 68
-        width: 9
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5561bf1b86e90d9b0800000000000000
-      internalID: -5057368209037257131
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_58
-      rect:
-        serializedVersion: 2
-        x: 168
-        y: 78
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e947c5b94afe88090800000000000000
-      internalID: -8031906445155076962
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_59
-      rect:
-        serializedVersion: 2
-        x: 207
-        y: 78
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 09cc5aae8062c7510800000000000000
-      internalID: 1548154191646936208
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_60
-      rect:
-        serializedVersion: 2
-        x: 220
-        y: 74
-        width: 9
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1aa19ebd4cf7e2170800000000000000
-      internalID: 8155596458694351521
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_61
-      rect:
-        serializedVersion: 2
-        x: 232
-        y: 78
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 06788f2d74f598f50800000000000000
-      internalID: 6884138267499333472
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_62
-      rect:
-        serializedVersion: 2
-        x: 28
-        y: 67
-        width: 9
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f6eb128d4db94a070800000000000000
-      internalID: 8116783766889938543
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_63
-      rect:
-        serializedVersion: 2
-        x: 92
-        y: 67
-        width: 9
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e69c22933af5a0bf0800000000000000
-      internalID: -357368065779644050
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_64
-      rect:
-        serializedVersion: 2
-        x: 15
-        y: 39
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3e9128474611e5610800000000000000
-      internalID: 1611744839794301411
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_65
-      rect:
-        serializedVersion: 2
-        x: 28
-        y: 41
-        width: 9
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 998793bda50142380800000000000000
-      internalID: -8997048173168330599
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_66
-      rect:
-        serializedVersion: 2
-        x: 40
-        y: 39
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 634cec553cf266ca0800000000000000
-      internalID: -6024074935556717514
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_67
-      rect:
-        serializedVersion: 2
-        x: 85
-        y: 33
-        width: 15
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c2bcf6c8ed53fab50800000000000000
-      internalID: 6606558408330955564
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_68
-      rect:
-        serializedVersion: 2
-        x: 98
-        y: 33
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 24a47e6573f1980a0800000000000000
-      internalID: -6878932633290061246
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_69
-      rect:
-        serializedVersion: 2
-        x: 17
-        y: 27
-        width: 6
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4f94ffd7be58cfb60800000000000000
-      internalID: 7781241502667065844
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_70
-      rect:
-        serializedVersion: 2
-        x: 25
-        y: 24
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8d02a9a41a000e8b0800000000000000
-      internalID: -5125095683206274856
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_71
-      rect:
-        serializedVersion: 2
-        x: 42
-        y: 27
-        width: 6
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2fbe81ea869efe490800000000000000
-      internalID: -7714691000855630862
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_72
-      rect:
-        serializedVersion: 2
-        x: 82
-        y: 17
-        width: 18
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4220086e6b08bd8b0800000000000000
-      internalID: -5126362227791625692
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_73
-      rect:
-        serializedVersion: 2
-        x: 89
-        y: 24
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 38940d6477192ad70800000000000000
-      internalID: 9052958142443309443
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_74
-      rect:
-        serializedVersion: 2
-        x: 98
-        y: 20
-        width: 13
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5430e6357db1e16b0800000000000000
-      internalID: -5323787097873710267
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_75
-      rect:
-        serializedVersion: 2
-        x: 15
-        y: 14
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c5ba1dfecd1c89f60800000000000000
-      internalID: 8041390289330482012
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_76
-      rect:
-        serializedVersion: 2
-        x: 28
-        y: 16
-        width: 9
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 254d346d839457970800000000000000
-      internalID: 8751981959326192722
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: optic_target_77
-      rect:
-        serializedVersion: 2
-        x: 40
-        y: 14
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5522731a0130ddb10800000000000000
-      internalID: 2007764378836214357
+      spriteID: 23f31e8d16b895c42a0757e62263848d
+      internalID: -1732773173
       vertices: []
       indices: 
       edges: []
@@ -2065,7 +569,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: bad72ff45a1daae429ec5efd084322ca
     internalID: 0
     vertices: []
     indices: 
@@ -2075,84 +579,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      optic_target_0: -8966505135816641031
-      optic_target_1: 3399689827651530218
-      optic_target_10: 7656064031080319200
-      optic_target_11: 6732831793954693400
-      optic_target_12: 6172027093578461561
-      optic_target_13: 2088793319816416609
-      optic_target_14: 599230119003243891
-      optic_target_15: -4019709792934685761
-      optic_target_16: -1876752521146430464
-      optic_target_17: -7854705302748006283
-      optic_target_18: 1447816581564503065
-      optic_target_19: -3640817508864883548
-      optic_target_2: -7651876918840527279
-      optic_target_20: -4072105106971692026
-      optic_target_21: 8748064928578708080
-      optic_target_22: -6276210150135845368
-      optic_target_23: -6828244709574002193
-      optic_target_24: -2612267279721936393
-      optic_target_25: -5851073680599747962
-      optic_target_26: -2023436290488302976
-      optic_target_27: 9016084709770109936
-      optic_target_28: -1344463561892665516
-      optic_target_29: 2001068301996333044
-      optic_target_3: 484138666822601548
-      optic_target_30: -359217243979469500
-      optic_target_31: 7151924236128579033
-      optic_target_32: 3241805580059444573
-      optic_target_33: 1114051520879843385
-      optic_target_34: 7626705030307765084
-      optic_target_35: -158408433153453029
-      optic_target_36: -7671853917916980356
-      optic_target_37: -2002413216249539099
-      optic_target_38: 690192415526102842
-      optic_target_39: 2744848306558779494
-      optic_target_4: -3041567139150748745
-      optic_target_40: 3190337050091037384
-      optic_target_41: -3298467133607561299
-      optic_target_42: 5291965285238463855
-      optic_target_43: -1079634101180351617
-      optic_target_44: -8654454827935404152
-      optic_target_45: 8904032778602015890
-      optic_target_46: 6824806552295609343
-      optic_target_47: 84346371822672553
-      optic_target_48: -3818213687744476957
-      optic_target_49: -2448546067415240939
-      optic_target_5: -3170479329944858700
-      optic_target_50: -3583430680667263294
-      optic_target_51: -1045999500368591376
-      optic_target_52: 6866883160406651104
-      optic_target_53: -9030862151817220883
-      optic_target_54: 4281735904277033854
-      optic_target_55: -4856121038651014868
-      optic_target_56: -1900068003961783643
-      optic_target_57: -5057368209037257131
-      optic_target_58: -8031906445155076962
-      optic_target_59: 1548154191646936208
-      optic_target_6: 2053380792306536814
-      optic_target_60: 8155596458694351521
-      optic_target_61: 6884138267499333472
-      optic_target_62: 8116783766889938543
-      optic_target_63: -357368065779644050
-      optic_target_64: 1611744839794301411
-      optic_target_65: -8997048173168330599
-      optic_target_66: -6024074935556717514
-      optic_target_67: 6606558408330955564
-      optic_target_68: -6878932633290061246
-      optic_target_69: 7781241502667065844
-      optic_target_7: 8295595226555486924
-      optic_target_70: -5125095683206274856
-      optic_target_71: -7714691000855630862
-      optic_target_72: -5126362227791625692
-      optic_target_73: 9052958142443309443
-      optic_target_74: -5323787097873710267
-      optic_target_75: 8041390289330482012
-      optic_target_76: 8751981959326192722
-      optic_target_77: 2007764378836214357
-      optic_target_8: -9134058339031248089
-      optic_target_9: -875310644992946866
+      optic_target_000: 1941392764
+      optic_target_001: -920088651
+      optic_target_002: -1729793167
+      optic_target_003: -251784722
+      optic_target_004: 464201492
+      optic_target_005: 713410965
+      optic_target_006: -218970294
+      optic_target_007: -1635442996
+      optic_target_008: -328103530
+      optic_target_009: -1732773173
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

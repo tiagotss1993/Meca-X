@@ -58,7 +58,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -72,7 +72,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -95,10 +95,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -136,177 +136,199 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: CrystalBouncer__rastro_0
+      name: CrystalBouncer__rastro_000
       rect:
         serializedVersion: 2
-        x: 4
-        y: 68
-        width: 24
-        height: 24
+        x: 0
+        y: 64
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c347c81fbf5dad850800000000000000
-      internalID: 6402665098326602812
+      spriteID: 37bfd2c730920c94384fa09752b24a19
+      internalID: -318488130
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CrystalBouncer__rastro_1
+      name: CrystalBouncer__rastro_001
       rect:
         serializedVersion: 2
-        x: 37
-        y: 69
-        width: 22
-        height: 22
+        x: 32
+        y: 64
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: da538ecd3beab5d20800000000000000
-      internalID: 3268398042116011437
+      spriteID: 9e526f589bcb70d44b3db91c887b16a6
+      internalID: -1095995360
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CrystalBouncer__rastro_2
+      name: CrystalBouncer__rastro_002
       rect:
         serializedVersion: 2
-        x: 70
-        y: 70
-        width: 20
-        height: 20
+        x: 64
+        y: 64
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 53740bf670c84b220800000000000000
-      internalID: 2500777656663951157
+      spriteID: 306d8650d2deda64aa39d66ffe2cbefa
+      internalID: 1667613799
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CrystalBouncer__rastro_3
+      name: CrystalBouncer__rastro_003
       rect:
         serializedVersion: 2
-        x: 7
-        y: 39
-        width: 18
-        height: 18
+        x: 0
+        y: 32
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 63bb0b91a30812760800000000000000
-      internalID: 7431361847165500214
+      spriteID: 7ba6602517909604db9be0ef49fbd349
+      internalID: -1180244585
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CrystalBouncer__rastro_4
+      name: CrystalBouncer__rastro_004
       rect:
         serializedVersion: 2
-        x: 11
-        y: 11
-        width: 10
-        height: 10
+        x: 32
+        y: 32
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7459234d73b470880800000000000000
-      internalID: -8644858256559008441
+      spriteID: 4dfa05d24b0d5f84e8c4234bec9ae0e5
+      internalID: -1142773272
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CrystalBouncer__rastro_5
+      name: CrystalBouncer__rastro_005
       rect:
         serializedVersion: 2
-        x: 41
-        y: 41
-        width: 14
-        height: 14
+        x: 64
+        y: 32
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cf3b5235214d75b90800000000000000
-      internalID: -7253095499687414788
+      spriteID: 70f44123c07bc85428dac9387edc0ad8
+      internalID: 82321074
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CrystalBouncer__rastro_6
+      name: CrystalBouncer__rastro_006
       rect:
         serializedVersion: 2
-        x: 44
-        y: 12
-        width: 8
-        height: 8
+        x: 0
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 79ba2daeaa73a0650800000000000000
-      internalID: 6199829044252552087
+      spriteID: 7593b8de059cf664e9a924db4d80fc1a
+      internalID: 2121755577
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CrystalBouncer__rastro_7
+      name: CrystalBouncer__rastro_007
       rect:
         serializedVersion: 2
-        x: 74
-        y: 14
-        width: 12
-        height: 40
+        x: 32
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 59896ce955d7d3b40800000000000000
-      internalID: 5421627333113452693
+      spriteID: 7554c60be052b72488bb6d0fe205d506
+      internalID: -1757633477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalBouncer__rastro_008
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e16a2597ccf915448c0d9875839f93b
+      internalID: -1113852554
       vertices: []
       indices: 
       edges: []
@@ -315,7 +337,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 64260e3ca356da8499180d0a7460ee5d
     internalID: 0
     vertices: []
     indices: 
@@ -325,14 +347,15 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      CrystalBouncer__rastro_0: 6402665098326602812
-      CrystalBouncer__rastro_1: 3268398042116011437
-      CrystalBouncer__rastro_2: 2500777656663951157
-      CrystalBouncer__rastro_3: 7431361847165500214
-      CrystalBouncer__rastro_4: -8644858256559008441
-      CrystalBouncer__rastro_5: -7253095499687414788
-      CrystalBouncer__rastro_6: 6199829044252552087
-      CrystalBouncer__rastro_7: 5421627333113452693
+      CrystalBouncer__rastro_000: -318488130
+      CrystalBouncer__rastro_001: -1095995360
+      CrystalBouncer__rastro_002: 1667613799
+      CrystalBouncer__rastro_003: -1180244585
+      CrystalBouncer__rastro_004: -1142773272
+      CrystalBouncer__rastro_005: 82321074
+      CrystalBouncer__rastro_006: 2121755577
+      CrystalBouncer__rastro_007: -1757633477
+      CrystalBouncer__rastro_008: -1113852554
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

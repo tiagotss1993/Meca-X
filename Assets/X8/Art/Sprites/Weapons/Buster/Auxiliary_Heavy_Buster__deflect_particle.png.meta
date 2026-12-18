@@ -61,7 +61,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -75,7 +75,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -98,10 +98,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -139,51 +139,51 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Auxiliary_Heavy_Buster__deflect_particle_0
+      name: Auxiliary_Heavy_Buster__deflect_particle_000
       rect:
         serializedVersion: 2
-        x: 1
-        y: 65
-        width: 30
-        height: 30
+        x: 0
+        y: 64
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e85375c302150dd40800000000000000
-      internalID: 5607070734969419150
+      spriteID: c59852864e8e5a346924dd623d20223c
+      internalID: -390443275
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Auxiliary_Heavy_Buster__deflect_particle_1
+      name: Auxiliary_Heavy_Buster__deflect_particle_001
       rect:
         serializedVersion: 2
-        x: 34
-        y: 66
-        width: 28
-        height: 28
+        x: 32
+        y: 64
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ebfad53f3e3b47d10800000000000000
-      internalID: 2122519116020297662
+      spriteID: 815888c221aabd84c9ca37ca26cdc11f
+      internalID: -669515836
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Auxiliary_Heavy_Buster__deflect_particle_2
+      name: Auxiliary_Heavy_Buster__deflect_particle_002
       rect:
         serializedVersion: 2
         x: 64
@@ -191,147 +191,147 @@ TextureImporter:
         width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 29e41708018d7f950800000000000000
-      internalID: 6482887754009104018
+      spriteID: d08aef614d3fba34d96361c93e552bdb
+      internalID: -305988329
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Auxiliary_Heavy_Buster__deflect_particle_3
+      name: Auxiliary_Heavy_Buster__deflect_particle_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04e77c7c1de6fe74dafd0dba88b68c90
+      internalID: -2065790408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Auxiliary_Heavy_Buster__deflect_particle_004
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d258321e9b0042c49ab2a89b40239ca0
+      internalID: 1029571777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Auxiliary_Heavy_Buster__deflect_particle_005
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8223efe17838c7f4c81febe20d1f5252
+      internalID: 1371587155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Auxiliary_Heavy_Buster__deflect_particle_006
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 96
-        height: 65
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 81be9e09454c70560800000000000000
-      internalID: 7280003190155242264
+      spriteID: 6ce313fdbd9985b4cb3a7282617d3489
+      internalID: 1485722527
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Auxiliary_Heavy_Buster__deflect_particle_4
+      name: Auxiliary_Heavy_Buster__deflect_particle_007
       rect:
         serializedVersion: 2
-        x: 1
-        y: 22
-        width: 7
-        height: 8
+        x: 32
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d9d9e0dc7da241c10800000000000000
-      internalID: 2023289238942817693
+      spriteID: 29af102a247bf5c48ab67607e982ffc8
+      internalID: 255731390
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Auxiliary_Heavy_Buster__deflect_particle_5
+      name: Auxiliary_Heavy_Buster__deflect_particle_008
       rect:
         serializedVersion: 2
-        x: 1
-        y: 1
-        width: 9
-        height: 9
+        x: 64
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 38d60a0392e15dda0800000000000000
-      internalID: -5920792972850336381
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Auxiliary_Heavy_Buster__deflect_particle_6
-      rect:
-        serializedVersion: 2
-        x: 13
-        y: 13
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 22221d9f582f93f90800000000000000
-      internalID: -6973275890770697694
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Auxiliary_Heavy_Buster__deflect_particle_7
-      rect:
-        serializedVersion: 2
-        x: 22
-        y: 1
-        width: 9
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 29ad8934d68b4a420800000000000000
-      internalID: 2640438060970990226
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Auxiliary_Heavy_Buster__deflect_particle_8
-      rect:
-        serializedVersion: 2
-        x: 24
-        y: 22
-        width: 7
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 97e7392a0f09b8aa0800000000000000
-      internalID: -6157668702304895367
+      spriteID: ba94cce25044ef845abef7551789b183
+      internalID: -804450006
       vertices: []
       indices: 
       edges: []
@@ -340,7 +340,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 560cf1820f96844488a0d7c60bc0d5a9
     internalID: 0
     vertices: []
     indices: 
@@ -350,15 +350,15 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Auxiliary_Heavy_Buster__deflect_particle_0: 5607070734969419150
-      Auxiliary_Heavy_Buster__deflect_particle_1: 2122519116020297662
-      Auxiliary_Heavy_Buster__deflect_particle_2: 6482887754009104018
-      Auxiliary_Heavy_Buster__deflect_particle_3: 7280003190155242264
-      Auxiliary_Heavy_Buster__deflect_particle_4: 2023289238942817693
-      Auxiliary_Heavy_Buster__deflect_particle_5: -5920792972850336381
-      Auxiliary_Heavy_Buster__deflect_particle_6: -6973275890770697694
-      Auxiliary_Heavy_Buster__deflect_particle_7: 2640438060970990226
-      Auxiliary_Heavy_Buster__deflect_particle_8: -6157668702304895367
+      Auxiliary_Heavy_Buster__deflect_particle_000: -390443275
+      Auxiliary_Heavy_Buster__deflect_particle_001: -669515836
+      Auxiliary_Heavy_Buster__deflect_particle_002: -305988329
+      Auxiliary_Heavy_Buster__deflect_particle_003: -2065790408
+      Auxiliary_Heavy_Buster__deflect_particle_004: 1029571777
+      Auxiliary_Heavy_Buster__deflect_particle_005: 1371587155
+      Auxiliary_Heavy_Buster__deflect_particle_006: 1485722527
+      Auxiliary_Heavy_Buster__deflect_particle_007: 255731390
+      Auxiliary_Heavy_Buster__deflect_particle_008: -804450006
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

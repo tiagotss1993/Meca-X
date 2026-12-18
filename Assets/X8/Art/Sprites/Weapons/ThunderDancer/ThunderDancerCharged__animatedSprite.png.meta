@@ -64,7 +64,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -78,7 +78,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -101,10 +101,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -142,221 +142,265 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ThunderDancerCharged__animatedSprite_0
-      rect:
-        serializedVersion: 2
-        x: 1
-        y: 240
-        width: 126
-        height: 48
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2ceedc4ce77476290800000000000000
-      internalID: -7897264811777593662
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ThunderDancerCharged__animatedSprite_1
-      rect:
-        serializedVersion: 2
-        x: 129
-        y: 241
-        width: 126
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4032749120ba994f0800000000000000
-      internalID: -821437431516028156
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ThunderDancerCharged__animatedSprite_2
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 197
-        width: 129
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 68f850e3b53e98e20800000000000000
-      internalID: 3353461378576125830
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ThunderDancerCharged__animatedSprite_3
+      name: ThunderDancerCharged__animatedSprite_000
       rect:
         serializedVersion: 2
         x: 128
-        y: 201
+        y: 0
         width: 128
-        height: 27
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0ba1006cc8c927400800000000000000
-      internalID: 320490651927976624
+      spriteID: 90e8c8a0be54e4b469faedcc7b000b89
+      internalID: 1144803175
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ThunderDancerCharged__animatedSprite_4
+      name: ThunderDancerCharged__animatedSprite_002
       rect:
         serializedVersion: 2
-        x: 1
-        y: 63
-        width: 157
-        height: 116
+        x: 128
+        y: 144
+        width: 128
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: edb258e58df5b1560800000000000000
-      internalID: 7285522205105269726
+      spriteID: 44d6dc224214740438979809e525a044
+      internalID: -1895131223
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ThunderDancerCharged__animatedSprite_5
+      name: ThunderDancerCharged__animatedSprite_003
       rect:
         serializedVersion: 2
-        x: 133
-        y: 159
-        width: 123
-        height: 16
+        x: 0
+        y: 240
+        width: 128
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5dc2da04d99acb5f0800000000000000
-      internalID: -739529745935553323
+      spriteID: e5076f417ac3f5e428a0f3009542671a
+      internalID: -537249798
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ThunderDancerCharged__animatedSprite_6
+      name: ThunderDancerCharged__animatedSprite_004
       rect:
         serializedVersion: 2
-        x: 133
-        y: 111
-        width: 35
-        height: 7
+        x: 128
+        y: 240
+        width: 128
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2d38e580fab55cf60800000000000000
-      internalID: 8053944315939816402
+      spriteID: 441017c3311ca8e44a82f4e9ee0260ac
+      internalID: 955067133
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ThunderDancerCharged__animatedSprite_7
+      name: ThunderDancerCharged__animatedSprite_005
       rect:
         serializedVersion: 2
-        x: 173
-        y: 118
-        width: 22
-        height: 6
+        x: 0
+        y: 192
+        width: 128
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 05d166c2e2747ebc0800000000000000
-      internalID: -3753953500751061680
+      spriteID: 5c1334429127b0548888985773aba645
+      internalID: 1352001351
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ThunderDancerCharged__animatedSprite_8
+      name: ThunderDancerCharged__animatedSprite_006
       rect:
         serializedVersion: 2
-        x: 201
-        y: 113
-        width: 30
-        height: 8
+        x: 128
+        y: 192
+        width: 128
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 41192511c55d16c60800000000000000
-      internalID: 7809757820241482004
+      spriteID: 4ec692fb02823d54d9a6d71eec0e6eff
+      internalID: 1900673067
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ThunderDancerCharged__animatedSprite_9
+      name: ThunderDancerCharged__animatedSprite_007
       rect:
         serializedVersion: 2
-        x: 210
-        y: 64
-        width: 46
-        height: 54
+        x: 0
+        y: 144
+        width: 128
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 999789ea06dd2c740800000000000000
-      internalID: 5170938729490577817
+      spriteID: d4c2dd035fb8af646815c03056a7f97d
+      internalID: -1634916857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThunderDancerCharged__animatedSprite_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 128
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08ba5d994ca4c674686f2832ea6f9c71
+      internalID: -1871695900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThunderDancerCharged__animatedSprite_010
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 128
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 233f86454b143b543b045e31ef7758a3
+      internalID: -2105883665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThunderDancerCharged__animatedSprite_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 48
+        width: 128
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0695001473c2be4db09b0e3df2c0941
+      internalID: 1373411226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThunderDancerCharged__animatedSprite_012
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 48
+        width: 128
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e10757ab0f1154a4eab42b270dd2acd2
+      internalID: -722736192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThunderDancerCharged__animatedSprite_013
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13c3f7da85376064a9600dc9e654e57d
+      internalID: 1032276689
       vertices: []
       indices: 
       edges: []
@@ -365,7 +409,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: c27272297edeb4b4fa14086cd47bca95
     internalID: 0
     vertices: []
     indices: 
@@ -375,16 +419,18 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ThunderDancerCharged__animatedSprite_0: -7897264811777593662
-      ThunderDancerCharged__animatedSprite_1: -821437431516028156
-      ThunderDancerCharged__animatedSprite_2: 3353461378576125830
-      ThunderDancerCharged__animatedSprite_3: 320490651927976624
-      ThunderDancerCharged__animatedSprite_4: 7285522205105269726
-      ThunderDancerCharged__animatedSprite_5: -739529745935553323
-      ThunderDancerCharged__animatedSprite_6: 8053944315939816402
-      ThunderDancerCharged__animatedSprite_7: -3753953500751061680
-      ThunderDancerCharged__animatedSprite_8: 7809757820241482004
-      ThunderDancerCharged__animatedSprite_9: 5170938729490577817
+      ThunderDancerCharged__animatedSprite_000: 1144803175
+      ThunderDancerCharged__animatedSprite_002: -1895131223
+      ThunderDancerCharged__animatedSprite_003: -537249798
+      ThunderDancerCharged__animatedSprite_004: 955067133
+      ThunderDancerCharged__animatedSprite_005: 1352001351
+      ThunderDancerCharged__animatedSprite_006: 1900673067
+      ThunderDancerCharged__animatedSprite_007: -1634916857
+      ThunderDancerCharged__animatedSprite_009: -1871695900
+      ThunderDancerCharged__animatedSprite_010: -2105883665
+      ThunderDancerCharged__animatedSprite_011: 1373411226
+      ThunderDancerCharged__animatedSprite_012: -722736192
+      ThunderDancerCharged__animatedSprite_013: 1032276689
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -595,7 +595,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -609,7 +609,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -635,7 +635,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -676,12 +676,12 @@ TextureImporter:
       name: arms_0
       rect:
         serializedVersion: 2
-        x: 85
-        y: 522
-        width: 7
-        height: 9
+        x: 64
+        y: 504
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -698,12 +698,12 @@ TextureImporter:
       name: arms_1
       rect:
         serializedVersion: 2
-        x: 88
-        y: 523
-        width: 18
-        height: 12
+        x: 128
+        y: 504
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -720,12 +720,12 @@ TextureImporter:
       name: arms_2
       rect:
         serializedVersion: 2
-        x: 149
-        y: 523
-        width: 7
-        height: 8
+        x: 192
+        y: 504
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -742,12 +742,12 @@ TextureImporter:
       name: arms_3
       rect:
         serializedVersion: 2
-        x: 152
-        y: 524
-        width: 18
-        height: 12
+        x: 256
+        y: 504
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -764,12 +764,12 @@ TextureImporter:
       name: arms_4
       rect:
         serializedVersion: 2
-        x: 214
-        y: 524
-        width: 6
-        height: 7
+        x: 320
+        y: 504
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -786,12 +786,12 @@ TextureImporter:
       name: arms_5
       rect:
         serializedVersion: 2
-        x: 216
-        y: 525
-        width: 17
-        height: 12
+        x: 384
+        y: 504
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -808,12 +808,12 @@ TextureImporter:
       name: arms_6
       rect:
         serializedVersion: 2
-        x: 279
-        y: 525
-        width: 20
-        height: 13
+        x: 448
+        y: 504
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -830,12 +830,12 @@ TextureImporter:
       name: arms_7
       rect:
         serializedVersion: 2
-        x: 341
-        y: 523
-        width: 14
-        height: 15
+        x: 512
+        y: 504
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -852,12 +852,12 @@ TextureImporter:
       name: arms_8
       rect:
         serializedVersion: 2
-        x: 355
-        y: 524
-        width: 14
-        height: 10
+        x: 576
+        y: 504
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -874,12 +874,12 @@ TextureImporter:
       name: arms_9
       rect:
         serializedVersion: 2
-        x: 406
-        y: 525
-        width: 12
-        height: 20
+        x: 0
+        y: 448
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -896,12 +896,12 @@ TextureImporter:
       name: arms_10
       rect:
         serializedVersion: 2
-        x: 420
-        y: 525
-        width: 12
-        height: 16
+        x: 64
+        y: 448
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -918,12 +918,12 @@ TextureImporter:
       name: arms_11
       rect:
         serializedVersion: 2
-        x: 469
-        y: 523
-        width: 14
-        height: 15
+        x: 128
+        y: 448
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -940,12 +940,12 @@ TextureImporter:
       name: arms_12
       rect:
         serializedVersion: 2
-        x: 483
-        y: 524
-        width: 14
-        height: 10
+        x: 192
+        y: 448
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -962,12 +962,12 @@ TextureImporter:
       name: arms_13
       rect:
         serializedVersion: 2
-        x: 533
-        y: 522
-        width: 14
-        height: 15
+        x: 256
+        y: 448
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -984,12 +984,12 @@ TextureImporter:
       name: arms_14
       rect:
         serializedVersion: 2
-        x: 547
-        y: 523
-        width: 14
-        height: 10
+        x: 320
+        y: 448
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1006,12 +1006,12 @@ TextureImporter:
       name: arms_15
       rect:
         serializedVersion: 2
-        x: 597
-        y: 523
-        width: 14
-        height: 15
+        x: 384
+        y: 448
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1028,12 +1028,12 @@ TextureImporter:
       name: arms_16
       rect:
         serializedVersion: 2
-        x: 611
-        y: 524
-        width: 14
-        height: 10
+        x: 448
+        y: 448
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1050,12 +1050,12 @@ TextureImporter:
       name: arms_17
       rect:
         serializedVersion: 2
-        x: 21
-        y: 467
-        width: 14
-        height: 15
+        x: 512
+        y: 448
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1072,12 +1072,12 @@ TextureImporter:
       name: arms_18
       rect:
         serializedVersion: 2
-        x: 35
-        y: 468
-        width: 14
-        height: 10
+        x: 576
+        y: 448
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1094,12 +1094,12 @@ TextureImporter:
       name: arms_19
       rect:
         serializedVersion: 2
-        x: 85
-        y: 467
-        width: 14
-        height: 15
+        x: 0
+        y: 392
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1116,12 +1116,12 @@ TextureImporter:
       name: arms_20
       rect:
         serializedVersion: 2
-        x: 99
-        y: 468
-        width: 14
-        height: 10
+        x: 64
+        y: 392
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1138,12 +1138,12 @@ TextureImporter:
       name: arms_21
       rect:
         serializedVersion: 2
-        x: 149
-        y: 467
-        width: 14
-        height: 15
+        x: 128
+        y: 392
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1160,12 +1160,12 @@ TextureImporter:
       name: arms_22
       rect:
         serializedVersion: 2
-        x: 163
-        y: 468
-        width: 14
-        height: 10
+        x: 192
+        y: 392
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1182,12 +1182,12 @@ TextureImporter:
       name: arms_23
       rect:
         serializedVersion: 2
-        x: 213
-        y: 467
-        width: 14
-        height: 15
+        x: 256
+        y: 392
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1204,12 +1204,12 @@ TextureImporter:
       name: arms_24
       rect:
         serializedVersion: 2
-        x: 227
-        y: 468
-        width: 14
-        height: 10
+        x: 320
+        y: 392
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1226,12 +1226,12 @@ TextureImporter:
       name: arms_25
       rect:
         serializedVersion: 2
-        x: 277
-        y: 467
-        width: 14
-        height: 15
+        x: 384
+        y: 392
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1248,12 +1248,12 @@ TextureImporter:
       name: arms_26
       rect:
         serializedVersion: 2
-        x: 291
-        y: 468
-        width: 14
-        height: 10
+        x: 448
+        y: 392
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1270,12 +1270,12 @@ TextureImporter:
       name: arms_27
       rect:
         serializedVersion: 2
-        x: 341
-        y: 467
-        width: 14
-        height: 15
+        x: 512
+        y: 392
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1292,12 +1292,12 @@ TextureImporter:
       name: arms_28
       rect:
         serializedVersion: 2
-        x: 355
-        y: 468
-        width: 14
-        height: 10
+        x: 576
+        y: 392
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1314,12 +1314,12 @@ TextureImporter:
       name: arms_29
       rect:
         serializedVersion: 2
-        x: 403
-        y: 467
-        width: 16
-        height: 15
+        x: 0
+        y: 336
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1336,12 +1336,12 @@ TextureImporter:
       name: arms_30
       rect:
         serializedVersion: 2
-        x: 419
-        y: 468
-        width: 14
-        height: 10
+        x: 64
+        y: 336
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1358,12 +1358,12 @@ TextureImporter:
       name: arms_31
       rect:
         serializedVersion: 2
-        x: 462
-        y: 467
-        width: 21
-        height: 17
+        x: 128
+        y: 336
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1380,12 +1380,12 @@ TextureImporter:
       name: arms_32
       rect:
         serializedVersion: 2
-        x: 483
-        y: 468
-        width: 14
-        height: 10
+        x: 192
+        y: 336
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1402,12 +1402,12 @@ TextureImporter:
       name: arms_33
       rect:
         serializedVersion: 2
-        x: 525
-        y: 467
-        width: 22
-        height: 18
+        x: 256
+        y: 336
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1424,12 +1424,12 @@ TextureImporter:
       name: arms_34
       rect:
         serializedVersion: 2
-        x: 547
-        y: 468
-        width: 14
-        height: 10
+        x: 320
+        y: 336
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1446,12 +1446,12 @@ TextureImporter:
       name: arms_35
       rect:
         serializedVersion: 2
-        x: 588
-        y: 466
-        width: 23
-        height: 20
+        x: 384
+        y: 336
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1468,12 +1468,12 @@ TextureImporter:
       name: arms_36
       rect:
         serializedVersion: 2
-        x: 611
-        y: 468
-        width: 14
-        height: 10
+        x: 448
+        y: 336
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1490,12 +1490,12 @@ TextureImporter:
       name: arms_37
       rect:
         serializedVersion: 2
-        x: 216
-        y: 430
-        width: 7
-        height: 12
+        x: 512
+        y: 336
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1512,12 +1512,12 @@ TextureImporter:
       name: arms_38
       rect:
         serializedVersion: 2
-        x: 216
-        y: 415
-        width: 16
-        height: 15
+        x: 576
+        y: 336
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1534,12 +1534,12 @@ TextureImporter:
       name: arms_39
       rect:
         serializedVersion: 2
-        x: 21
-        y: 412
-        width: 14
-        height: 15
+        x: 0
+        y: 280
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1556,12 +1556,12 @@ TextureImporter:
       name: arms_40
       rect:
         serializedVersion: 2
-        x: 35
-        y: 413
-        width: 14
-        height: 10
+        x: 64
+        y: 280
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1578,12 +1578,12 @@ TextureImporter:
       name: arms_41
       rect:
         serializedVersion: 2
-        x: 85
-        y: 410
-        width: 14
-        height: 15
+        x: 128
+        y: 280
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1600,12 +1600,12 @@ TextureImporter:
       name: arms_42
       rect:
         serializedVersion: 2
-        x: 277
-        y: 412
-        width: 14
-        height: 14
+        x: 192
+        y: 280
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1622,12 +1622,12 @@ TextureImporter:
       name: arms_43
       rect:
         serializedVersion: 2
-        x: 343
-        y: 412
-        width: 13
-        height: 14
+        x: 256
+        y: 280
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1644,12 +1644,12 @@ TextureImporter:
       name: arms_44
       rect:
         serializedVersion: 2
-        x: 409
-        y: 419
-        width: 6
-        height: 7
+        x: 320
+        y: 280
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1666,12 +1666,12 @@ TextureImporter:
       name: arms_45
       rect:
         serializedVersion: 2
-        x: 418
-        y: 416
-        width: 8
-        height: 8
+        x: 384
+        y: 280
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1688,12 +1688,12 @@ TextureImporter:
       name: arms_46
       rect:
         serializedVersion: 2
-        x: 473
-        y: 422
-        width: 7
-        height: 6
+        x: 448
+        y: 280
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1710,12 +1710,12 @@ TextureImporter:
       name: arms_47
       rect:
         serializedVersion: 2
-        x: 482
-        y: 415
-        width: 8
-        height: 8
+        x: 512
+        y: 280
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1732,12 +1732,12 @@ TextureImporter:
       name: arms_48
       rect:
         serializedVersion: 2
-        x: 537
-        y: 421
-        width: 7
-        height: 6
+        x: 576
+        y: 280
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1754,12 +1754,12 @@ TextureImporter:
       name: arms_49
       rect:
         serializedVersion: 2
-        x: 545
-        y: 415
-        width: 9
-        height: 9
+        x: 0
+        y: 224
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1776,12 +1776,12 @@ TextureImporter:
       name: arms_50
       rect:
         serializedVersion: 2
-        x: 603
-        y: 417
-        width: 6
-        height: 6
+        x: 64
+        y: 224
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1798,12 +1798,12 @@ TextureImporter:
       name: arms_51
       rect:
         serializedVersion: 2
-        x: 608
-        y: 411
-        width: 14
-        height: 13
+        x: 128
+        y: 224
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1820,12 +1820,12 @@ TextureImporter:
       name: arms_52
       rect:
         serializedVersion: 2
-        x: 99
-        y: 411
-        width: 14
-        height: 10
+        x: 192
+        y: 224
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1842,12 +1842,12 @@ TextureImporter:
       name: arms_53
       rect:
         serializedVersion: 2
-        x: 155
-        y: 410
-        width: 8
-        height: 9
+        x: 256
+        y: 224
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1864,12 +1864,12 @@ TextureImporter:
       name: arms_54
       rect:
         serializedVersion: 2
-        x: 293
-        y: 412
-        width: 9
-        height: 8
+        x: 320
+        y: 224
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1886,12 +1886,12 @@ TextureImporter:
       name: arms_55
       rect:
         serializedVersion: 2
-        x: 357
-        y: 412
-        width: 7
-        height: 6
+        x: 384
+        y: 224
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1908,12 +1908,12 @@ TextureImporter:
       name: arms_56
       rect:
         serializedVersion: 2
-        x: 422
-        y: 411
-        width: 9
-        height: 8
+        x: 448
+        y: 224
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1930,12 +1930,12 @@ TextureImporter:
       name: arms_57
       rect:
         serializedVersion: 2
-        x: 488
-        y: 411
-        width: 8
-        height: 9
+        x: 512
+        y: 224
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1952,12 +1952,12 @@ TextureImporter:
       name: arms_58
       rect:
         serializedVersion: 2
-        x: 550
-        y: 411
-        width: 9
-        height: 8
+        x: 576
+        y: 224
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1974,12 +1974,12 @@ TextureImporter:
       name: arms_59
       rect:
         serializedVersion: 2
-        x: 155
-        y: 402
-        width: 8
-        height: 9
+        x: 0
+        y: 168
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1996,12 +1996,12 @@ TextureImporter:
       name: arms_60
       rect:
         serializedVersion: 2
-        x: 29
-        y: 355
-        width: 11
-        height: 13
+        x: 64
+        y: 168
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2018,12 +2018,12 @@ TextureImporter:
       name: arms_61
       rect:
         serializedVersion: 2
-        x: 87
-        y: 357
-        width: 19
-        height: 14
+        x: 128
+        y: 168
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2040,12 +2040,12 @@ TextureImporter:
       name: arms_62
       rect:
         serializedVersion: 2
-        x: 151
-        y: 362
-        width: 13
-        height: 11
+        x: 192
+        y: 168
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2062,12 +2062,12 @@ TextureImporter:
       name: arms_63
       rect:
         serializedVersion: 2
-        x: 214
-        y: 362
-        width: 14
-        height: 13
+        x: 256
+        y: 168
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2084,12 +2084,12 @@ TextureImporter:
       name: arms_64
       rect:
         serializedVersion: 2
-        x: 278
-        y: 362
-        width: 14
-        height: 12
+        x: 320
+        y: 168
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2106,12 +2106,12 @@ TextureImporter:
       name: arms_65
       rect:
         serializedVersion: 2
-        x: 343
-        y: 361
-        width: 14
-        height: 11
+        x: 384
+        y: 168
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2128,12 +2128,12 @@ TextureImporter:
       name: arms_66
       rect:
         serializedVersion: 2
-        x: 409
-        y: 358
-        width: 13
-        height: 12
+        x: 448
+        y: 168
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2150,12 +2150,12 @@ TextureImporter:
       name: arms_67
       rect:
         serializedVersion: 2
-        x: 477
-        y: 362
-        width: 11
-        height: 7
+        x: 512
+        y: 168
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2172,12 +2172,12 @@ TextureImporter:
       name: arms_68
       rect:
         serializedVersion: 2
-        x: 544
-        y: 361
-        width: 9
-        height: 11
+        x: 576
+        y: 168
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2194,12 +2194,12 @@ TextureImporter:
       name: arms_69
       rect:
         serializedVersion: 2
-        x: 555
-        y: 362
-        width: 6
-        height: 6
+        x: 0
+        y: 112
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2216,12 +2216,12 @@ TextureImporter:
       name: arms_70
       rect:
         serializedVersion: 2
-        x: 606
-        y: 362
-        width: 8
-        height: 7
+        x: 64
+        y: 112
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2238,12 +2238,12 @@ TextureImporter:
       name: arms_71
       rect:
         serializedVersion: 2
-        x: 608
-        y: 367
-        width: 7
-        height: 11
+        x: 128
+        y: 112
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2260,12 +2260,12 @@ TextureImporter:
       name: arms_72
       rect:
         serializedVersion: 2
-        x: 616
-        y: 367
-        width: 7
-        height: 10
+        x: 192
+        y: 112
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2282,12 +2282,12 @@ TextureImporter:
       name: arms_73
       rect:
         serializedVersion: 2
-        x: 168
-        y: 357
-        width: 6
-        height: 7
+        x: 256
+        y: 112
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2304,12 +2304,12 @@ TextureImporter:
       name: arms_74
       rect:
         serializedVersion: 2
-        x: 233
-        y: 357
-        width: 7
-        height: 7
+        x: 320
+        y: 112
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2326,12 +2326,12 @@ TextureImporter:
       name: arms_75
       rect:
         serializedVersion: 2
-        x: 296
-        y: 357
-        width: 7
-        height: 6
+        x: 384
+        y: 112
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2348,12 +2348,12 @@ TextureImporter:
       name: arms_76
       rect:
         serializedVersion: 2
-        x: 360
-        y: 355
-        width: 6
-        height: 6
+        x: 448
+        y: 112
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2370,12 +2370,12 @@ TextureImporter:
       name: arms_77
       rect:
         serializedVersion: 2
-        x: 479
-        y: 356
-        width: 10
-        height: 7
+        x: 512
+        y: 112
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2392,12 +2392,12 @@ TextureImporter:
       name: arms_78
       rect:
         serializedVersion: 2
-        x: 27
-        y: 312
-        width: 8
-        height: 12
+        x: 576
+        y: 112
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2414,12 +2414,12 @@ TextureImporter:
       name: arms_79
       rect:
         serializedVersion: 2
-        x: 30
-        y: 306
-        width: 7
-        height: 7
+        x: 0
+        y: 56
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2436,12 +2436,12 @@ TextureImporter:
       name: arms_80
       rect:
         serializedVersion: 2
-        x: 90
-        y: 312
-        width: 7
-        height: 12
+        x: 64
+        y: 56
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2458,12 +2458,12 @@ TextureImporter:
       name: arms_81
       rect:
         serializedVersion: 2
-        x: 94
-        y: 306
-        width: 7
-        height: 7
+        x: 128
+        y: 56
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2480,12 +2480,12 @@ TextureImporter:
       name: arms_82
       rect:
         serializedVersion: 2
-        x: 153
-        y: 311
-        width: 7
-        height: 12
+        x: 192
+        y: 56
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2502,12 +2502,12 @@ TextureImporter:
       name: arms_83
       rect:
         serializedVersion: 2
-        x: 158
-        y: 306
-        width: 7
-        height: 7
+        x: 256
+        y: 56
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2524,12 +2524,12 @@ TextureImporter:
       name: arms_84
       rect:
         serializedVersion: 2
-        x: 215
-        y: 310
-        width: 9
-        height: 11
+        x: 320
+        y: 56
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2546,12 +2546,12 @@ TextureImporter:
       name: arms_85
       rect:
         serializedVersion: 2
-        x: 221
-        y: 306
-        width: 16
-        height: 15
+        x: 384
+        y: 56
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2568,12 +2568,12 @@ TextureImporter:
       name: arms_86
       rect:
         serializedVersion: 2
-        x: 278
-        y: 309
-        width: 8
-        height: 7
+        x: 448
+        y: 56
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2590,12 +2590,12 @@ TextureImporter:
       name: arms_87
       rect:
         serializedVersion: 2
-        x: 285
-        y: 306
-        width: 16
-        height: 9
+        x: 512
+        y: 56
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2612,12 +2612,12 @@ TextureImporter:
       name: arms_88
       rect:
         serializedVersion: 2
-        x: 342
-        y: 306
-        width: 24
-        height: 9
+        x: 576
+        y: 56
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2634,12 +2634,12 @@ TextureImporter:
       name: arms_89
       rect:
         serializedVersion: 2
-        x: 405
-        y: 305
-        width: 13
-        height: 11
+        x: 0
+        y: 0
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2656,12 +2656,12 @@ TextureImporter:
       name: arms_90
       rect:
         serializedVersion: 2
-        x: 471
-        y: 306
-        width: 8
-        height: 10
+        x: 64
+        y: 0
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2678,12 +2678,12 @@ TextureImporter:
       name: arms_91
       rect:
         serializedVersion: 2
-        x: 536
-        y: 306
-        width: 8
-        height: 10
+        x: 128
+        y: 0
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2700,12 +2700,12 @@ TextureImporter:
       name: arms_92
       rect:
         serializedVersion: 2
-        x: 597
-        y: 300
-        width: 24
-        height: 13
+        x: 192
+        y: 0
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2722,12 +2722,12 @@ TextureImporter:
       name: arms_93
       rect:
         serializedVersion: 2
-        x: 424
-        y: 300
-        width: 6
-        height: 8
+        x: 256
+        y: 0
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2744,12 +2744,12 @@ TextureImporter:
       name: arms_94
       rect:
         serializedVersion: 2
-        x: 477
-        y: 302
-        width: 8
-        height: 9
+        x: 320
+        y: 0
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2766,12 +2766,12 @@ TextureImporter:
       name: arms_95
       rect:
         serializedVersion: 2
-        x: 542
-        y: 301
-        width: 8
-        height: 9
+        x: 384
+        y: 0
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2788,12 +2788,12 @@ TextureImporter:
       name: arms_96
       rect:
         serializedVersion: 2
-        x: 489
-        y: 294
-        width: 8
-        height: 7
+        x: 448
+        y: 0
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2810,12 +2810,12 @@ TextureImporter:
       name: arms_97
       rect:
         serializedVersion: 2
-        x: 553
-        y: 293
-        width: 9
-        height: 7
+        x: 512
+        y: 0
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2832,12 +2832,12 @@ TextureImporter:
       name: arms_98
       rect:
         serializedVersion: 2
-        x: 341
-        y: 253
-        width: 24
-        height: 13
+        x: 576
+        y: 0
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2850,1947 +2850,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: arms_99
-      rect:
-        serializedVersion: 2
-        x: 406
-        y: 262
-        width: 6
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 422fc51989a9fe950800000000000000
-      internalID: 6480568368873927204
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_100
-      rect:
-        serializedVersion: 2
-        x: 409
-        y: 255
-        width: 6
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 79b5db84b3b4c8ab0800000000000000
-      internalID: -5004542367919940713
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_101
-      rect:
-        serializedVersion: 2
-        x: 471
-        y: 253
-        width: 10
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f23c987562bdb4fb0800000000000000
-      internalID: -4662392031488130257
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_102
-      rect:
-        serializedVersion: 2
-        x: 535
-        y: 245
-        width: 19
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0a906b20e80246430800000000000000
-      internalID: 3775178181946247584
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_103
-      rect:
-        serializedVersion: 2
-        x: 597
-        y: 250
-        width: 6
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 20665104b5e96b850800000000000000
-      internalID: 6392470835853354498
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_104
-      rect:
-        serializedVersion: 2
-        x: 616
-        y: 254
-        width: 6
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 83afb2267676a81e0800000000000000
-      internalID: -2194828174663353800
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_105
-      rect:
-        serializedVersion: 2
-        x: 21
-        y: 245
-        width: 15
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7c97c2935e3a5eff0800000000000000
-      internalID: -7419619469133369
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_106
-      rect:
-        serializedVersion: 2
-        x: 39
-        y: 244
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bc25c6902ef858510800000000000000
-      internalID: 1550803847682478795
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_107
-      rect:
-        serializedVersion: 2
-        x: 85
-        y: 244
-        width: 14
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: dae662f87053f6650800000000000000
-      internalID: 6228255116259389101
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_108
-      rect:
-        serializedVersion: 2
-        x: 99
-        y: 244
-        width: 14
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6e1806bdf990506e0800000000000000
-      internalID: -1872079487917587994
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_109
-      rect:
-        serializedVersion: 2
-        x: 149
-        y: 245
-        width: 15
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4ec9ce91f92615b00800000000000000
-      internalID: 815541443005029604
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_110
-      rect:
-        serializedVersion: 2
-        x: 170
-        y: 246
-        width: 16
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d5e9c72cbeea84e50800000000000000
-      internalID: 6793872365491887709
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_111
-      rect:
-        serializedVersion: 2
-        x: 214
-        y: 245
-        width: 27
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: eebbfcaf942407c20800000000000000
-      internalID: 3202132220568386542
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_112
-      rect:
-        serializedVersion: 2
-        x: 279
-        y: 245
-        width: 27
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4c2e4ab65cba464a0800000000000000
-      internalID: -6600962289415429436
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_113
-      rect:
-        serializedVersion: 2
-        x: 420
-        y: 247
-        width: 7
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2fe8b4e04655c1ab0800000000000000
-      internalID: -5036056395082133774
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_114
-      rect:
-        serializedVersion: 2
-        x: 484
-        y: 246
-        width: 6
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9344927cc5b716bb0800000000000000
-      internalID: -4944535277467515847
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_115
-      rect:
-        serializedVersion: 2
-        x: 603
-        y: 249
-        width: 6
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8f6599ee0aac30ef0800000000000000
-      internalID: -143047970599119112
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_116
-      rect:
-        serializedVersion: 2
-        x: 21
-        y: 193
-        width: 23
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 50cb4d8f4a84dace0800000000000000
-      internalID: -1392376836401087483
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_117
-      rect:
-        serializedVersion: 2
-        x: 85
-        y: 194
-        width: 22
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8324b64e055d91ae0800000000000000
-      internalID: -1577995651010313672
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_118
-      rect:
-        serializedVersion: 2
-        x: 152
-        y: 200
-        width: 8
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 17739825357507dd0800000000000000
-      internalID: -2490394578557257871
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_119
-      rect:
-        serializedVersion: 2
-        x: 157
-        y: 194
-        width: 7
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2f0f39c02ea913d90800000000000000
-      internalID: -7119739240231735054
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_120
-      rect:
-        serializedVersion: 2
-        x: 217
-        y: 200
-        width: 7
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2797424796ab86150800000000000000
-      internalID: 5866143476732950898
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_121
-      rect:
-        serializedVersion: 2
-        x: 221
-        y: 194
-        width: 7
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 44a47c31da7792110800000000000000
-      internalID: 1236651157934787140
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_122
-      rect:
-        serializedVersion: 2
-        x: 278
-        y: 195
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ae25fe1915d7fa120800000000000000
-      internalID: 2427296513470190314
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_123
-      rect:
-        serializedVersion: 2
-        x: 340
-        y: 190
-        width: 20
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8f659154d4e9baf10800000000000000
-      internalID: 2282091690902247160
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_124
-      rect:
-        serializedVersion: 2
-        x: 473
-        y: 195
-        width: 8
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5724c44801cdabaf0800000000000000
-      internalID: -379749255062207883
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_125
-      rect:
-        serializedVersion: 2
-        x: 485
-        y: 189
-        width: 8
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7c4385cff81d35b50800000000000000
-      internalID: 6580833896862594247
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_126
-      rect:
-        serializedVersion: 2
-        x: 535
-        y: 194
-        width: 9
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fc4749f44e2756390800000000000000
-      internalID: -7825722452573129521
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_127
-      rect:
-        serializedVersion: 2
-        x: 541
-        y: 192
-        width: 10
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7825e75bb642480e0800000000000000
-      internalID: -2268648267262831993
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_128
-      rect:
-        serializedVersion: 2
-        x: 550
-        y: 193
-        width: 6
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8c5aff64c386b5950800000000000000
-      internalID: 6438854700354741704
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_129
-      rect:
-        serializedVersion: 2
-        x: 602
-        y: 197
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 525934cb837e1a170800000000000000
-      internalID: 8188079828399002917
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_130
-      rect:
-        serializedVersion: 2
-        x: 274
-        y: 188
-        width: 8
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 53935aea41c237190800000000000000
-      internalID: -7965974848547243723
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_131
-      rect:
-        serializedVersion: 2
-        x: 291
-        y: 190
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 95eda6b785a34e5a0800000000000000
-      internalID: -6493000611059278247
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_132
-      rect:
-        serializedVersion: 2
-        x: 336
-        y: 189
-        width: 7
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0c35b84dd885765e0800000000000000
-      internalID: -1916465750243322944
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_133
-      rect:
-        serializedVersion: 2
-        x: 401
-        y: 190
-        width: 6
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2c4a4653c7ce93ec0800000000000000
-      internalID: -3586575610008001342
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_134
-      rect:
-        serializedVersion: 2
-        x: 472
-        y: 189
-        width: 10
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4ff48c80dc7207840800000000000000
-      internalID: 5219715729691529204
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_135
-      rect:
-        serializedVersion: 2
-        x: 607
-        y: 191
-        width: 12
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b0df68be49413b5e0800000000000000
-      internalID: -1895148388353639157
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_136
-      rect:
-        serializedVersion: 2
-        x: 26
-        y: 141
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7b58e9a47814fc9a0800000000000000
-      internalID: -6210673311792331337
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_137
-      rect:
-        serializedVersion: 2
-        x: 89
-        y: 140
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8dd9a921aa91a9570800000000000000
-      internalID: 8474113867098267096
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_138
-      rect:
-        serializedVersion: 2
-        x: 155
-        y: 141
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d557796799ce73290800000000000000
-      internalID: -7910594076589197987
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_139
-      rect:
-        serializedVersion: 2
-        x: 219
-        y: 141
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9e1062b38a7997170800000000000000
-      internalID: 8176733347270492649
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_140
-      rect:
-        serializedVersion: 2
-        x: 283
-        y: 140
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a525db0bb4403c600800000000000000
-      internalID: 487237907820401242
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_141
-      rect:
-        serializedVersion: 2
-        x: 348
-        y: 139
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 51ae695de52d0d560800000000000000
-      internalID: 7336595097738734101
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_142
-      rect:
-        serializedVersion: 2
-        x: 410
-        y: 141
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a17b50cb33cfdc8c0800000000000000
-      internalID: -3977245596770257126
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_143
-      rect:
-        serializedVersion: 2
-        x: 473
-        y: 143
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fbfa2adbd8c601de0800000000000000
-      internalID: -1364471331065516097
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_144
-      rect:
-        serializedVersion: 2
-        x: 478
-        y: 137
-        width: 12
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: daf3ddb7eb1a7c380800000000000000
-      internalID: -8951007894881615955
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_145
-      rect:
-        serializedVersion: 2
-        x: 534
-        y: 144
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1a77cc2a51a2a18d0800000000000000
-      internalID: -2874939139708651615
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_146
-      rect:
-        serializedVersion: 2
-        x: 540
-        y: 138
-        width: 12
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 68354a088298af660800000000000000
-      internalID: 7420394143096263558
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_147
-      rect:
-        serializedVersion: 2
-        x: 594
-        y: 146
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 31d47bc7ae5ad3bf0800000000000000
-      internalID: -342935570076971757
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_148
-      rect:
-        serializedVersion: 2
-        x: 601
-        y: 142
-        width: 13
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a7f1e19d75bbd8720800000000000000
-      internalID: 2850140125174570874
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_149
-      rect:
-        serializedVersion: 2
-        x: 30
-        y: 135
-        width: 12
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d0e929cf102a305e0800000000000000
-      internalID: -1944532484677788147
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_150
-      rect:
-        serializedVersion: 2
-        x: 94
-        y: 134
-        width: 12
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5cb1b902a59ca4c70800000000000000
-      internalID: 8956192197910928325
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_151
-      rect:
-        serializedVersion: 2
-        x: 158
-        y: 135
-        width: 12
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 180823e249d04cf30800000000000000
-      internalID: 4594812449906131073
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_152
-      rect:
-        serializedVersion: 2
-        x: 223
-        y: 135
-        width: 12
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4c36b5d9a97975af0800000000000000
-      internalID: -407690550932970556
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_153
-      rect:
-        serializedVersion: 2
-        x: 287
-        y: 135
-        width: 12
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4a3eb489cc0195fa0800000000000000
-      internalID: -5811595373230431324
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_154
-      rect:
-        serializedVersion: 2
-        x: 351
-        y: 134
-        width: 11
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9744bf32a2338ea30800000000000000
-      internalID: 4244698904882005113
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_155
-      rect:
-        serializedVersion: 2
-        x: 415
-        y: 135
-        width: 12
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1a5a066a2529c79e0800000000000000
-      internalID: -1622260882083895903
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_156
-      rect:
-        serializedVersion: 2
-        x: 17
-        y: 86
-        width: 15
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e8150890a70a1fe50800000000000000
-      internalID: 6841425754958352782
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_157
-      rect:
-        serializedVersion: 2
-        x: 80
-        y: 86
-        width: 15
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 682d02a88e86d5030800000000000000
-      internalID: 3485057034613740166
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_158
-      rect:
-        serializedVersion: 2
-        x: 145
-        y: 86
-        width: 14
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 591d99aa3fee26280800000000000000
-      internalID: -9051409570754604651
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_159
-      rect:
-        serializedVersion: 2
-        x: 209
-        y: 86
-        width: 15
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b148e8fcc9516a230800000000000000
-      internalID: 3649628311271670811
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_160
-      rect:
-        serializedVersion: 2
-        x: 274
-        y: 86
-        width: 15
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 10ff778662e400f40800000000000000
-      internalID: 5692635855864725249
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_161
-      rect:
-        serializedVersion: 2
-        x: 347
-        y: 82
-        width: 16
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ba423d060ac6f3840800000000000000
-      internalID: 5205999130338600107
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_162
-      rect:
-        serializedVersion: 2
-        x: 411
-        y: 25
-        width: 20
-        height: 61
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0987baced2d85f110800000000000000
-      internalID: 1294095696322590864
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_163
-      rect:
-        serializedVersion: 2
-        x: 412
-        y: 84
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f7afc4702c9f25d70800000000000000
-      internalID: 9030554814572722815
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_164
-      rect:
-        serializedVersion: 2
-        x: 475
-        y: 84
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5f9aeac88d25ae2f0800000000000000
-      internalID: -942850081954027019
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_165
-      rect:
-        serializedVersion: 2
-        x: 479
-        y: 79
-        width: 12
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b0b2dbe7494dbfa40800000000000000
-      internalID: 5403145912207616779
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_166
-      rect:
-        serializedVersion: 2
-        x: 537
-        y: 85
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b3d9456e4fbe7b180800000000000000
-      internalID: -9099545085009945285
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_167
-      rect:
-        serializedVersion: 2
-        x: 541
-        y: 79
-        width: 17
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: dbedbd1f09507d8d0800000000000000
-      internalID: -2821780521433178435
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_168
-      rect:
-        serializedVersion: 2
-        x: 600
-        y: 79
-        width: 11
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 60bde186f6bf78240800000000000000
-      internalID: 4794076784265976582
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_169
-      rect:
-        serializedVersion: 2
-        x: 612
-        y: 86
-        width: 10
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 88e92462218ace110800000000000000
-      internalID: 1291591989053267592
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_170
-      rect:
-        serializedVersion: 2
-        x: 22
-        y: 23
-        width: 10
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c0743ac7c577f8e40800000000000000
-      internalID: 5660874495739774732
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_171
-      rect:
-        serializedVersion: 2
-        x: 35
-        y: 29
-        width: 12
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 878a4ef5d7911c1e0800000000000000
-      internalID: -2179432718400182152
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_172
-      rect:
-        serializedVersion: 2
-        x: 85
-        y: 23
-        width: 10
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8bf03e9565cd5f690800000000000000
-      internalID: -7568901335292899400
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_173
-      rect:
-        serializedVersion: 2
-        x: 99
-        y: 29
-        width: 10
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d216f5addb259a910800000000000000
-      internalID: 1849100097378279725
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_174
-      rect:
-        serializedVersion: 2
-        x: 152
-        y: 27
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 40526639fd084a3b0800000000000000
-      internalID: -5502131147000896252
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_175
-      rect:
-        serializedVersion: 2
-        x: 154
-        y: 23
-        width: 9
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 66c839c0355d9fc20800000000000000
-      internalID: 3240855959539780710
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_176
-      rect:
-        serializedVersion: 2
-        x: 166
-        y: 29
-        width: 11
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b53d9bf615924e970800000000000000
-      internalID: 8783190603022848859
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_177
-      rect:
-        serializedVersion: 2
-        x: 218
-        y: 28
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3b9806ae62f5ee420800000000000000
-      internalID: 2661169050568133043
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_178
-      rect:
-        serializedVersion: 2
-        x: 222
-        y: 23
-        width: 12
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 31ac58740ed557360800000000000000
-      internalID: 7166737599884020243
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_179
-      rect:
-        serializedVersion: 2
-        x: 282
-        y: 29
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5c26f39840cb59410800000000000000
-      internalID: 1483298379956970181
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_180
-      rect:
-        serializedVersion: 2
-        x: 287
-        y: 23
-        width: 12
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8d243e4782e9cea70800000000000000
-      internalID: 8857628463727854296
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_181
-      rect:
-        serializedVersion: 2
-        x: 348
-        y: 24
-        width: 19
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5621ef2cbf508b780800000000000000
-      internalID: -8667170904008158619
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_182
-      rect:
-        serializedVersion: 2
-        x: 476
-        y: 25
-        width: 21
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e8736cea63f8b71d0800000000000000
-      internalID: -3351928032623970418
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_183
-      rect:
-        serializedVersion: 2
-        x: 540
-        y: 28
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cdd0acdb8b24528c0800000000000000
-      internalID: -4024737330760118820
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_184
-      rect:
-        serializedVersion: 2
-        x: 544
-        y: 24
-        width: 9
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8b61e48d1b988d5d0800000000000000
-      internalID: -3037526551730186568
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_185
-      rect:
-        serializedVersion: 2
-        x: 603
-        y: 29
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f23c333a8e7f37140800000000000000
-      internalID: 4716385813329593135
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arms_186
-      rect:
-        serializedVersion: 2
-        x: 607
-        y: 23
-        width: 12
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f70960b5c24cf8990800000000000000
-      internalID: -7381465569452191617
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 26b3aa6c3653db342b4b4123914340c0
     internalID: 0
     vertices: []
     indices: 
@@ -4798,106 +2862,21 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":10.0,"y":10.0},"gridSpriteSize":{"x":64.0,"y":56.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       arms_0: 6206600535690629475
       arms_1: -388623627434415321
       arms_10: -6177150354904625235
-      arms_100: -5004542367919940713
-      arms_101: -4662392031488130257
-      arms_102: 3775178181946247584
-      arms_103: 6392470835853354498
-      arms_104: -2194828174663353800
-      arms_105: -7419619469133369
-      arms_106: 1550803847682478795
-      arms_107: 6228255116259389101
-      arms_108: -1872079487917587994
-      arms_109: 815541443005029604
       arms_11: 2077523062686022256
-      arms_110: 6793872365491887709
-      arms_111: 3202132220568386542
-      arms_112: -6600962289415429436
-      arms_113: -5036056395082133774
-      arms_114: -4944535277467515847
-      arms_115: -143047970599119112
-      arms_116: -1392376836401087483
-      arms_117: -1577995651010313672
-      arms_118: -2490394578557257871
-      arms_119: -7119739240231735054
       arms_12: -5380512396949594770
-      arms_120: 5866143476732950898
-      arms_121: 1236651157934787140
-      arms_122: 2427296513470190314
-      arms_123: 2282091690902247160
-      arms_124: -379749255062207883
-      arms_125: 6580833896862594247
-      arms_126: -7825722452573129521
-      arms_127: -2268648267262831993
-      arms_128: 6438854700354741704
-      arms_129: 8188079828399002917
       arms_13: -2943859275945784338
-      arms_130: -7965974848547243723
-      arms_131: -6493000611059278247
-      arms_132: -1916465750243322944
-      arms_133: -3586575610008001342
-      arms_134: 5219715729691529204
-      arms_135: -1895148388353639157
-      arms_136: -6210673311792331337
-      arms_137: 8474113867098267096
-      arms_138: -7910594076589197987
-      arms_139: 8176733347270492649
       arms_14: -2894669469468601127
-      arms_140: 487237907820401242
-      arms_141: 7336595097738734101
-      arms_142: -3977245596770257126
-      arms_143: -1364471331065516097
-      arms_144: -8951007894881615955
-      arms_145: -2874939139708651615
-      arms_146: 7420394143096263558
-      arms_147: -342935570076971757
-      arms_148: 2850140125174570874
-      arms_149: -1944532484677788147
       arms_15: -6155597776250417012
-      arms_150: 8956192197910928325
-      arms_151: 4594812449906131073
-      arms_152: -407690550932970556
-      arms_153: -5811595373230431324
-      arms_154: 4244698904882005113
-      arms_155: -1622260882083895903
-      arms_156: 6841425754958352782
-      arms_157: 3485057034613740166
-      arms_158: -9051409570754604651
-      arms_159: 3649628311271670811
       arms_16: -9148337377806889492
-      arms_160: 5692635855864725249
-      arms_161: 5205999130338600107
-      arms_162: 1294095696322590864
-      arms_163: 9030554814572722815
-      arms_164: -942850081954027019
-      arms_165: 5403145912207616779
-      arms_166: -9099545085009945285
-      arms_167: -2821780521433178435
-      arms_168: 4794076784265976582
-      arms_169: 1291591989053267592
       arms_17: -1103716278985324832
-      arms_170: 5660874495739774732
-      arms_171: -2179432718400182152
-      arms_172: -7568901335292899400
-      arms_173: 1849100097378279725
-      arms_174: -5502131147000896252
-      arms_175: 3240855959539780710
-      arms_176: 8783190603022848859
-      arms_177: 2661169050568133043
-      arms_178: 7166737599884020243
-      arms_179: 1483298379956970181
       arms_18: 5030118837391814127
-      arms_180: 8857628463727854296
-      arms_181: -8667170904008158619
-      arms_182: -3351928032623970418
-      arms_183: -4024737330760118820
-      arms_184: -3037526551730186568
-      arms_185: 4716385813329593135
-      arms_186: -7381465569452191617
       arms_19: -499879399243461965
       arms_2: -2269097441149833467
       arms_20: 4657211182299298299
@@ -4986,7 +2965,6 @@ TextureImporter:
       arms_96: 6362490516573835612
       arms_97: -8622396649749703338
       arms_98: 1826523521489934927
-      arms_99: 6480568368873927204
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

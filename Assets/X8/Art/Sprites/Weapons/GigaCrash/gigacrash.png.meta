@@ -76,7 +76,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -90,7 +90,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -113,10 +113,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -154,309 +154,309 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: gigacrash_0
+      name: gigacrash_000
       rect:
         serializedVersion: 2
-        x: 18
-        y: 174
-        width: 29
-        height: 37
+        x: 0
+        y: 168
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fb2875933d118fbd0800000000000000
-      internalID: -2596305586281282881
+      spriteID: 4079df8cf26f17d4abb10856372d6d25
+      internalID: 106347986
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: gigacrash_1
+      name: gigacrash_001
       rect:
         serializedVersion: 2
-        x: 88
-        y: 174
-        width: 17
-        height: 43
+        x: 64
+        y: 168
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d8303de9079a45d50800000000000000
-      internalID: 6725186444737053581
+      spriteID: 6866ff69559ca924f8b6d45af5dec8d3
+      internalID: 1113151695
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: gigacrash_2
+      name: gigacrash_002
       rect:
         serializedVersion: 2
-        x: 152
-        y: 174
-        width: 16
-        height: 43
+        x: 128
+        y: 168
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a59e0dcf230b05df0800000000000000
-      internalID: -193461050940528294
+      spriteID: bd4c6018c341e6e4f9a6a005786c8534
+      internalID: -1907504129
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: gigacrash_3
+      name: gigacrash_003
       rect:
         serializedVersion: 2
-        x: 212
-        y: 172
-        width: 26
-        height: 40
+        x: 192
+        y: 168
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4c64c627994a4dde0800000000000000
-      internalID: -1309240612701321532
+      spriteID: 7885006496e9bb240827d7bcf7e1010f
+      internalID: -2050273283
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: gigacrash_4
+      name: gigacrash_004
       rect:
         serializedVersion: 2
-        x: 11
-        y: 114
-        width: 45
-        height: 43
+        x: 0
+        y: 112
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8ba2fd0af61290740800000000000000
-      internalID: 5118659214807345848
+      spriteID: 11cd016c1af13db479ced806d22b7ea1
+      internalID: 1957952050
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: gigacrash_5
+      name: gigacrash_005
       rect:
         serializedVersion: 2
-        x: 75
-        y: 114
-        width: 45
-        height: 43
+        x: 64
+        y: 112
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 61fb3e2bca6c080b0800000000000000
-      internalID: -5728360280977326314
+      spriteID: 5584c933de1f51e409fc3c659cfa7533
+      internalID: 976928293
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: gigacrash_6
+      name: gigacrash_006
       rect:
         serializedVersion: 2
-        x: 140
-        y: 115
-        width: 43
-        height: 42
+        x: 128
+        y: 112
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 17696cf37a8889c60800000000000000
-      internalID: 7825154604467132017
+      spriteID: 538648a28adef4c47b99048ce45f6cdb
+      internalID: -261385980
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: gigacrash_7
+      name: gigacrash_007
       rect:
         serializedVersion: 2
-        x: 205
-        y: 115
-        width: 41
-        height: 42
+        x: 192
+        y: 112
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a77ea52d1f3d5d4a0800000000000000
-      internalID: -6569111445880248454
+      spriteID: 85fa5801cf2faea4d9da44cbe0b0fd0d
+      internalID: -1865858917
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: gigacrash_8
+      name: gigacrash_008
       rect:
         serializedVersion: 2
-        x: 14
-        y: 59
-        width: 39
-        height: 42
+        x: 0
+        y: 56
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d681f4e7e833d63f0800000000000000
-      internalID: -906011262934116243
+      spriteID: 7103cea82a9465e469bed45f54400922
+      internalID: 2081290690
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: gigacrash_9
+      name: gigacrash_009
       rect:
         serializedVersion: 2
-        x: 78
-        y: 60
-        width: 39
-        height: 41
+        x: 64
+        y: 56
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c3f71b19089f978b0800000000000000
-      internalID: -5153813967953363140
+      spriteID: 993241d6e1c4dac408792cc957beaf38
+      internalID: -539333658
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: gigacrash_10
+      name: gigacrash_010
       rect:
         serializedVersion: 2
-        x: 141
-        y: 59
-        width: 41
-        height: 42
+        x: 128
+        y: 56
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0543b1ba42fdc03d0800000000000000
-      internalID: -3238968683403725744
+      spriteID: 1cf96809c94974046beb1ac0229b0c4a
+      internalID: 15317005
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: gigacrash_11
+      name: gigacrash_012
       rect:
         serializedVersion: 2
-        x: 208
-        y: 59
-        width: 35
-        height: 42
+        x: 192
+        y: 56
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5de2f42df08150520800000000000000
-      internalID: 2667564810518867669
+      spriteID: 5ad89fe024a8e2f4292c1fc23535aaf9
+      internalID: 223097986
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: gigacrash_12
+      name: gigacrash_013
       rect:
         serializedVersion: 2
-        x: 20
-        y: 4
-        width: 26
-        height: 40
+        x: 0
+        y: 0
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cd512b769a1de6430800000000000000
-      internalID: 3778187662929827292
+      spriteID: 9c26e3e2980d7ff4a8bcd3baed243875
+      internalID: -1490838000
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: gigacrash_13
+      name: gigacrash_014
       rect:
         serializedVersion: 2
-        x: 83
-        y: 3
-        width: 28
-        height: 42
+        x: 64
+        y: 0
+        width: 64
+        height: 56
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5b809c6afa1ba2cd0800000000000000
-      internalID: -2582056068367972171
+      spriteID: 96b0e842f4326f74d910ad1123067894
+      internalID: 712712113
       vertices: []
       indices: 
       edges: []
@@ -465,7 +465,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5196106fcf913654b838059b5b4368d1
     internalID: 0
     vertices: []
     indices: 
@@ -475,20 +475,20 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      gigacrash_0: -2596305586281282881
-      gigacrash_1: 6725186444737053581
-      gigacrash_10: -3238968683403725744
-      gigacrash_11: 2667564810518867669
-      gigacrash_12: 3778187662929827292
-      gigacrash_13: -2582056068367972171
-      gigacrash_2: -193461050940528294
-      gigacrash_3: -1309240612701321532
-      gigacrash_4: 5118659214807345848
-      gigacrash_5: -5728360280977326314
-      gigacrash_6: 7825154604467132017
-      gigacrash_7: -6569111445880248454
-      gigacrash_8: -906011262934116243
-      gigacrash_9: -5153813967953363140
+      gigacrash_000: 106347986
+      gigacrash_001: 1113151695
+      gigacrash_002: -1907504129
+      gigacrash_003: -2050273283
+      gigacrash_004: 1957952050
+      gigacrash_005: 976928293
+      gigacrash_006: -261385980
+      gigacrash_007: -1865858917
+      gigacrash_008: 2081290690
+      gigacrash_009: -539333658
+      gigacrash_010: 15317005
+      gigacrash_012: 223097986
+      gigacrash_013: -1490838000
+      gigacrash_014: 712712113
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

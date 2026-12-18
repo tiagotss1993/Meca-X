@@ -46,7 +46,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -60,7 +60,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -83,10 +83,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -124,29 +124,29 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ThunderDancerCharged__flash_0
+      name: ThunderDancerCharged__flash_000
       rect:
         serializedVersion: 2
-        x: 8
-        y: 168
-        width: 64
-        height: 64
+        x: 0
+        y: 160
+        width: 80
+        height: 80
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: df6fcc3eaf16868a0800000000000000
-      internalID: -6311687147568171267
+      spriteID: 66fd1559ecb28874c9f4c1775ac5e1d3
+      internalID: 1369283689
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ThunderDancerCharged__flash_1
+      name: ThunderDancerCharged__flash_001
       rect:
         serializedVersion: 2
         x: 80
@@ -154,59 +154,169 @@ TextureImporter:
         width: 80
         height: 80
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bc02b6ead042cfc60800000000000000
-      internalID: 7853191491406733515
+      spriteID: 6853f38d5e5bcc246bcb070f17b7a8e2
+      internalID: -183053644
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ThunderDancerCharged__flash_2
+      name: ThunderDancerCharged__flash_002
       rect:
         serializedVersion: 2
-        x: 159
-        y: 159
-        width: 81
-        height: 81
+        x: 160
+        y: 160
+        width: 80
+        height: 80
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 456284bb570650f40800000000000000
-      internalID: 5694063362649368148
+      spriteID: ca4043a4ca8489341aafe26725630b3a
+      internalID: -1921082001
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ThunderDancerCharged__flash_3
+      name: ThunderDancerCharged__flash_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 283b691fdebcf8d46a7bd3940e9ae249
+      internalID: 654572585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThunderDancerCharged__flash_004
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 80
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc8c05003e9af934d8a868f770f6f98c
+      internalID: 1029448590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThunderDancerCharged__flash_005
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 80
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 796f8f95b5511614db2f0e4388c7cc3d
+      internalID: 808486049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThunderDancerCharged__flash_006
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 161
-        height: 161
+        width: 80
+        height: 80
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6b1fb7a71a09ad180800000000000000
-      internalID: -9089793874674847306
+      spriteID: dba58b5e857fde142bd6e2f6046273ed
+      internalID: -1878958157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThunderDancerCharged__flash_007
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ebc52e0dcf378c48a86132e10871cdc
+      internalID: 135673324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThunderDancerCharged__flash_008
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 704660f478f389b42b8f046c9d2a8cea
+      internalID: -938428577
       vertices: []
       indices: 
       edges: []
@@ -215,7 +325,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 2004de8437315e84bbb6dfebf1008caf
     internalID: 0
     vertices: []
     indices: 
@@ -225,10 +335,15 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ThunderDancerCharged__flash_0: -6311687147568171267
-      ThunderDancerCharged__flash_1: 7853191491406733515
-      ThunderDancerCharged__flash_2: 5694063362649368148
-      ThunderDancerCharged__flash_3: -9089793874674847306
+      ThunderDancerCharged__flash_000: 1369283689
+      ThunderDancerCharged__flash_001: -183053644
+      ThunderDancerCharged__flash_002: -1921082001
+      ThunderDancerCharged__flash_003: 654572585
+      ThunderDancerCharged__flash_004: 1029448590
+      ThunderDancerCharged__flash_005: 808486049
+      ThunderDancerCharged__flash_006: -1878958157
+      ThunderDancerCharged__flash_007: 135673324
+      ThunderDancerCharged__flash_008: -938428577
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -49,7 +49,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -63,7 +63,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -86,10 +86,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -127,7 +127,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: CrystalWallStarterProjectile__animatedSprite_0
+      name: CrystalWallStarterProjectile__animatedSprite_000
       rect:
         serializedVersion: 2
         x: 0
@@ -135,21 +135,65 @@ TextureImporter:
         width: 8
         height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d5fea82048ec70ff0800000000000000
-      internalID: -69860202827288739
+      spriteID: 29b9d8a89132137438aea7d8fe4a1000
+      internalID: -2088275413
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CrystalWallStarterProjectile__animatedSprite_1
+      name: CrystalWallStarterProjectile__animatedSprite_001
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 8
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb01ab343820b964fbb8c9e85518837e
+      internalID: -324981034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalWallStarterProjectile__animatedSprite_002
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 8
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b3170f04bae4604c9bd3e7d0e55e0c0
+      internalID: -851177028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalWallStarterProjectile__animatedSprite_003
       rect:
         serializedVersion: 2
         x: 0
@@ -157,81 +201,59 @@ TextureImporter:
         width: 8
         height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ad3a38cbc32510da0800000000000000
-      internalID: -5980408409357048870
+      spriteID: 19e4800a25b0856469351d150c785655
+      internalID: -220298479
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CrystalWallStarterProjectile__animatedSprite_2
+      name: CrystalWallStarterProjectile__animatedSprite_004
       rect:
         serializedVersion: 2
-        x: 7
-        y: 7
-        width: 10
-        height: 9
+        x: 8
+        y: 0
+        width: 8
+        height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: db919c39e360ddee0800000000000000
-      internalID: -1234823856992478787
+      spriteID: 191fc9735cc8a4a4e8461f65e73d8cca
+      internalID: -2141971648
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CrystalWallStarterProjectile__animatedSprite_3
-      rect:
-        serializedVersion: 2
-        x: 9
-        y: 1
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 776f4a6ae8cb10990800000000000000
-      internalID: -7421443390062659977
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: CrystalWallStarterProjectile__animatedSprite_4
+      name: CrystalWallStarterProjectile__animatedSprite_005
       rect:
         serializedVersion: 2
         x: 16
-        y: 2
+        y: 0
         width: 8
-        height: 14
+        height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2514e741dbbf4b470800000000000000
-      internalID: 8409623193718767954
+      spriteID: daa0993ada4514c4e89239645a235358
+      internalID: -1823831817
       vertices: []
       indices: 
       edges: []
@@ -240,7 +262,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 0ccdf6e4906864c41aaf485ad9332b2d
     internalID: 0
     vertices: []
     indices: 
@@ -250,11 +272,12 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      CrystalWallStarterProjectile__animatedSprite_0: -69860202827288739
-      CrystalWallStarterProjectile__animatedSprite_1: -5980408409357048870
-      CrystalWallStarterProjectile__animatedSprite_2: -1234823856992478787
-      CrystalWallStarterProjectile__animatedSprite_3: -7421443390062659977
-      CrystalWallStarterProjectile__animatedSprite_4: 8409623193718767954
+      CrystalWallStarterProjectile__animatedSprite_000: -2088275413
+      CrystalWallStarterProjectile__animatedSprite_001: -324981034
+      CrystalWallStarterProjectile__animatedSprite_002: -851177028
+      CrystalWallStarterProjectile__animatedSprite_003: -220298479
+      CrystalWallStarterProjectile__animatedSprite_004: -2141971648
+      CrystalWallStarterProjectile__animatedSprite_005: -1823831817
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

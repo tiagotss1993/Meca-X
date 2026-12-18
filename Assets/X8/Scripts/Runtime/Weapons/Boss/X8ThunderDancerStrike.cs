@@ -3,12 +3,12 @@ using UnityEngine;
 
 /// <summary>
 /// Porte de ThunderDancerCharged.gd (o "impacto"): toca "flash" e depois a animação do raio; o dano só existe entre
-/// os quadros 3 e 4 de ~12. Animator: estado "strike" com 'frameCount' quadros (padrão 13); o flash é opcional.
+/// os quadros 3 e 4 de ~12. Animator: estado "default" com frameCount quadros (14); o flash é opcional.
 /// </summary>
 public class X8ThunderDancerStrike : X8PlayerProjectile
 {
-    public int frameCount = 13;
-    public string strikeState = "strike";
+    public int frameCount = 14;
+    public string strikeState = "default";
     bool damageOn;
 
     protected override void Awake() { base.Awake(); DisableDamage(); }

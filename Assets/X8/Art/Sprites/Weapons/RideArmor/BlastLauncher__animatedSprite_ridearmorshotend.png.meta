@@ -43,7 +43,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -57,7 +57,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -80,10 +80,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -121,67 +121,89 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: BlastLauncher__animatedSprite_ridearmorshotend_0
+      name: BlastLauncher__animatedSprite_ridearmorshotend_000
       rect:
         serializedVersion: 2
-        x: 23
-        y: 87
-        width: 18
-        height: 18
+        x: 0
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0890ae90f25b0d140800000000000000
-      internalID: 4742489621255555456
+      spriteID: 48012b6b53bf947498ec1d2a958773b5
+      internalID: -1869066771
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BlastLauncher__animatedSprite_ridearmorshotend_1
+      name: BlastLauncher__animatedSprite_ridearmorshotend_001
       rect:
         serializedVersion: 2
-        x: 89
-        y: 89
-        width: 14
-        height: 14
+        x: 64
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4b47245fa11ac23a0800000000000000
-      internalID: -6688794209396034380
+      spriteID: d71ea4dff9ed26d4abf4c51a5d3d4455
+      internalID: 241489009
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BlastLauncher__animatedSprite_ridearmorshotend_2
+      name: BlastLauncher__animatedSprite_ridearmorshotend_002
       rect:
         serializedVersion: 2
-        x: 29
-        y: 29
-        width: 6
-        height: 6
+        x: 0
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0f7b56e4f157bf720800000000000000
-      internalID: 2881025163953289200
+      spriteID: 5cd60e2da4ad1214cacc6228d18d8252
+      internalID: -630837350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlastLauncher__animatedSprite_ridearmorshotend_003
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 965830b915bc5234f911bc18965ebd23
+      internalID: -5691706
       vertices: []
       indices: 
       edges: []
@@ -190,7 +212,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: a50cfe7a97725e54ab579e826cb94c5b
     internalID: 0
     vertices: []
     indices: 
@@ -200,9 +222,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      BlastLauncher__animatedSprite_ridearmorshotend_0: 4742489621255555456
-      BlastLauncher__animatedSprite_ridearmorshotend_1: -6688794209396034380
-      BlastLauncher__animatedSprite_ridearmorshotend_2: 2881025163953289200
+      BlastLauncher__animatedSprite_ridearmorshotend_000: -1869066771
+      BlastLauncher__animatedSprite_ridearmorshotend_001: 241489009
+      BlastLauncher__animatedSprite_ridearmorshotend_002: -630837350
+      BlastLauncher__animatedSprite_ridearmorshotend_003: -5691706
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
