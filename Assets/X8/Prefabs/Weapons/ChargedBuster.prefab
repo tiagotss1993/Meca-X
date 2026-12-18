@@ -209,6 +209,6 @@ MonoBehaviour:
   destroyOnHit: 1
   hitMask:
     serializedVersion: 2
-    m_Bits: 4294966783
+    m_Bits: 1527
   hitEffect: {fileID: 7895381440919929813, guid: d728cf178ecbc304dac29644f88d8a9a, type: 3}
   hitEffectOffsetPixels: 14

@@ -107,5 +107,3 @@ public class X8SqueezeBomb : X8PlayerProjectile
 
     protected override void OnScreenExit() { }                      // a bomba não some por sair da tela
 }
-
-

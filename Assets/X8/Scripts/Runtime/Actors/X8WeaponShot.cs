@@ -130,14 +130,3 @@ public class X8WeaponShot : X8Actor
     void OnBecameInvisible() { if (countdownToDestruction <= 0f && timerSinceSpawn > 0.1f) countdownToDestruction = 0.01f; }
     public bool CanBeHit() => Renderer == null || Renderer.enabled;
 }
-
-/// <summary>Porte de actual_center.gd: repassa dano para outro ator (ex.: um corpo grande com centro real).</summary>
-public class X8ActualCenter : MonoBehaviour, IDamageable
-{
-    public X8Actor damageTarget;
-    public void TakeDamage(float amount, Vector2 sourcePosition)
-    {
-        if (damageTarget) damageTarget.Damage(amount, this);
-        else Debug.LogError("X8ActualCenter: sem alvo de dano", this);
-    }
-}

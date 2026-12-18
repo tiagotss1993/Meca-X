@@ -1,105 +1,64 @@
 #if UNITY_EDITOR
-using System.Linq;
+using System.IO;
 using UnityEditor;
-using UnityEditor.Animations;
 using UnityEngine;
 
 /// <summary>
-/// Cria os 3 prefabs de tiro do X e os efeitos de impacto:
-///   nível 0  Lemon          (lemon.json)        dano 1,  velocidade 360 px/s
-///   nível 1  Medium Buster  (medium_shot.json)  dano 5,  velocidade 360 px/s
-///   nível 2  Charged Buster (heavy_shot.json)   dano 10, velocidade 420 px/s
-/// (nível 3 / super usa o mesmo prefab pesado, como no original.)
-/// Antes: importe lemon.json, medium_shot.json e heavy_shot.json com o AsepriteJsonImporter e coloque
-/// lemon_hit.png e charge_hit.png (pasta Effects) no projeto.
-/// Se um objeto com PlayerController2D estiver selecionado na cena, os prefabs são atribuídos a ele.
+/// Tools > X8 > Criar prefabs do Buster (esqueleto): Lemon, IcarusLemon, Medium, Charged, Triad (Triple), AuxHeavy e Laser
+/// em Assets/X8/Prefabs/Weapons/Buster, com colliders e valores do Godot. Faltam sprites/animações. Configure hitMask/groundMask.
+/// Depois: PlayerController2D.shotPrefabs = [Lemon, Medium, Charged]; X8PlayerArmor.hermesShots = [Lemon, Medium, Charged, Triad];
+/// icarusShots = [IcarusLemon, Medium, Charged, Laser]; X8AltFire.lemon = Lemon, icarusLemon = IcarusLemon.
 /// </summary>
 public static class X8BusterPrefabBuilder
 {
-    const string OutDir = "Assets/X8/Prefabs/Weapons";
+    const string Dir = "Assets/X8/Prefabs/Weapons/Buster";
+    const float P = 1f / 16f;
 
-    [MenuItem("Tools/X8/Create Buster Prefabs")]
-    static void Build()
+    [MenuItem("Tools/X8/Criar prefabs do Buster (esqueleto)")]
+    public static void Build()
     {
-        float ppu = EditorPrefs.GetInt("X8Ase.ppu", 16);
-        if (!AssetDatabase.IsValidFolder(OutDir)) AssetDatabase.CreateFolder("Assets", "X8Prefabs");
+        Directory.CreateDirectory(Dir);
 
-        var hitBasic = MakeHit("HitBasic", "lemon_hit", ppu);
-        var hitBig = MakeHit("HitBig", "charge_hit", ppu);
+        var lemon = Shot("Lemon", new Vector2(30, 22), new Vector2(1, 0), 360f, 1f, 1f, 1f, false, true, 0.2f);
+        lemon.GetComponent<X8BusterShot>().randomizeFirstFrame = true;
+        var icarusLemon = Shot("IcarusLemon", new Vector2(30, 26), new Vector2(1, 0), 360f, 4f, 1.15f, 3f, false, true, 0.2f);
+        var medium = Shot("Medium", new Vector2(30, 32), new Vector2(1, 0), 360f, 5f, 5f, 10f, true, true, 0.4f);
+        var charged = Shot("Charged", new Vector2(34, 36), new Vector2(3, 0), 420f, 10f, 10f, 15f, true, false, 0.4f);
 
-        var lemon  = MakeShot("Lemon", "lemon", new Vector2(30, 22), new Vector2(1, 0), 360f, 1f, hitBasic, ppu);
-        var medium = MakeShot("MediumBuster", "medium_shot", new Vector2(30, 32), Vector2.zero, 360f, 5f, hitBasic, ppu);
-        var heavy  = MakeShot("ChargedBuster", "heavy_shot", new Vector2(34, 36), Vector2.zero, 420f, 10f, hitBig, ppu);
+        var aux = Shot("AuxHeavy", new Vector2(34, 38), new Vector2(3, 0), 350f, 10f, 5f, 20f, true, false, 0.4f, typeof(X8AuxHeavyBuster));
+        var triad = Shot("Triad", new Vector2(46, 38), new Vector2(9, 0), 350f, 15f, 12f, 20f, true, false, 0.6f, typeof(X8TripleBuster));
+        triad.GetComponent<X8TripleBuster>().auxiliary = aux.GetComponent<X8AuxHeavyBuster>();
+        EditorUtility.SetDirty(triad);
 
-        if (lemon == null || medium == null || heavy == null)
-        {
-            Debug.LogError("X8: não achei os controllers lemon / medium_shot / heavy_shot. Importe os JSON antes.");
-            return;
-        }
-
-        var player = Selection.activeGameObject ? Selection.activeGameObject.GetComponent<PlayerController2D>() : null;
-        if (player != null)
-        {
-            Undo.RecordObject(player, "Atribuir tiros");
-            player.shotPrefabs = new[] { lemon, medium, heavy };
-            EditorUtility.SetDirty(player);
-            Debug.Log("X8: prefabs atribuídos em PlayerController2D.shotPrefabs.");
-        }
-        else Debug.Log("X8: prefabs criados em Assets/X8/Prefabs/Weapons. Arraste [Lemon, MediumBuster, ChargedBuster] em Shot Prefabs do PlayerController2D.");
+        var go = new GameObject("Laser");
+        go.AddComponent<SpriteRenderer>();
+        var bc = go.AddComponent<BoxCollider2D>(); bc.size = new Vector2(703, 34) * P; bc.offset = new Vector2(313.5f, 0) * P; bc.isTrigger = true;
+        var rb = go.AddComponent<Rigidbody2D>(); rb.bodyType = RigidbodyType2D.Kinematic; rb.gravityScale = 0;
+        var l = go.AddComponent<X8LaserBuster>(); l.damage = 2f; l.popInTime = 0f;
+        Save(go, "Laser");
         AssetDatabase.SaveAssets();
+        Debug.Log("X8: prefabs do Buster criados em " + Dir);
     }
 
-    static GameObject MakeHit(string name, string textureName, float ppu)
+    static GameObject Shot(string name, Vector2 sizePx, Vector2 offPx, float speedPx, float dmg, float dmgBoss, float dmgWeak,
+                           bool pierce, bool deflectable, float outside, System.Type type = null)
     {
-        var tex = FindAsset<Texture2D>(textureName);
-        if (tex == null) { Debug.LogWarning($"X8: textura '{textureName}' não encontrada; sem efeito de impacto."); return null; }
         var go = new GameObject(name);
-        var sr = go.AddComponent<SpriteRenderer>(); sr.sortingOrder = 60;
-        var a = go.AddComponent<GridSpriteAnimator>();
-        a.texture = tex; a.hframes = 2; a.vframes = 2; a.fps = 32f; a.loop = false; a.destroyOnEnd = true;
-        a.pixelsPerUnit = ppu; a.flipYChance = 0.5f;
-        var prefab = PrefabUtility.SaveAsPrefabAsset(go, $"{OutDir}/{name}.prefab");
+        go.AddComponent<SpriteRenderer>();
+        var bc = go.AddComponent<BoxCollider2D>(); bc.size = sizePx * P; bc.offset = new Vector2(offPx.x, -offPx.y) * P; bc.isTrigger = true;
+        var rb = go.AddComponent<Rigidbody2D>(); rb.bodyType = RigidbodyType2D.Kinematic; rb.gravityScale = 0;
+        var s = (X8BusterShot)go.AddComponent(type ?? typeof(X8BusterShot));
+        s.speed = speedPx; s.damage = dmg; s.damageToBosses = dmgBoss; s.damageToWeakness = dmgWeak;
+        s.pierceKills = pierce; s.deflectable = deflectable; s.timeOutsideScreen = outside;
+        s.popInTime = name == "Lemon" ? 0.016f : 0.048f;
+        return Save(go, name);
+    }
+
+    static GameObject Save(GameObject go, string name)
+    {
+        var prefab = PrefabUtility.SaveAsPrefabAsset(go, $"{Dir}/{name}.prefab");
         Object.DestroyImmediate(go);
         return prefab;
-    }
-
-    static Projectile MakeShot(string name, string sheetName, Vector2 sizePx, Vector2 offsetPx, float speed, float damage, GameObject hit, float ppu)
-    {
-        var ctrl = FindAsset<AnimatorController>(sheetName);
-        var tex = FindAsset<Texture2D>(sheetName);
-        if (ctrl == null || tex == null) return null;
-
-        var go = new GameObject(name);
-        var sr = go.AddComponent<SpriteRenderer>(); sr.sortingOrder = 6;
-        var first = AssetDatabase.LoadAllAssetsAtPath(AssetDatabase.GetAssetPath(tex)).OfType<Sprite>().OrderBy(s => s.name).FirstOrDefault();
-        if (first) sr.sprite = first;
-        go.AddComponent<Animator>().runtimeAnimatorController = ctrl;
-
-        var col = go.AddComponent<BoxCollider2D>();
-        col.isTrigger = true; col.size = sizePx / ppu; col.offset = offsetPx / ppu;
-
-        var rb = go.AddComponent<Rigidbody2D>(); rb.bodyType = RigidbodyType2D.Kinematic; rb.gravityScale = 0f;
-
-        var p = go.AddComponent<Projectile>();
-        p.speed = speed; p.damage = damage; p.lifetime = 1.5f; p.hitEffect = hit;
-        int player = LayerMask.GetMask("Player");
-        p.hitMask = ~player;                           // acerta tudo, menos a layer "Player" (se existir)
-
-        var prefab = PrefabUtility.SaveAsPrefabAsset(go, $"{OutDir}/{name}.prefab");
-        Object.DestroyImmediate(go);
-        return prefab.GetComponent<Projectile>();
-    }
-
-    static T FindAsset<T>(string name) where T : Object
-    {
-        string filter = typeof(T) == typeof(AnimatorController) ? "t:AnimatorController " + name : "t:" + typeof(T).Name + " " + name;
-        foreach (var guid in AssetDatabase.FindAssets(filter))
-        {
-            string path = AssetDatabase.GUIDToAssetPath(guid);
-            if (System.IO.Path.GetFileNameWithoutExtension(path) == name)
-                return AssetDatabase.LoadAssetAtPath<T>(path);
-        }
-        return null;
     }
 }
 #endif

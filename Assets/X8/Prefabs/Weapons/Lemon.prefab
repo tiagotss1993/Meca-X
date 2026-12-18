@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5272356780952783680}
   - component: {fileID: 8302258515421576152}
+  - component: {fileID: 3745270631012165441}
   - component: {fileID: 9040190855379331914}
   - component: {fileID: 6018896509688315695}
   - component: {fileID: 4270511083593064429}
@@ -96,6 +97,27 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!114 &3745270631012165441
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3802381918726652469}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70c8ffac2f64637478e36ff0898aaef2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GridSpriteAnimator
+  texture: {fileID: 2800000, guid: 315af4d484a1f114ba8c1173d257e0bc, type: 3}
+  hframes: 3
+  vframes: 3
+  fps: 32
+  loop: 0
+  destroyOnEnd: 1
+  pixelsPerUnit: 16
+  flipXChance: 0
+  flipYChance: 0.5
 --- !u!95 &9040190855379331914
 Animator:
   serializedVersion: 7
@@ -104,7 +126,7 @@ Animator:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3802381918726652469}
-  m_Enabled: 1
+  m_Enabled: 0
   m_Avatar: {fileID: 0}
   m_Controller: {fileID: 9100000, guid: 7d458bbc1e1d04247ab96069209147c7, type: 2}
   m_CullingMode: 0
@@ -209,6 +231,6 @@ MonoBehaviour:
   destroyOnHit: 1
   hitMask:
     serializedVersion: 2
-    m_Bits: 1527
+    m_Bits: 1088
   hitEffect: {fileID: 722068444132428048, guid: 9397d7ead0944224781357dc99b20d73, type: 3}
   hitEffectOffsetPixels: 14

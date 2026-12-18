@@ -59,10 +59,3 @@ public static class X8Achievements
     public static List<X8Achievement> GetLockedList() => List.Where(a => !a.Unlocked).ToList();
     public static bool GotAll() => GetLockedList().Count == 0;
 }
-
-/// <summary>Porte de AchievementUnlocker.gd: componente com a conquista arrastada; chame FireAchievement() (UnityEvent, animação...).</summary>
-public class X8AchievementUnlocker : MonoBehaviour
-{
-    public X8Achievement achievement;
-    public void FireAchievement() { if (achievement) X8Achievements.Unlock(achievement.Id); }
-}

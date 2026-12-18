@@ -3,12 +3,6 @@ using System.Collections.Generic;
 using System.Reflection;
 using UnityEngine;
 
-/// <summary>Implemente em objetos que criam "filhos" que o spawner deve passar a acompanhar (signal spawned_child).</summary>
-public interface IX8SpawnsChildren { event Action<GameObject, bool> SpawnedChild; }
-
-/// <summary>Implemente em componentes que desligam o dano por toque (DamageOnTouch.deactivate()).</summary>
-public interface IX8Deactivatable { void Deactivate(); }
-
 /// <summary>
 /// Porte de Spawner.gd: cria o prefab quando o jogador está perto mas o ponto está fora da tela, destrói
 /// quando fica longe/fora da tela por muito tempo e recria depois de 'waitTimeBeforeRespawn'.

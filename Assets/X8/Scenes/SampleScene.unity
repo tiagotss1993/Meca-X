@@ -119,6 +119,100 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &10612297
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 10612298}
+  - component: {fileID: 10612300}
+  - component: {fileID: 10612299}
+  m_Layer: 8
+  m_Name: ZoneMask (12)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &10612298
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 10612297}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 72, y: 72, z: 0}
+  m_LocalScale: {x: 32, y: 14.137199, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1379352302}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &10612299
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 10612297}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba1fcb1f678aed543b18a54a6cf8590b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraLimitZone
+  limitsRect: {fileID: 10612300}
+  disabled: 0
+  debug: 0
+--- !u!61 &10612300
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 10612297}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.48433316, y: 7.998475}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 0.9668938, y: 1.0010433}
+  m_EdgeRadius: 0
 --- !u!1 &34974663
 GameObject:
   m_ObjectHideFlags: 0
@@ -9790,7 +9884,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -11243,6 +11337,7 @@ Transform:
   - {fileID: 1687532993}
   - {fileID: 1611076700}
   - {fileID: 233329225}
+  - {fileID: 10612298}
   - {fileID: 658869351}
   - {fileID: 1921233954}
   - {fileID: 832951862}
@@ -14169,6 +14264,7 @@ GameObject:
   - component: {fileID: 1737520610}
   - component: {fileID: 1737520609}
   - component: {fileID: 1737520608}
+  - component: {fileID: 1737520613}
   m_Layer: 10
   m_Name: SmallBat (1)
   m_TagString: Untagged
@@ -14362,13 +14458,40 @@ Transform:
   m_GameObject: {fileID: 1737520607}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 5.42, y: 9.45, z: 0}
+  m_LocalPosition: {x: 7.45, y: 12.58, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 496399063}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1737520613
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1737520607}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 49104e6b6fd83024994bf8b7429a5423, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::X8Actor
+  debugLogs: 0
+  active: 1
+  maxHealth: 32
+  sprite: {fileID: 0}
+  groundMask:
+    serializedVersion: 2
+    m_Bits: 64
+  currentHealth: 0
+  velocity: {x: 0, y: 0}
+  bonusVelocity: {x: 0, y: 0}
+  finalVelocity: {x: 0, y: 0}
+  direction: {x: 0, y: 0}
+  facingRight: 1
+  invulnerability: 0
+  timeSinceOnFloor: 0
 --- !u!1 &1741861270
 GameObject:
   m_ObjectHideFlags: 0
@@ -16061,9 +16184,9 @@ MonoBehaviour:
   canJumpOffLadder: 1
   shotPoint: {fileID: 381054712}
   shotPrefabs:
-  - {fileID: 4238603335008038196, guid: a574b9ca776ed1a45a31db1474b137ca, type: 3}
-  - {fileID: 1748090033796186654, guid: 7c34180e926f55244b4c5c176d87e55b, type: 3}
-  - {fileID: 8491396091451996232, guid: ec3f8fd20f18ba347aaca84020dc42d9, type: 3}
+  - {fileID: 420715482948699899, guid: 71b3589de0b4a5749b06fa394bdae648, type: 3}
+  - {fileID: 1684420446709166222, guid: 89ef67ae70850174dba2f8a202fb5a35, type: 3}
+  - {fileID: 1322178090539358073, guid: c3b59aecfa4af4946a43775da1152233, type: 3}
   maxShotsAlive: 3
   armPointDuration: 0.3
   minimumChargeTime: 0.5
@@ -16169,7 +16292,7 @@ Transform:
   m_GameObject: {fileID: 1919807817}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 71.46, y: 107.35, z: 0}
+  m_LocalPosition: {x: 9.85, y: 5.92, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -16265,27 +16388,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WeaponSwitcher
   bossWeapons:
-  - data: {fileID: 11400000, guid: 415628dd0ca722d4d8ce70504ec1dd0c, type: 2}
-    active: 1
-    currentAmmo: 28
-    maxAmmo: 0
-  - data: {fileID: 11400000, guid: 2b780cef1726f874c8212935f7451e1c, type: 2}
-    active: 1
-    currentAmmo: 28
-    maxAmmo: 0
-  - data: {fileID: 11400000, guid: 6b86cd15aef5ea84aa5adcd389e0ede8, type: 2}
-    active: 1
-    currentAmmo: 28
-    maxAmmo: 0
-  - data: {fileID: 11400000, guid: 095bc589055cd094d87191a7bf1abe2d, type: 2}
-    active: 1
-    currentAmmo: 28
-    maxAmmo: 0
   - data: {fileID: 11400000, guid: dfaf8eba6e3df5b4caf391bd413da8d2, type: 2}
     active: 1
     currentAmmo: 28
     maxAmmo: 0
   - data: {fileID: 11400000, guid: af59308cf35d57a4a99d2390d59cbd59, type: 2}
+    active: 1
+    currentAmmo: 28
+    maxAmmo: 0
+  - data: {fileID: 11400000, guid: 6b86cd15aef5ea84aa5adcd389e0ede8, type: 2}
     active: 1
     currentAmmo: 28
     maxAmmo: 0
@@ -16301,12 +16412,24 @@ MonoBehaviour:
     active: 1
     currentAmmo: 28
     maxAmmo: 0
+  - data: {fileID: 11400000, guid: 415628dd0ca722d4d8ce70504ec1dd0c, type: 2}
+    active: 1
+    currentAmmo: 28
+    maxAmmo: 0
+  - data: {fileID: 11400000, guid: 2b780cef1726f874c8212935f7451e1c, type: 2}
+    active: 1
+    currentAmmo: 28
+    maxAmmo: 0
+  - data: {fileID: 11400000, guid: 095bc589055cd094d87191a7bf1abe2d, type: 2}
+    active: 1
+    currentAmmo: 28
+    maxAmmo: 0
   - data: {fileID: 11400000, guid: 2d397487ec58f8f48bf070c002df8b26, type: 2}
     active: 1
     currentAmmo: 28
     maxAmmo: 0
-  busterIcon: {fileID: -6716922384214421375, guid: 97e35699218071249821e787ce8c5967, type: 3}
-  busterAmmoColor: {r: 1, g: 1, b: 1, a: 1}
+  busterIcon: {fileID: 21300000, guid: 97e35699218071249821e787ce8c5967, type: 3}
+  busterAmmoColor: {r: 0.050418302, g: 0.35771292, b: 0.9716981, a: 1}
   infiniteAmmo: 0
   chargedLevel: 2
   leftKey: 113

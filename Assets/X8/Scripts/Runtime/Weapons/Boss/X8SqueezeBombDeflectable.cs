@@ -1,3 +1,5 @@
+using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 
 /// <summary>Deflectable.gd da SqueezeBomb: filho com collider (layer de projétil) que repassa a deflexão à bomba.</summary>

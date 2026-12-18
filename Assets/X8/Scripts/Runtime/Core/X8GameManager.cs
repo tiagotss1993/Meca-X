@@ -339,16 +339,3 @@ public class X8GameManager : MonoBehaviour
         return Drop.None;
     }
 }
-
-/// <summary>Implemente em motos/inimigos que usam has_health() no Godot.</summary>
-public interface IHasHealth { bool HasHealth { get; } }
-
-/// <summary>Porte de StageInfo (resource): dados de intro de fase/chefe. Crie via Assets > Create > X8 > Stage Info.</summary>
-[CreateAssetMenu(menuName = "X8/Stage Info", fileName = "StageInfo")]
-public class X8StageInfo : ScriptableObject
-{
-    public string stageName;           // "Sunflower"
-    public string bossName;
-    public Sprite bossPortrait;
-    public AudioClip bossIntroSong;
-}
