@@ -29,7 +29,7 @@ public class X8BusterShot : X8PlayerProjectile
     protected override void OnSetup()
     {
         velocityPx = new Vector2(speed * direction, 0f);
-        if (randomizeFirstFrame && anim) anim.Play(0, 0, Random.value);
+        if (randomizeFirstFrame && anim) anim.PlayDefault(Random.value);
         if (audioSource && fireSound) { audioSource.pitch = 1f + Random.Range(-0.05f, 0f); audioSource.PlayOneShot(fireSound); }
     }
 

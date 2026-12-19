@@ -15,10 +15,10 @@ MonoBehaviour:
   weaponName: ThunderDancer
   collectible: manowar_weapon
   iconTexture: {fileID: 2800000, guid: 7b1c464fd3021d24ebb05971818f9f2e, type: 3}
-  icon: {fileID: 0}
-  fadedIconTexture: {fileID: 0}
-  regularShot: {fileID: 0}
-  chargedShot: {fileID: 0}
+  icon: {fileID: -953298443887863909, guid: 7b1c464fd3021d24ebb05971818f9f2e, type: 3}
+  fadedIconTexture: {fileID: 2800000, guid: 8207f161b3ecf24478298d3031a02770, type: 3}
+  regularShot: {fileID: 6739583368422440472, guid: 12ec089014762a34b8eadb421fe4ab47, type: 3}
+  chargedShot: {fileID: 7974573474230004978, guid: 7ad4cbce7888b4c408d3f0de92298a03, type: 3}
   regularAmmoCost: 0.5
   chargedAmmoCost: 8
   cooldown: 0.05

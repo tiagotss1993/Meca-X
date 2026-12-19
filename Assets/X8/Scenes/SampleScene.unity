@@ -4377,6 +4377,135 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
+--- !u!1 &552180236
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 552180237}
+  - component: {fileID: 552180238}
+  m_Layer: 0
+  m_Name: activate
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &552180237
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 552180236}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1239817244}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!82 &552180238
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 552180236}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: c9b181f75fa431b4586a46e654dee3e9, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &557756265
 GameObject:
   m_ObjectHideFlags: 0
@@ -13642,7 +13771,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 552180237}
   m_Father: {fileID: 1657302273}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1239817246
@@ -13664,7 +13794,7 @@ MonoBehaviour:
   specialKey: 122
   specialButton: 
   armor: {fileID: 1367292534}
-  activateSound: {fileID: 0}
+  activateSound: {fileID: 552180238}
   particles: {fileID: 0}
   flash: {fileID: 0}
   trail: {fileID: 0}
@@ -15063,8 +15193,15 @@ MonoBehaviour:
   jumpDamage: {fileID: 1975126306}
   recolor: {fileID: 1919807826}
   hermesShots:
-  - {fileID: 0}
-  icarusShots: []
+  - {fileID: 3175261856668437369, guid: 7ce251b36097ccd4ebdbf3c22710896e, type: 3}
+  - {fileID: 2746926797752604786, guid: 572a140629f9d7c41b76c44c221c9d33, type: 3}
+  - {fileID: 519604904036645468, guid: a87f8e6ebb58f38429da18294d5977ce, type: 3}
+  - {fileID: 7519712905829717774, guid: bea1b896e86c6114883b6d9e9eeff332, type: 3}
+  icarusShots:
+  - {fileID: 3209202527477485319, guid: fdf21175c41942d4c80337aeb0414678, type: 3}
+  - {fileID: 2746926797752604786, guid: 572a140629f9d7c41b76c44c221c9d33, type: 3}
+  - {fileID: 519604904036645468, guid: a87f8e6ebb58f38429da18294d5977ce, type: 3}
+  - {fileID: 7176894395702913353, guid: bbc54a216af6dfb4388cd592fd570ff3, type: 3}
   hermesColors:
   - {r: 0.47058824, g: 0.84705883, b: 0.9411765, a: 0}
   - {r: 0.3137255, g: 0.627451, b: 0.9411765, a: 0}
@@ -20974,9 +21111,9 @@ MonoBehaviour:
   canJumpOffLadder: 1
   shotPoint: {fileID: 381054712}
   shotPrefabs:
-  - {fileID: 7513100083294112875, guid: 71b3589de0b4a5749b06fa394bdae648, type: 3}
-  - {fileID: 3842544520775916587, guid: 89ef67ae70850174dba2f8a202fb5a35, type: 3}
-  - {fileID: 8967172881083205819, guid: c3b59aecfa4af4946a43775da1152233, type: 3}
+  - {fileID: 3175261856668437369, guid: 7ce251b36097ccd4ebdbf3c22710896e, type: 3}
+  - {fileID: 2746926797752604786, guid: 572a140629f9d7c41b76c44c221c9d33, type: 3}
+  - {fileID: 519604904036645468, guid: a87f8e6ebb58f38429da18294d5977ce, type: 3}
   maxShotsAlive: 3
   armPointDuration: 0.3
   minimumChargeTime: 0.5

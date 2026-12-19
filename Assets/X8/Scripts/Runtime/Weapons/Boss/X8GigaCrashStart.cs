@@ -64,10 +64,10 @@ public class X8GigaCrashStart : X8PlayerProjectile
     IEnumerator FlashRotate()
     {
         yield return new WaitForSeconds(0.4f);
-        if (flashAnimator) flashAnimator.Play(0, 0, 0f);
+        if (flashAnimator) flashAnimator.PlayDefault(0f);
         yield return new WaitForSeconds(0.1f);
         if (flash) flash.Rotate(0, 0, 90f);
-        if (flashAnimator) flashAnimator.Play(0, 0, 0f);
+        if (flashAnimator) flashAnimator.PlayDefault(0f);
     }
 
     void Unpause() { if (paused) { GamePause.Unpause("GigaCrash"); paused = false; } }

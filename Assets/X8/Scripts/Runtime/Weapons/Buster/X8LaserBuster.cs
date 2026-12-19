@@ -20,8 +20,8 @@ public class X8LaserBuster : X8PlayerProjectile
     {
         transform.position += Vector3.right * (forwardOffsetPx / ppu * direction);
         if (rend) rend.enabled = true;
-        if (anim) anim.Play(0, 0, 0f);
-        if (beamAnimator) beamAnimator.Play(0, 0, 0f);
+        if (anim) anim.PlayDefault(0f);
+        if (beamAnimator) beamAnimator.PlayDefault(0f);
         if (audioSource && fireSound) audioSource.PlayOneShot(fireSound);
         velocityPx = Vector2.zero;
     }

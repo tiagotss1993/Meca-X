@@ -5,6 +5,9 @@ TextureImporter:
   - first:
       213: 6524677792301704290
     second: selectable_weapon_02_0
+  - first:
+      213: -6818810759077437240
+    second: selectable_weapon_02_hud
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,12 +49,12 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 16
+  spritePixelsToUnits: 1
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -115,23 +118,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: selectable_weapon_02_0
+      name: selectable_weapon_02_hud
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 16
-        height: 16
+        x: 3
+        y: 3
+        width: 10
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 264e50402ef4c8a50800000000000000
-      internalID: 6524677792301704290
+      spriteID: 8c0e3920eb7be51a0800000000000000
+      internalID: -6818810759077437240
       vertices: []
       indices: 
       edges: []
@@ -151,6 +154,7 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       selectable_weapon_02_0: 6524677792301704290
+      selectable_weapon_02_hud: -6818810759077437240
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

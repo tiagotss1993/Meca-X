@@ -15,9 +15,9 @@ MonoBehaviour:
   weaponName: SqueezeBomb
   collectible: antonion_weapon
   iconTexture: {fileID: 2800000, guid: 36f23f1a36b02ba408a630c5a58294f3, type: 3}
-  icon: {fileID: 0}
-  fadedIconTexture: {fileID: 0}
-  regularShot: {fileID: 4672518035578481149, guid: d2042b31570e6d842a3ea3551564af8b, type: 3}
+  icon: {fileID: -6818810759077437240, guid: 36f23f1a36b02ba408a630c5a58294f3, type: 3}
+  fadedIconTexture: {fileID: 2800000, guid: 692b982d8bc0c404f9ba185bcae3a143, type: 3}
+  regularShot: {fileID: 6260368190594356146, guid: a43bc962df0eda9488ac663cf28aba5f, type: 3}
   chargedShot: {fileID: 0}
   regularAmmoCost: 1
   chargedAmmoCost: 4

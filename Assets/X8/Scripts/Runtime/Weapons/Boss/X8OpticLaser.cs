@@ -9,7 +9,7 @@ using UnityEngine;
 public class X8OpticLaser : X8PlayerProjectile
 {
     public Animator shockwave;                         // opcional (animação "shockwave")
-    protected override void OnSetup() { if (shockwave) shockwave.Play(0, 0, 0f); }
+    protected override void OnSetup() { if (shockwave) shockwave.PlayDefault(0f); }
     protected override void OnUpdate(float dt)
     {
         if (timer > 0.1f) DisableDamage();

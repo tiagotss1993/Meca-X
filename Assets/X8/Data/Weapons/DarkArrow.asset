@@ -15,10 +15,10 @@ MonoBehaviour:
   weaponName: DarkArrow
   collectible: mantis_weapon
   iconTexture: {fileID: 2800000, guid: 20cc271935508744a87139c00ecda27a, type: 3}
-  icon: {fileID: 0}
-  fadedIconTexture: {fileID: 0}
-  regularShot: {fileID: 7832043892384584132, guid: 4d77a90db28acc94595a9b7888508d7c, type: 3}
-  chargedShot: {fileID: 3626193652549039309, guid: 6b5cdee1635dde4468f3592d42d6fdb5, type: 3}
+  icon: {fileID: 6276333115887109081, guid: 20cc271935508744a87139c00ecda27a, type: 3}
+  fadedIconTexture: {fileID: 2800000, guid: cc1c6ff098f98584388bf0bf731646cd, type: 3}
+  regularShot: {fileID: 6363606273195572029, guid: c009f3652596a0f4eb32afcd6e113401, type: 3}
+  chargedShot: {fileID: 3662692840303143834, guid: dfafbc91bf16ae341ad5289b3c1471e8, type: 3}
   regularAmmoCost: 0.333
   chargedAmmoCost: 3
   cooldown: 0.1
